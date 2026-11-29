@@ -1,0 +1,533 @@
+{
+  "generated_at": "20261129-132913",
+  "model": "gemini-3.5-flash",
+  "accepted": [
+    {
+      "trend": "Swiggy's Instamart plans 340 layoffs as it steps up AI adoption: Report",
+      "context": "Quick commerce platforms automate operations to cut costs while delivery times remain subject to urban traffic congestion.",
+      "angle": "Tech platforms deploy AI to replace headcount while basic physical delivery realities remain unchanged.",
+      "landing_options": [
+        {
+          "line": "Dhaniya is still missing.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "AI cannot cross Silk Board.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Delivery fee: ₹35.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The rider is offline.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "10-minute grocery app implemented AI for efficiency.",
+        "Order placed — 9:00 AM.\nAI model deployed — 9:02 AM.\n340 roles restructured — 9:05 AM.\nRider stuck in traffic — 9:45 AM.",
+        "Dhaniya is still missing."
+      ],
+      "caption": "Somebody in your flat group chat is currently waiting for curry leaves.",
+      "trigger": "app",
+      "target": "app",
+      "structure": "customer_support",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "quick commerce",
+        "grocery delivery",
+        "layoff news"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQanM2YjZRUlNVX2VrbnJuUDFpYkZuZm4wNFBremk2cHdPZVNxa19PY2pfYWNuYkN6ZUlQdTN1ZHpiQjItNHdqUVVXQVFNNUZaUWEwV3ZYUFR6QVI2dlZ0QkNyVFdfQjNFS1N2dXp0YWNLdVQ0NTZpNGVWMTZHeVVZd0RVbzlhcE53aGhCWm9UNmd3QUp0Ml9KTURCLUM0WWdRWXJRa0g0a2JDSE5hWmp6amo4V2NPQ21hZ0NtWDQ1OGlLdkNSYXfSAcsBQVVfeXFMTTRDLWdNaU90aGVuWFozU3JDWmthZDJ5UnRWZ3FHNWVjc3JnZWtUdW5YSGloNGxtY25RdUllc0l3QkY0N1Vwb1FUcFlQaWljYkd2ZlloZlBHclFKNExSZm1FQ29SVkpLQnViUWRZb09OZU1KdW9uMUg5aDlYanZKWXlsMURfbm82UDE1ZHQ0cE9jbEdwUmJOUGZUeC1pMHVUQjhWZ1_jqWobTjAyZndHX2xwT1Izb3h1TFYwT1R1cm1lOHVfRWpVeEhQdjQ?oc=5",
+      "tweet": {
+        "setup": "Quick commerce app laid off 340 people to adopt AI.",
+        "punch": "The AI still assigned my 10-minute order to a driver 6 km away."
+      },
+      "notify": {
+        "time": "9:30 AM",
+        "date": "Friday",
+        "items": [
+          {
+            "app": "food",
+            "title": "Order Confirmed",
+            "text": "10-minute grocery delivery optimized by AI.",
+            "time": "9:30 AM"
+          },
+          {
+            "app": "news",
+            "title": "Tech Update",
+            "text": "Instamart cuts roles to boost algorithm speeds.",
+            "time": "9:35 AM"
+          },
+          {
+            "app": "food",
+            "title": "Delivery Delay",
+            "text": "Driver is searching for landmark. ETA: 40 mins.",
+            "time": "9:50 AM"
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 78,
+      "_judge": "The timeline nonsensically claims an AI rollout and 340 layoffs happened in the five minutes after you ordered groceries, and the punchline relies on an untranslated local item.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 2,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "notify": 2
+      },
+      "_penalty": -2
+    },
+    {
+      "trend": "Nifty Is 'Daal Chawal', Global Stocks Are 'Pizza And Noodles': Edelweiss Mutual Fund CEO Radhika Gupta",
+      "context": "Urban 30-year-olds open investment tracking apps multiple times during market drops while pretending to be long-term compounders.",
+      "angle": "You claim your investments are a disciplined daily staple, but check the red screens with panic.",
+      "landing_options": [
+        {
+          "line": "App opened 14 times.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Zero compounding. High BP.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Papa was right about FD.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Breakfast skipped.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "\"Main long-term value investor hoon.\"",
+        "Nifty down 1% — opens app.\nNifty down 2% — pauses SIP.\nNifty up 0.1% — posts on LinkedIn about discipline.",
+        "Papa was right about FD."
+      ],
+      "caption": "You know who opened their trading app during lunch.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "dialogue",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock crash",
+        "portfolio tracker",
+        "nifty index"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkl5RTZNa3NfVzV0blhfdUZaOWt4cU5zUDA0U01JZWVFWnlHamlzRWJKRHkzcmhXTEp4Y0h6b0lhSEY4V1BHc2pFYzl5MnNJcWRFOFVkcDlZUFktNkxIOGR6ZTRCWGdqaHZHRDNWam9CUHgyVnNSTnM2Znl5LU5DZkJ4NHFYUDd1dmZtbXdaU0VmbkJBQUtSUGxfMS1NWTZweVNEUTFQWnZHUC1MY1NxZHVkRERSNUc1ejdId25oc2JtbGU3WFhnd0tyYnpySlNWV19rTDk1Z9IB3wFBVV95cUxPY3Ntb0VvVk1HRFJyM1F2ZlR1cVR2Z1NlR3NicEJadGVkVUgtU3JWSUVCYWxwcXZ2SDhLOHhESGFVUmpXcmpJaThHWlRSXzc2aGM4ZDNaY25ibVdIby1RallXVG5jTDZ5ZTlRSVJaVHo1UzJqVVI0Ym9RRWtPMVFuYVdiZlpSMFZDOFQxanNGVk52Q0xLM0lPb0UzT0lIM1ZnVm5TWk41bHZ2RlBGUzdyNlZmTUFfR1NXc3h0OU9RalV3b1Z5amNnTUJ4QzRmRGVFbl9BUk5OX2cwM3U4VGg4?oc=5",
+      "tweet": {
+        "setup": "Told everyone my SIP strategy is like daal chawal.",
+        "punch": "Checked my portfolio 14 times before lunch."
+      },
+      "comments": {
+        "source": "Desi Finance Tips",
+        "post": "Nifty is daal chawal. Hold for 20 years for wealth creation.",
+        "items": [
+          {
+            "user": "vikram_90",
+            "text": "Bhai daal bohot mehangi ho gayi hai."
+          },
+          {
+            "user": "sneha_trades",
+            "text": "20 years? Main 20 minute mein app delete kar deta hoon."
+          },
+          {
+            "user": "amit.wealth",
+            "text": "SIP paused. Money spent on actual daal chawal.",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "landing_replaced": "App opened 14 times.",
+      "_score": 74,
+      "_judge": "Putting the funniest beat about posting LinkedIn discipline after a 0.1% bump in the middle leaves the ending stuck with a predictable FD cliché.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Nifty Is 'Daal Chawal', Global Stocks Are 'Pizza And Noodles': Edelweiss Mutual Fund CEO Radhika Gupta",
+      "context": "Financial institutions use homely food metaphors to brand basic market risk as wholesome family routine.",
+      "angle": "Fund managers label high-fee domestic equity funds like comfort food so you do not ask about the management ratio.",
+      "landing_options": [
+        {
+          "line": "Expense ratio: 2.15%.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The thali is empty.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ghar ka khana costs extra.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Daal main kuch kaala hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Your mutual fund manager called your index fund daal chawal.",
+        "SIP date — 5th.\nPortfolio red — 6th.\nManagement fee deducted — 7th.\nAdvice — stay invested for 15 years.",
+        "Ghar ka khana costs extra."
+      ],
+      "caption": "Send this to the friend who has four financial apps and one thali.",
+      "trigger": "stock_market",
+      "target": "marketing",
+      "structure": "terms_and_conditions",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "nifty sip",
+        "mutual fund",
+        "diet plan"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkl5RTZNa3NfVzV0blhfdUZaOWt4cU5zUDA0U01JZWVFWnlHamlzRWJKRHkzcmhXTEp4Y0h6b0lhSEY4V1BHc2pFYzl5MnNJcWRFOFVkcDlZUFktNkxIOGR6ZTRCWGdqaHZHRDNWam9CUHgyVnNSTnM2Znl5LU5DZkJ4NHFYUDd1dmZtbXdaU0VmbkJBQUtSUGxfMS1NWTZweVNEUTFQWnZHUC1MY1NxZHVkRERSNUc1ejdId25oc2JtbGU3WFhnd0tyYnpySlNWV19rTDk1Z9IB3wFBVV95cUxPY3Ntb0VvVk1HRFJyM1F2ZlR1cVR2Z1NlR3NicEJadGVkVUgtU3JWSUVCYWxwcXZ2SDhLOHhESGFVUmpXcmpJaThHWlRSXzc2aGM4ZDNaY25ibVdIby1RallXVG5jTDZ5ZTlRSVJaVHo1UzJqVVI0Ym9RRWtPMVFuYVdiZlpSMFZDOFQxanNGVk52Q0xLM0lPb0UzT0lIM1ZnVm5TWk41bHZ2RlBGUzdyNlZmTUFfR1NXc3h0OU9RalV3b1Z5amNnTUJ4QzRmRGVFbl9BUk5OX2cwM3U4VGg4?oc=5",
+      "tweet": {
+        "setup": "Mutual fund CEO called domestic stocks daal chawal and foreign stocks pizza.",
+        "punch": "My portfolio is currently a cold samosa from yesterday."
+      },
+      "chat": {
+        "title": "Desi Investors Club",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Bhai Nifty main SIP chalu rakho. Daal chawal hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mera daal chawal har Monday ko 400 point gir jata hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Global stocks main daala tha. Pizza cold ho gaya.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Fund manager ne bill le liya.",
+            "kind": "text"
+          }
+        ]
+      },
+      "notify": {
+        "time": "10:00 AM",
+        "date": "Thursday",
+        "items": [
+          {
+            "app": "bank",
+            "title": "SIP Debited",
+            "text": "Rs 5,000 debited for Nifty Daal Chawal Fund.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "news",
+            "title": "Market Alert",
+            "text": "Sensex down 800 points. CEO says eat home food.",
+            "time": "10:15 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Management Fee",
+            "text": "Fee deducted for serving cold financial advice.",
+            "time": "10:30 AM"
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "landing_replaced": "Expense ratio: 2.15%.",
+      "_score": 57,
+      "_judge": "The joke is just a familiar gripe about mutual fund fees dressed in food metaphors, and the best landing puts untranslated Hindi in the final line where it stops travelling.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 2,
+        "notify": 2
+      },
+      "_penalty": 12
+    },
+    {
+      "trend": "Swiggy's Instamart plans 340 layoffs as it steps up AI adoption: Report",
+      "context": "Corporate AI adoption is framed as strategic advancement while operational staff carry the burden.",
+      "angle": "Corporate job descriptions claim AI empowers workers, right before automated notifications replace them.",
+      "landing_options": [
+        {
+          "line": "The prompt took your desk.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Cost optimization complete.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "HR sent a webinar link.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Please clear your locker.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Company update: AI adoption will streamline team synergies.",
+        "Townhall slide 1 — Innovation at scale.\nTownhall slide 2 — Upskilling our workforce.\nTownhall slide 3 — 340 calendar invites titled \"Quick Sync\".",
+        "Please clear your locker."
+      ],
+      "caption": "Tag the colleague who has had three \"quick syncs\" scheduled this week.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "tech layoffs",
+        "ai automation",
+        "office culture"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQanM2YjZRUlNVX2VrbnJuUDFpYkZuZm4wNFBremk2cHdPZVNxa19PY2pfYWNuYkN6ZUlQdTN1ZHpiQjItNHdqUVVXQVFNNUZaUWEwV3ZYUFR6QVI2dlZ0QkNyVFdfQjNFS1N2dXp0YWNLdVQ0NTZpNGVWMTZHeVVZd0RVbzlhcE53aGhCWm9UNmd3QUp0Ml9KTURCLUM0WWdRWXJRa0g0a2JDSE5hWmp6amo4V2NPQ21hZ0NtWDQ1OGlLdkNSYXfSAcsBQVVfeXFMTTRDLWdNaU90aGVuWFozU3JDWmthZDJ5UnRWZ3FHNWVjc3JnZWtUdW5YSGloNGxtY25RdUllc0l3QkY0N1Vwb1FUcFlQaWljYkd2ZlloZlBHclFKNExSZm1FQ29SVkpLQnViUWRZb09OZU1KdW9uMUg5aDlYanZKWXlsMURfbm82UDE1ZHQ0cE9jbEdwUmJOUGZUeC1pMHVUQjhWZ1_jqWobTjAyZndHX2xwT1Izb3h1TFYwT1R1cm1lOHVfRWpVeEhQdjQ?oc=5",
+      "tweet": {
+        "setup": "Our company announced AI will complement human talent.",
+        "punch": "My compliment arrived as an offboarding checklist."
+      },
+      "chat": {
+        "title": "Team Alpha - Official",
+        "messages": [
+          {
+            "from": "HR - Priya",
+            "text": "Team, excited to launch our AI operational workflow!",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Priya ma'am, list main mera naam automation bucket main kyu hai?",
+            "kind": "text"
+          },
+          {
+            "from": "HR - Priya",
+            "text": "Please join the Zoom link at 4 PM.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "landing_replaced": "The prompt took your desk.",
+      "_score": 50,
+      "_judge": "The layoff reveal already happens on slide two with the 340 Quick Sync invites, leaving no surprise for the ending and making the whole post read like a bleak sigh.",
+      "_detail": {
+        "laugh": 1,
+        "share_trigger": 2,
+        "surprise": 1,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 5,
+        "lands": 2,
+        "plain": 2,
+        "playful": 1
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 2,
+        "chat": 2
+      },
+      "_penalty": 0
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "Nifty Is 'Daal Chawal', Global Stocks Are 'Pizza And Noodles': Edelweiss Mutual Fund CEO Radhika Gupta",
+      "context": "Older generations built tangible wealth through real estate while millennials buy fractional paper assets.",
+      "angle": "Parents compare your equity app returns to physical property purchased three decades ago.",
+      "landing_options": [
+        {
+          "line": "\"Plot dikhao.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa owned three shops.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "The app crashed.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Rent is still due.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "\"Beta, stock market mein kya rakha hai?\"",
+        "Papa at 30 — bought 2 BHK near highway.\nYou at 30 — bought 0.004 units of a technology ETF.\nPapa — \"Zameen dikhao.\"\nYou — \"Screen touch karke zoom karo.\"",
+        "\"Plot dikhao.\""
+      ],
+      "caption": "Every family discussion on Sunday afternoon ends here.",
+      "trigger": "parents",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "parental advice",
+        "real estate",
+        "sip investment"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkl5RTZNa3NfVzV0blhfdUZaOWt4cU5zUDA0U01JZWVFWnlHamlzRWJKRHkzcmhXTEp4Y0h6b0lhSEY4V1BHc2pFYzl5MnNJcWRFOFVkcDlZUFktNkxIOGR6ZTRCWGdqaHZHRDNWam9CUHgyVnNSTnM2Znl5LU5DZkJ4NHFYUDd1dmZtbXdaU0VmbkJBQUtSUGxfMS1NWTZweVNEUTFQWnZHUC1MY1NxZHVkRERSNUc1ejdId25oc2JtbGU3WFhnd0tyYnpySlNWV19rTDk1Z9IB3wFBVV95cUxPY3Ntb0VvVk1HRFJyM1F2ZlR1cVR2Z1NlR3NicEJadGVkVUgtU3JWSUVCYWxwcXZ2SDhLOHhESGFVUmpXcmpJaThHWlRSXzc2aGM4ZDNaY25ibVdIby1RallXVG5jTDZ5ZTlRSVJaVHo1UzJqVVI0Ym9RRWtPMVFuYVdiZlpSMFZDOFQxanNGVk52Q0xLM0lPb0UzT0lIM1ZnVm5TWk41bHZ2RlBGUzdyNlZmTUFfR1NXc3h0OU9RalV3b1Z5amNnTUJ4QzRmRGVFbl9BUk5OX2cwM3U4VGg4?oc=5",
+      "tweet": {
+        "setup": "Explained my mutual fund portfolio to my father.",
+        "punch": "He asked if we can store wheat on my ETF."
+      },
+      "chat": {
+        "title": "Ghar Ka Discussion",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Beta Nifty main kitna paisa lagaya hai?"
+          },
+          {
+            "from": "You",
+            "text": "Papa equity diversification hai. Daal chawal type strategy."
+          },
+          {
+            "from": "Papa",
+            "text": "Sharma ji ne zameen li thi 1998 main. Woh dekho."
+          },
+          {
+            "from": "You",
+            "text": "Papa mera app update ho raha hai."
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "_gate_failures": [
+        "keywords are banned head terms, too broad to reach anybody from: 'real estate'"
+      ]
+    },
+    {
+      "trend": "Swiggy's Instamart plans 340 layoffs as it steps up AI adoption: Report",
+      "context": "Corporate workers use late-night delivery apps to cope with work stress created by corporate tech platforms.",
+      "angle": "You order late-night convenience items to handle work anxiety while the app cuts staff to boost margins.",
+      "landing_options": [
+        {
+          "line": "Platform fee: ₹6.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "AI wrote the receipt.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Total: ₹240. Restructuring: priceless.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The cold drink arrived warm.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Itemised receipt for surviving corporate AI news.",
+        "1x Soda to stay awake — ₹40.\n1x Chips for stress — ₹60.\n1x Handling charge — ₹15.\n1x Rain surge fee — ₹25.\n340 corporate roles automated — ₹0.",
+        "Platform fee: ₹6."
+      ],
+      "caption": "Someone you know paid more in handling fees this week than their SIP earned.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "receipt",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "work stress",
+        "corporate life",
+        "delivery app"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQanM2YjZRUlNVX2VrbnJuUDFpYkZuZm4wNFBremk2cHdPZVNxa19PY2pfYWNuYkN6ZUlQdTN1ZHpiQjItNHdqUVVXQVFNNUZaUWEwV3ZYUFR6QVI2dlZ0QkNyVFdfQjNFS1N2dXp0YWNLdVQ0NTZpNGVWMTZHeVVZd0RVbzlhcE53aGhCWm9UNmd3QUp0Ml9KTURCLUM0WWdRWXJRa0g0a2JDSE5hWmp6amo4V2NPQ21hZ0NtWDQ1OGlLdkNSYXfSAcsBQVVfeXFMTTRDLWdNaU90aGVuWFozU3JDWmthZDJ5UnRWZ3FHNWVjc3JnZWtUdW5YSGloNGxtY25RdUllc0l3QkY0N1Vwb1FUcFlQaWljYkd2ZlloZlBHclFKNExSZm1FQ29SVkpLQnViUWRZb09OZU1KdW9uMUg5aDlYanZKWXlsMURfbm82UDE1ZHQ0cE9jbEdwUmJOUGZUeC1pMHVUQjhWZ1_jqWobTjAyZndHX2xwT1Izb3h1TFYwT1R1cm1lOHVfRWpVeEhQdjQ?oc=5",
+      "tweet": {
+        "setup": "Ordered an energy drink to read about tech layoffs.",
+        "punch": "App charged me a surge fee for my own existential panic."
+      },
+      "comments": {
+        "source": "City News Daily",
+        "post": "Instamart cuts 340 jobs to step up AI adoption and boost efficiency.",
+        "items": [
+          {
+            "user": "karan.dev",
+            "text": "Efficiency ka pata nahi, delivery fee har hafte badh jati hai."
+          },
+          {
+            "user": "neha_work",
+            "text": "AI will now decide why the driver gave you cold chips."
+          },
+          {
+            "user": "rahul.t",
+            "text": "Small tip: AI doesn't carry 5 liter water cans to 3rd floor.",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "_gate_failures": [
+        "landing carries a currency figure — that beat cannot travel; move the number into the escalation",
+        "6 prices in one post (₹40, ₹60, ₹15, ₹25) — the reader has to do arithmetic to reach the joke. One figure, alone, does the work"
+      ]
+    }
+  ]
+}

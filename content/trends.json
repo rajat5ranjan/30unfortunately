@@ -1,78 +1,78 @@
 {
   "_note": "written by trend_agent.py — do not hand-edit",
-  "pulled_at": "2026-11-27",
+  "pulled_at": "2026-11-29",
   "trends": [
     {
-      "trend": "IT stocks surge 3.6% as Nifty edges up; rupee slips to 92.44",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSnBMVE9pXzFZXzJjcDY1UGVkc3lQb3R2REk2VC01dG1HcFpWZ0tpR3YxS3lyLTdqSGVvX3pDa3pVc3Y5RXVnTGN5NkZGQWQwRF9Ic0RIcTg4Zkg5Z0xpU3oxSHRpSHkxVG1maXd2SkZaWDZHV29MVW42bl9IZTlLRjVFTllIeERlVHRTcnB0cG1fSXRyNUhaVmg5aHJNR1VjNU1uWFJIVDRrWVRoYjFpdVVabzE1Zw?oc=5",
-      "note": "money, markets, consume (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
-      "_published": "2026-11-26T12:50:54+00:00"
+      "trend": "Nifty Is 'Daal Chawal', Global Stocks Are 'Pizza And Noodles': Edelweiss Mutual Fund CEO Radhika Gupta",
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkl5RTZNa3NfVzV0blhfdUZaOWt4cU5zUDA0U01JZWVFWnlHamlzRWJKRHkzcmhXTEp4Y0h6b0lhSEY4V1BHc2pFYzl5MnNJcWRFOFVkcDlZUFktNkxIOGR6ZTRCWGdqaHZHRDNWam9CUHgyVnNSTnM2Znl5LU5DZkJ4NHFYUDd1dmZtbXdaU0VmbkJBQUtSUGxfMS1NWTZweVNEUTFQWnZHUC1MY1NxZHVkRERSNUc1ejdId25oc2JtbGU3WFhnd0tyYnpySlNWV19rTDk1Z9IB3wFBVV95cUxPY3Ntb0VvVk1HRFJyM1F2ZlR1cVR2Z1NlR3NicEJadGVkVUgtU3JWSUVCYWxwcXZ2SDhLOHhESGFVUmpXcmpJaThHWlRSXzc2aGM4ZDNaY25ibVdIby1RallXVG5jTDZ5ZTlRSVJaVHo1UzJqVVI0Ym9RRWtPMVFuYVdiZlpSMFZDOFQxanNGVk52Q0xLM0lPb0UzT0lIM1ZnVm5TWk41bHZ2RlBGUzdyNlZmTUFfR1NXc3h0OU9RalV3b1Z5amNnTUJ4QzRmRGVFbl9BUk5OX2cwM3U4VGg4?oc=5",
+      "note": "money, markets, companies (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
+      "_published": "2026-11-28T13:27:49+00:00"
     },
     {
-      "trend": "Who is Rakesh Ranjan? Former Zomato CEO appointed Uber India and South Asia chief, to take charge from January 4, 2027",
-      "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUdTTHhoVHRIMWZpdkZuZlUxVDk4RU9GY0N6bWNJZzk0R01HT2pnVzc0cVBHcERYV1RtbFp0NWNCZ1VMNW1VM0s2SkdKa2pVekxYbmlrRDM4blVxS3ZqLXlRUnpWbWJqWFpXQzJZdmpXdWZ6U0c3VUREbUs1ZnluWTZwZndfX3ZpLWlDOE84Y0w2YWFlU0RCMlNSckl2UUVpWkZMMlp2TGJ0b2VSMDlsQ05kR0hBUkQyQ1BDZXJoS2VtcnlZ?oc=5",
-      "note": "money, companies, city, consume (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
-      "_published": "2026-11-26T06:23:32+00:00"
-    },
-    {
-      "trend": "As office leasing surges, India Inc reassesses the commute to work",
-      "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWTRXaV9HS01MQWpsQzBVUlFmTGhZTGpjbkI5VHNidU8yUXhKblRnclF1dFp5d3BtcENjWndkOWhKeS1QWXFZMUt1N25Kd0VGeEdiV01VLW1ZdmpjQXctbXRhNS0tVUFOOVV5SGlPWURqX1Z2QTE3YnRHWG0wb3dVQmkxWldyQ09rOWc5Q0RPaW1aWTdtcHN0MXQ3ck5EYXpKcDNWVFpYVmNGRWpaVndEc2szR2ZIODd5eHZwUHpGVS1TSXlFNWMtdmt6MXBsYTd3TFVr?oc=5",
-      "note": "work, traffic (angle: The promises made in 2021 are being quietly withdrawn, and the old posts are still up.)",
-      "_published": "2026-11-26T02:16:50+00:00"
-    },
-    {
-      "trend": "Fallout From U.S. Remote Access Rules: Nvidia B300 Sells at 5-7x Premium on China's Black Market",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuNHVHc2d5ZmZhLURhMUtORUZfeV9JYVlXQmJQWV80Ni1KM29fN2h6TEpUYWZHUlNqQ2FZdUs0V1Q1MzlmQ3VvWUlHa3BlY3NTRGZHVThGT25UeVkxVHhLNTV2b3A2eWQ4YUhTWDU1T09Bc2Vhbnc?oc=5",
+      "trend": "16-YO ‘AI Kid of India’ Raul John Aju, who runs a startup and pays his father Rs 2 lakh salary, meets Vladimir Putin",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2dHaUFDZGs1bXVldXMyY3dpVGIzQ3hYUzU3SnBPYzM3SzBUZ0RyRXhXV0U5ODlhWmVhM010aElfV1g1YVM0WERHQmhlbUgzelRGOTFSNjcydEJFS041aGVNSGpPTFkwS2pab3FTWkJoRjVNamQ2QnE3SHdCUHgzbFlmeC1TQVJCSnFnUGhLTkFOT2RyOVpVM2ZLOWlGOG5WTWZNMzdfV3lMUjNjSEFUd3A4M3FCR0hl?oc=5",
       "note": "money, work, companies (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
-      "_published": "2026-11-26T20:35:00+00:00"
+      "_published": "2026-11-27T18:00:37+00:00"
     },
     {
-      "trend": "India’s Alcobev Industry Gears Up for Festive and Wedding Season as Premium Liquor Demand Rises",
-      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTZOVDFMVm5xWW1TZGZta3dqb3VOZkd5T1FfOVVsMC1VQWhfMlhSMS0zbk0tdFQ1ck5vdVFHVjc5blM1RlNDRk5RWVFpSjdWc0pod3Z2bnBVRDQyQlk5ejRfRktFb2U2Y0dxNjhoeXpZWWVHTUdodWhMTkFiN3k2UV9Bb3cyUTh4VFZ2UFFoMUFhRUdPWndxS3BXUWZJUS1zUXpTY21JWno1ZXAt?oc=5",
-      "note": "body, money, relations (angle: The body at 30 is an invoice for the twenties. The gym is not aspiration, it is a repayment plan. Nothing here is motivational.)",
-      "_published": "2026-11-24T07:39:22+00:00"
+      "trend": "Pune: Traffic Diversions Announced On Katraj Chowk–Rajas Society Road Due To Flyover Construction",
+      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1huM29FTi1wSm10N00zYVJ2QWlpTlM2Q2NuY2h2elVwRnRuU2p2LWZKWUlXWFBxN2lxUEtGbWpnbERWNlBpRzZ2d3ozcUlBRnpackpRX1V2N0wyVC0zT0dxYnlRYjQ3ZC1mQ21udVJUd2N5eEx6UTNGUmdUZmNILUszVjBMS1JWZ1dmMHNiTm9SSlNscVlBZlBKSXNBbUpXWm5sa0V1SFZ1NzFGODA1SW1aSmZNTjh3SkUyU1pB?oc=5",
+      "note": "home, traffic (angle: Renting stopped being temporary. The landlord runs a faster compensation cycle than the employer.)",
+      "_published": "2026-11-27T08:00:00+00:00"
     },
     {
-      "trend": "Kroger announces 3,000 job cuts, Bengaluru operations linked to layoff drive",
-      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUgtOEhBQ25CLXdTR1c4cEp3ME5lVzJXSnJUaWdkTlpnSU5ESVN1V0c2WUR0amg0bnFhcS1mSW5qTVZSVDF6c3VIZHVfRUVSOGZSS0VDRTVOeHd2TVBnNEJsd2xDa0RuOW5XSEFIUmM3czJSd2FSUUpJZXBBWjZad0VTdVJLNjdWMjhQSk9xcFk3WDFzdTZQSTRRWURNbzRKUkxpTENMeEpyQlB3LWtYUmJzcTBMSE11OWNHT2RYSUJ2dHBFY1BGazNXdkxoaGZ5bjUxVlRqa9IB3AFBVV95cUxOa21oUURaeXVkRlVCejZNdGtBZmdyb1QtalY4VmNoNG02ajlOWGtJVG80SzBWTkxreWZXVDkyeWlkZzNxdkh5di1nYUx4cmpjZjdPWjBXbXUyRUhEenJaU3ZENkJZbHdxaXpua19SZFA3QXVZbDNtMjBQaEhOd3BpSVVnekU2OUZLX2o0RGp0OFZiRzlJbDVxTWRTWUFUNmk2WUNUa1U1TV9uTVRkNkxJUTBnbnFVaV9TSmtxNHROeFo3MzRsSWZ1ZDZsR2FYc2VHUUlqcS1hUUFZMEEy?oc=5",
+      "trend": "Nov. 27: Sensex Sinks Nearly 1,000 Pts as Crude Surge, Rupee Weakness Trigger Profit Booking",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeU1xSEJ2TVBlamMyN1VZdldlcWh2RjZLdWdyZ1htZXk2WVVDempJMHQ0VHRqWWd1a3hkdUY0Mk54MlIwcE5ES3UzdTBXMmZVTXlhQWFzLV84el85UjNKVmdEMjRWWllVV2ZxUzhmRlNTQldTUkZEUlBnOG5feFc2RWR4c3RnVVdDVHlkTXF5ckMtWTR2bjRXbkc3QWpQN3J5Mm4yM0xGaVpqbm5XdVhpcXVMSWd3dDA?oc=5",
+      "note": "money, markets, consume (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
+      "_published": "2026-11-27T14:53:41+00:00"
+    },
+    {
+      "trend": "Is Another Tech Layoff Wave Incoming? Sap, Swiggy Consider Cutting Roles | Vantage on Firstpost",
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZDlqXzgwM1lJWkRtS0lMU3lPeG9GU0Nhb0lUaHo1R1M3RWNSZFdYbmozRk9lZ3VaYU1EWHlZdHA0VDU1TGV0Ym0wak9aQzJtOEhjLVJ5TXAybDNHa0lQUjljTTU4aDZITlAzNlN6Tk1DRlJOc2llSF9qZGNHdHBrbFk5emlrdmVHbERUSnhZMU13OG9WblhWWi1fZ0NsaGQxRmRoU0N5LWxNY2dfWE1kSHpsRmdxRTlpdVFsOUphbC1tOVltYVJCVUEtTFJ3bmNZaktBak4zVdIB1wFBVV95cUxNZDlqXzgwM1lJWkRtS0lMU3lPeG9GU0Nhb0lUaHo1R1M3RWNSZFdYbmozRk9lZ3VaYU1EWHlZdHA0VDU1TGV0Ym0wak9aQzJtOEhjLVJ5TXAybDNHa0lQUjljTTU4aDZITlAzNlN6Tk1DRlJOc2llSF9qZGNHdHBrbFk5emlrdmVHbERUSnhZMU13OG9WblhWWi1fZ0NsaGQxRmRoU0N5LWxNY2dfWE1kSHpsRmdxRTlpdVFsOUphbC1tOVltYVJCVUEtTFJ3bmNZaktBak4zVQ?oc=5",
+      "note": "work, companies, consume (angle: The promises made in 2021 are being quietly withdrawn, and the old posts are still up.)",
+      "_published": "2026-11-27T17:26:30+00:00"
+    },
+    {
+      "trend": "India’s AI hiring set to hit 3.8 lakh roles in 2026, BFSI outpaces IT in growth",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHRjZ3ZwZVk5TXBUZE1aNHVNTFNXZFItdUI4dzR2RHFkajBhTXJPRldqRzVqSFJYbjAxYWp5VG1SZm4wVDZ1UDlTUUtObHRlTzBuZThpeWFNSGZ4ZWtRMV9wcjFXYWVzSFhSajNoOG4zU3poV1Fpa3Rud19qOWtnNGVTVENmZmZCbFI1YmNMcWdqNElDV2lwWDg3TTBSc1QxT01GNnlTWXV4eHh4Sl9vU25zSHhMSFR5b3htQzNNaHNWb2diRjd6d2ZB0gHPAUFVX3lxTE9Va0JhVUd4VWM4LVVQZVNDSDFhbFhZaG5sVEFEVGN2THFNdklrR0w2SU1BdGUzMExQcGROUVdTUWZhTzlFQ0pId3RMRWYweEx4RS14LXRCVm85eDdDeldvRGdDVG1acERxT1NpQnlIM1ZyTmZBcDBoQXR1eWc0eG5MMThycm1NUU1kMVVFZ3l1dVUxZkVReXRQNVBSVEZLYnB6Wng2ZW1MNnpGZXZzVnAwZEg1SnBja3ROV3lUdVhmYlllYW1PdlRMWFhyREJWVQ?oc=5",
       "note": "work, companies (angle: The promises made in 2021 are being quietly withdrawn, and the old posts are still up.)",
-      "_published": "2026-11-26T16:34:31+00:00"
+      "_published": "2026-11-29T04:31:01+00:00"
     },
     {
-      "trend": "Google responds to mass layoff reports in India: Here’s what the company has to say",
-      "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNFZ3a2VqTDlsRmozbU5hNHMxRU9XeUVqc3pQWnk0emdWT0Y0Z3kzVlZNR3UwMVhicEM0V3phQmdnblYxSzhmLXRxVFh5bFFrdkZsNDBwUjVhWFlneUEtRmtZWlVRSGRQMHRCTzg4Q0ppanlLdmNPc0hHSzUxYjF5MVNncTA4RHB4X3poYkYtX1JTLXVYa0VYT0JXZm9SYndoQVBfS2hfRDRRbzdIZmd2bDFVXzJMRHlXY01GaUxaQUdoUmNBZWRLZkhLQ2dYa0owbmV0NDNvUlBlLXFnT1lIb0lPdmxhUGxL0gHuAUFVX3lxTE1JNGt6cWQzbERVRHVSOWdJQ2lYY2padndub01McS1WVUZhUllaMUg4bGdvQXFXbUZjSm5VdFNLekxxdll1cHhoVW00b0dxSkxWOEpuWXBSWFN0dExsVzMwanl0Y3lKN2tlWXEzLTdvSkRaRWFsT25hM2gxYmR1ZFZXcnRSNktsTUtLVDg2WTJzbTRoc1hjRTJqSklBZWNIVzdGalcwUURmVnlNdXJzdllYQzR4UWI1YXBuQzlGa290TzREb3RTVmw0SHA4ZTEzbEVGSjdWcnZWRDVneTdicEpwWWdGNGlSRU94LS15bUE?oc=5",
-      "note": "work, companies (angle: The promises made in 2021 are being quietly withdrawn, and the old posts are still up.)",
-      "_published": "2026-11-24T12:48:20+00:00"
-    },
-    {
-      "trend": "Bengaluru founder moves to Chennai, reports better productivity: ‘Parents are here, rent is half",
-      "source": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRFpLZmFrVlZVV0l6MHdzb2VpekFtMHZjZWJycGxHODBWVF9zbXgtemx0UEdUY3BNcFVuV2RFZlFOcl93Q0JZSml1WVp5N0x5aEtHWVhqbEd0WU9hRHJ3OExzMFpXekdSM3B3MzNTcXQ3MTcwSC1rbUZYaDlhRzJCZVR2MkRZTHY5YUpncVJlN0ZPR2I5MlA3VUtCdzFzcEZpMThNUlcxbkw0WTBvWmJscjNWUi1HVzZkbktSejNqWTdobGduX2wtTGFVM2dHeGU3NmNGVUxkcjFRbzR5V1lBT3VZVExCbjktVVpwYkE5OFE5TkJsRXNMRldLem9fbm1OalA5bmVsc0xFU3huWE9rTUxuRWpvX3cybGo1cUpCUnVIX0daTWFQMVZ4OG9aXzdfekFYbzlLSlFRclMwNG1meTI3VmR3VTZyckpyMGJ6bmFzM0ZXWVZ0NTkzRklzSkhjVHJ5eTRna0t3MjBtNWlKeFh5d2N2QdIB9gJBVV95cUxQRFpLZmFrVlZVV0l6MHdzb2VpekFtMHZjZWJycGxHODBWVF9zbXgtemx0UEdUY3BNcFVuV2RFZlFOcl93Q0JZSml1WVp5N0x5aEtHWVhqbEd0WU9hRHJ3OExzMFpXekdSM3B3MzNTcXQ3MTcwSC1rbUZYaDlhRzJCZVR2MkRZTHY5YUpncVJlN0ZPR2I5MlA3VUtCdzFzcEZpMThNUlcxbkw0WTBvWmJscjNWUi1HVzZkbktSejNqWTdobGduX2wtTGFVM2dHeGU3NmNGVUxkcjFRbzR5V1lBT3VZVExCbjktVVpwYkE5OFE5TkJsRXNMRldLem9fbm1OalA5bmVsc0xFU3huWE9rTUxuRWpvX3cybGo1cUpCUnVIX0daTWFQMVZ4OG9aXzdfekFYbzlLSlFRclMwNG1meTI3VmR3VTZyckpyMGJ6bmFzM0ZXWVZ0NTkzRklzSkhjVHJ5eTRna0t3MjBtNWlKeFh5d2N2QQ?oc=5",
+      "trend": "Apple India Leases 11,890 Sq. Ft. Retail Space in Hyderabad at Rs. 18.50 Lakh Monthly Rent",
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTV9mcG5PZWRtZngxd0VqM0c2b2VrRzNadXNPX0FmcjZTSFUyUFR0NExxeU16MmFDcm5ZUnpVenhadURudk1PcVZlTzlXRjZwVmlQWk4xRVJDR2x2QWNtcmp0a0pVdTRqYzIxUHA0bjRZZG9QVWRoVlFJNFZsVVlJN3ROc0EybkRCMjBtaDNfTV9hN2JGdUNGeEJ0ZFpyc2tJN1RObEdiVWFsa1BFcTM2aFRWdWNSR0E3RVBCQ1ZZQ1Y0a2lZcFR3?oc=5",
       "note": "home, companies (angle: Renting stopped being temporary. The landlord runs a faster compensation cycle than the employer.)",
-      "_published": "2026-11-24T11:33:48+00:00"
+      "_published": "2026-11-28T09:52:37+00:00"
     },
     {
-      "trend": "Wipro, TCS, Infosys push Nifty IT to 33,000 mark",
-      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVd1aHZ2UUZNbThlVGo3Sy1EcnFJeEtuMWkweTVScHRWTkxYQ0hkSjRGa0VGbTNhUndaZzZlTFpOOFlmU2pCbnhybXJHRTl4ZzRNemRnWVk1ZjBrclZINGRNOGNHVFVzbDByZ3gzMlk0aDFKdHhnQktoNlc0UVhKM1dpNmlPb0lDdEpnYlE1ZE5vVFhw?oc=5",
+      "trend": "Google to rent more SpaceX compute",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3VNWXI4ZkJXUnkweUgzZUpkamU5WFNzcW05b09HM3A5VjhPTkJ1M3l4ZTBTdHM2aDh6V0tGZkJhdVo0NW9qZHkxcE1GWnNkR1VLdXpGb05DOXQxQVRYNVBMT1lwUFVsNndHSk9aY1lvWXY4VE4xT3VkQ3lsMGVEUF9pSHhPNW43TTRJSE1uLWdhc1NBUnJRcjIxb3NKamJGdkNUWkV1Y3dYd1dpcFNDelJwbXFiSGtk0gG-AUFVX3lxTE9pRWJGTlhnT1Z6c2ZHYnVGbUVqQlpaZGN6NFl4WHdYR3VfLTZsVEY4TzFiejI1aDBBajI2Tm0tNWlFTG42X21TWF9EWUNFbXBHVEtwQ3NTOTBET3FqZlVuR0lyYlZYd01oOWRUcFdPMU1JdVZQU0M2TGNJUDNBMG92UjBCY3JnZEF0ay1FLU1wc2VnVkQzQ1QwUDJ6Y0Rpd3NFRURjbFpUbFk3NXFzZDhSXzQ5bUVoU0Y3ZTdzREE?oc=5",
+      "note": "home, companies (angle: Renting stopped being temporary. The landlord runs a faster compensation cycle than the employer.)",
+      "_published": "2026-11-29T01:43:00+00:00"
+    },
+    {
+      "trend": "S&P 500 Slips Into Correction as Nvidia Turmoil and Anthropic's $1.8 Trillion IPO Rattle AI Trade",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LU3NCbFhIa3d2ajBLd0t3aFZZYmYxS0R5bDBRcEdFc0hXbTQ5dDR2alJuWk55ZWlWVnZNTkN3OXNqNGZzNjFwU3RqMUM5ak5tWmotVVF2TlVXVFBBWnhjTVMxS1VhNjV2blY0RnM4RTFOSnBXNHc?oc=5",
       "note": "markets, companies (angle: Everyone is a long-term investor until the first red day. Laugh at our own investor behaviour — the app opened 14 times, the SIP paused and unpaused — never at anyone's real loss, never a tip.)",
-      "_published": "2026-11-26T06:50:14+00:00"
+      "_published": "2026-11-29T09:25:00+00:00"
     },
     {
-      "trend": "Rift with Walmart over IPO plan, Flipkart CEO quits",
-      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ0p3TmZuZ2xjV3ZQLTc3TS1JNW9rcW9SVTFsY2xXeG5FOEJlLVB5bDVoQmZHRktqclhaMGhJQkpMNlZnZS0zYXVPdHN2V2l5aVRPTFZsWjh2N01CbzV5TGlVRGktYlFWUWt2blZRMHRMNUc1azQ2bVp4eHhWd1JnYTRhT1NBY3FScVNkckQ3cEpoeExJT2tBU3YwMjlaSkt0RWwzeHRoaGdqYkx2WVBfcTlmNVUyV21SYmo1REpGeVpmMXlqYnNrOFhWWTNzVUlfbGfSAdcBQVVfeXFMTWJBbzgzNXNUaG9qSjItSmRuRzZvTGhyUEdtMWpkQjNNd2hlbXFCdzU5TnYxMzR2VjFRQzNZb05USDlxV010UC0tSk5xMVNkTnpSX1BfNXVPMm5qZ3ItRUxvbDNfaDlGUjloMzVuMTZENE42NG5oWFJISWt5dnVIWkVMd1JWbW5GakpkWHhZVmJiODNqOUxzQ2xyZVROcWRpNnA3VDVfc2tia1ZId1JWMGVsVlJyMVB5RDdnQWdpcmR5Z0VfNHdMM0hmZFlmY1EtRHVtQ0cycU0?oc=5",
+      "trend": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia)",
+      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEpRM2VpTXBVLXVudktrYm1waUhSN2s5UnE5R0ZLSkZVTE0wbEh5bURFdUxmOE11bW5PRGJxR3dSSTdXd1F5dnVXX1NmN19YdnptV1NyRlNRSDNNcHdDMzQ4VVdla2VqelU2QUEzMFVvMWNhZGN0dlhUZVY1elBoSFBQNzlOSWR1Z1lKSG0tUkp1VFU?oc=5",
       "note": "markets, companies (angle: Everyone is a long-term investor until the first red day. Laugh at our own investor behaviour — the app opened 14 times, the SIP paused and unpaused — never at anyone's real loss, never a tip.)",
-      "_published": "2026-11-26T04:24:00+00:00"
+      "_published": "2026-11-29T11:05:02+00:00"
     },
     {
-      "trend": "A 26/11 lesson, an answer at sea, and now Rs 3,412-cr IPO in sight. Sagar Defence founder tells the story",
-      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaDJsMFpBdlhfZHRxek1HandJWkZMTFhHY2M4bmQ2bE5RQk1mbThJLUh3NnJRa3pVTlJUcTFNRDhSajVkZXVYUVVudl9BQnpHbVBCTmF1by1tbEI0anJIbkJLRkxsdlYxclFuY0otX3ZYaDhxNnY3OS1qOVRlN0JoaXpkME5jcV8xMzJFN1RhTDBqbVpydlRHNTRON3lLUkh6ekc4M09RNXNGcHZPekg1cHVKdkw2UjZsN3E1aG5ZcWFCUS1nRVNKRFhIakI0d0MxOHdOS9IB2gFBVV95cUxNNXAtLWZUVmk2dlJMWjZ5dS1PanlaeFRjVWNuLUk4QWNCNVJPaUNGaGdUMnFUQTNULTlmQnBLanloTVh6b0RFLUpwTlpHQmNyYmJTb21HRnVXQTFyczBkbzM3Ry1TOHEyeVR2NkdxM3R4NndMaUxsa2kwamZTQWpGSjZkU01YQnJUbUJTTUVfQlljUFp2RC1YYW1rOHhXUkdyc21sMm1Cek1DVTVJdV9BR0gtYVA0NGNrRFl1WkV5Sjg0aDNSUFpfaTFKcmpXRUFjeVlydnBDS0VsUQ?oc=5",
-      "note": "markets, companies (angle: Everyone is a long-term investor until the first red day. Laugh at our own investor behaviour — the app opened 14 times, the SIP paused and unpaused — never at anyone's real loss, never a tip.)",
-      "_published": "2026-11-26T09:15:45+00:00"
+      "trend": "Swiggy's Instamart plans 340 layoffs as it steps up AI adoption: Report",
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQanM2YjZRUlNVX2VrbnJuUDFpYkZuZm4wNFBremk2cHdPZVNxa19PY2pfYWNuYkN6ZUlQdTN1ZHpiQjItNHdqUVVXQVFNNUZaUWEwV3ZYUFR6QVI2dlZ0QkNyVFdfQjNFS1N2dXp0YWNLdVQ0NTZpNGVWMTZHeVVZd0RVbzlhcE53aGhCWm9UNmd3QUp0Ml9KTURCLUM0WWdRWXJRa0g0a2JDSE5hWmp6amo4V2NPQ21hZ0NtWDQ1OGlLdkNSYXfSAcsBQVVfeXFMTTRDLWdNaU90aGVuWFozU3JDWmthZDJ5UnRWZ3FHNWVjc3JnZWtUdW5YSGloNGxtY25RdUllc0l3QkY0N1Vwb1FUcFlQaWljYkd2ZlloZlBHclFKNExSZm1FQ29SVkpLQnViUWRZb09OZU1KdW9uMUg5aDlYanZKWXlsMURfbm82UDE1ZHQ0cE9jbEdwUmJOUGZUeC1pMHVUQjhWZ19qcW9iTjAyZndHX2xwT1Izb3h1TFYwT1R1cm1lOHVfRWpVeEhQdjQ?oc=5",
+      "note": "companies, consume (angle: Big companies and famous bosses behave exactly like our office, our family group and our friend circle — just with more zeroes. A CEO out and back in a week; your leave approval takes longer.)",
+      "_published": "2026-11-27T06:46:08+00:00"
     },
     {
-      "trend": "India VIX Ends Flat at 17.68 as Sensex Rallies 1,500 Points",
-      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHRRMTNPTHFFRXBCaThKbmllY0sxNVZNRFI0WW9hVVZjdGRoTzFnbGtSaXJxbmttTjBuUlh5dFZ0VGE0SXlwSXV2b3B6RVRTYVRyckowc0RKZk9lMzg3OWgxMXozTUdTbmh6c1R6Vmd3azV4NUxrdV8tQjBNakRnclhDOFR1SE1Na1cxeW5UMFk3UnJGNFU0R2lQRXZ2dDRsbW8tbDhRZzhfdmw5?oc=5",
-      "note": "home, markets (angle: Renting stopped being temporary. The landlord runs a faster compensation cycle than the employer.)",
-      "_published": "2026-11-25T10:18:32+00:00"
+      "trend": "Pick 'n Save, Metro Market owner Kroger begins corporate layoffs as dozens of roles are listed in India",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0NmNG0xNUd4QW5Ob3ZXakNKWVdsYTZwS0liZS1fdnA3TG1ZLThRRC1kTzRVaV9jVUtQNy1laTJUZ0VjYnB6MWhtMnYxeEJiUGNkZXNvTzFObm5qZVZ1akJGdGhuczBFSnFjMEV4M1ZaQnptU2lkM2x0emlaUUhqT09oeXVUdFEzNU9UNXBOTFBfMHN0bWVvWTJNR2YtaEVjZmxuXzRhRkFGQQ?oc=5",
+      "note": "companies, city (angle: Big companies and famous bosses behave exactly like our office, our family group and our friend circle — just with more zeroes. A CEO out and back in a week; your leave approval takes longer.)",
+      "_published": "2026-11-27T16:54:00+00:00"
     }
   ]
 }

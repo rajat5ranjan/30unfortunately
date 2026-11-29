@@ -1,0 +1,114 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Nifty Is 'Daal Chawal', Global Stocks Are 'Pizza And Noodles': Edelweiss Mutual Fund CEO Radhika Gupta",
+      "context": "Financial institutions use homely food metaphors to brand basic market risk as wholesome family routine.",
+      "angle": "Fund managers label high-fee domestic equity funds like comfort food so you do not ask about the management ratio.",
+      "landing_options": [
+        {
+          "line": "Expense ratio: 2.15%.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The thali is empty.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ghar ka khana costs extra.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Daal main kuch kaala hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Your mutual fund manager called your index fund daal chawal.",
+        "SIP date — 5th.\nPortfolio red — 6th.\nManagement fee deducted — 7th.\nAdvice — stay invested for 15 years.",
+        "Ghar ka khana costs extra."
+      ],
+      "caption": "Send this to the friend who has four financial apps and one thali.",
+      "trigger": "stock_market",
+      "target": "marketing",
+      "structure": "terms_and_conditions",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "nifty sip",
+        "mutual fund",
+        "diet plan"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkl5RTZNa3NfVzV0blhfdUZaOWt4cU5zUDA0U01JZWVFWnlHamlzRWJKRHkzcmhXTEp4Y0h6b0lhSEY4V1BHc2pFYzl5MnNJcWRFOFVkcDlZUFktNkxIOGR6ZTRCWGdqaHZHRDNWam9CUHgyVnNSTnM2Znl5LU5DZkJ4NHFYUDd1dmZtbXdaU0VmbkJBQUtSUGxfMS1NWTZweVNEUTFQWnZHUC1MY1NxZHVkRERSNUc1ejdId25oc2JtbGU3WFhnd0tyYnpySlNWV19rTDk1Z9IB3wFBVV95cUxPY3Ntb0VvVk1HRFJyM1F2ZlR1cVR2Z1NlR3NicEJadGVkVUgtU3JWSUVCYWxwcXZ2SDhLOHhESGFVUmpXcmpJaThHWlRSXzc2aGM4ZDNaY25ibVdIby1RallXVG5jTDZ5ZTlRSVJaVHo1UzJqVVI0Ym9RRWtPMVFuYVdiZlpSMFZDOFQxanNGVk52Q0xLM0lPb0UzT0lIM1ZnVm5TWk41bHZ2RlBGUzdyNlZmTUFfR1NXc3h0OU9RalV3b1Z5amNnTUJ4QzRmRGVFbl9BUk5OX2cwM3U4VGg4?oc=5",
+      "tweet": {
+        "setup": "Mutual fund CEO called domestic stocks daal chawal and foreign stocks pizza.",
+        "punch": "My portfolio is currently a cold samosa from yesterday."
+      },
+      "chat": {
+        "title": "Desi Investors Club",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Bhai Nifty main SIP chalu rakho. Daal chawal hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mera daal chawal har Monday ko 400 point gir jata hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Global stocks main daala tha. Pizza cold ho gaya.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Fund manager ne bill le liya.",
+            "kind": "text"
+          }
+        ]
+      },
+      "notify": {
+        "time": "10:00 AM",
+        "date": "Thursday",
+        "items": [
+          {
+            "app": "bank",
+            "title": "SIP Debited",
+            "text": "Rs 5,000 debited for Nifty Daal Chawal Fund.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "news",
+            "title": "Market Alert",
+            "text": "Sensex down 800 points. CEO says eat home food.",
+            "time": "10:15 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Management Fee",
+            "text": "Fee deducted for serving cold financial advice.",
+            "time": "10:30 AM"
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "landing_replaced": "Expense ratio: 2.15%.",
+      "id": "g128",
+      "rank_score": 57,
+      "rank_verdict": "The joke is just a familiar gripe about mutual fund fees dressed in food metaphors, and the best landing puts untranslated Hindi in the final line where it stops travelling.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 2,
+        "notify": 2
+      },
+      "style": "card",
+      "style_why": "fit 3, 4 of last 14; only option"
+    }
+  ]
+}

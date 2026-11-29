@@ -1,0 +1,87 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Swiggy's Instamart plans 340 layoffs as it steps up AI adoption: Report",
+      "context": "Quick commerce platforms automate operations to cut costs while delivery times remain subject to urban traffic congestion.",
+      "angle": "Tech platforms deploy AI to replace headcount while basic physical delivery realities remain unchanged.",
+      "landing_options": [
+        {
+          "line": "Dhaniya is still missing.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "AI cannot cross Silk Board.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Delivery fee: ₹35.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The rider is offline.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "10-minute grocery app implemented AI for efficiency.",
+        "Order placed — 9:00 AM.\nAI model deployed — 9:02 AM.\n340 roles restructured — 9:05 AM.\nRider stuck in traffic — 9:45 AM.",
+        "Dhaniya is still missing."
+      ],
+      "caption": "Somebody in your flat group chat is currently waiting for curry leaves.",
+      "trigger": "app",
+      "target": "app",
+      "structure": "customer_support",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "quick commerce",
+        "grocery delivery",
+        "layoff news"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQanM2YjZRUlNVX2VrbnJuUDFpYkZuZm4wNFBremk2cHdPZVNxa19PY2pfYWNuYkN6ZUlQdTN1ZHpiQjItNHdqUVVXQVFNNUZaUWEwV3ZYUFR6QVI2dlZ0QkNyVFdfQjNFS1N2dXp0YWNLdVQ0NTZpNGVWMTZHeVVZd0RVbzlhcE53aGhCWm9UNmd3QUp0Ml9KTURCLUM0WWdRWXJRa0g0a2JDSE5hWmp6amo4V2NPQ21hZ0NtWDQ1OGlLdkNSYXfSAcsBQVVfeXFMTTRDLWdNaU90aGVuWFozU3JDWmthZDJ5UnRWZ3FHNWVjc3JnZWtUdW5YSGloNGxtY25RdUllc0l3QkY0N1Vwb1FUcFlQaWljYkd2ZlloZlBHclFKNExSZm1FQ29SVkpLQnViUWRZb09OZU1KdW9uMUg5aDlYanZKWXlsMURfbm82UDE1ZHQ0cE9jbEdwUmJOUGZUeC1pMHVUQjhWZ1_jqWobTjAyZndHX2xwT1Izb3h1TFYwT1R1cm1lOHVfRWpVeEhQdjQ?oc=5",
+      "tweet": {
+        "setup": "Quick commerce app laid off 340 people to adopt AI.",
+        "punch": "The AI still assigned my 10-minute order to a driver 6 km away."
+      },
+      "notify": {
+        "time": "9:30 AM",
+        "date": "Friday",
+        "items": [
+          {
+            "app": "food",
+            "title": "Order Confirmed",
+            "text": "10-minute grocery delivery optimized by AI.",
+            "time": "9:30 AM"
+          },
+          {
+            "app": "news",
+            "title": "Tech Update",
+            "text": "Instamart cuts roles to boost algorithm speeds.",
+            "time": "9:35 AM"
+          },
+          {
+            "app": "food",
+            "title": "Delivery Delay",
+            "text": "Driver is searching for landmark. ETA: 40 mins.",
+            "time": "9:50 AM"
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g126",
+      "rank_score": 78,
+      "rank_verdict": "The timeline nonsensically claims an AI rollout and 340 layoffs happened in the five minutes after you ordered groceries, and the punchline relies on an untranslated local item.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "notify": 2
+      },
+      "style": "card",
+      "style_why": "fit 3, 3 of last 12; only option"
+    }
+  ]
+}

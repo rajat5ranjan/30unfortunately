@@ -1,0 +1,84 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Swiggy's Instamart plans 340 layoffs as it steps up AI adoption: Report",
+      "context": "Corporate AI adoption is framed as strategic advancement while operational staff carry the burden.",
+      "angle": "Corporate job descriptions claim AI empowers workers, right before automated notifications replace them.",
+      "landing_options": [
+        {
+          "line": "The prompt took your desk.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Cost optimization complete.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "HR sent a webinar link.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Please clear your locker.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Company update: AI adoption will streamline team synergies.",
+        "Townhall slide 1 — Innovation at scale.\nTownhall slide 2 — Upskilling our workforce.\nTownhall slide 3 — 340 calendar invites titled \"Quick Sync\".",
+        "Please clear your locker."
+      ],
+      "caption": "Tag the colleague who has had three \"quick syncs\" scheduled this week.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "tech layoffs",
+        "ai automation",
+        "office culture"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQanM2YjZRUlNVX2VrbnJuUDFpYkZuZm4wNFBremk2cHdPZVNxa19PY2pfYWNuYkN6ZUlQdTN1ZHpiQjItNHdqUVVXQVFNNUZaUWEwV3ZYUFR6QVI2dlZ0QkNyVFdfQjNFS1N2dXp0YWNLdVQ0NTZpNGVWMTZHeVVZd0RVbzlhcE53aGhCWm9UNmd3QUp0Ml9KTURCLUM0WWdRWXJRa0g0a2JDSE5hWmp6amo4V2NPQ21hZ0NtWDQ1OGlLdkNSYXfSAcsBQVVfeXFMTTRDLWdNaU90aGVuWFozU3JDWmthZDJ5UnRWZ3FHNWVjc3JnZWtUdW5YSGloNGxtY25RdUllc0l3QkY0N1Vwb1FUcFlQaWljYkd2ZlloZlBHclFKNExSZm1FQ29SVkpLQnViUWRZb09OZU1KdW9uMUg5aDlYanZKWXlsMURfbm82UDE1ZHQ0cE9jbEdwUmJOUGZUeC1pMHVUQjhWZ1_jqWobTjAyZndHX2xwT1Izb3h1TFYwT1R1cm1lOHVfRWpVeEhQdjQ?oc=5",
+      "tweet": {
+        "setup": "Our company announced AI will complement human talent.",
+        "punch": "My compliment arrived as an offboarding checklist."
+      },
+      "chat": {
+        "title": "Team Alpha - Official",
+        "messages": [
+          {
+            "from": "HR - Priya",
+            "text": "Team, excited to launch our AI operational workflow!",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Priya ma'am, list main mera naam automation bucket main kyu hai?",
+            "kind": "text"
+          },
+          {
+            "from": "HR - Priya",
+            "text": "Please join the Zoom link at 4 PM.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "landing_replaced": "The prompt took your desk.",
+      "id": "g129",
+      "rank_score": 50,
+      "rank_verdict": "The layoff reveal already happens on slide two with the 340 Quick Sync invites, leaving no surprise for the ending and making the whole post read like a bleak sigh.",
+      "style_fit": {
+        "card": 2,
+        "tweet": 2,
+        "chat": 2
+      },
+      "style": "card",
+      "style_why": "fit 2, 5 of last 15; only option"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Nifty Is 'Daal Chawal', Global Stocks Are 'Pizza And Noodles': Edelweiss Mutual Fund CEO Radhika Gupta",
+      "context": "Urban 30-year-olds open investment tracking apps multiple times during market drops while pretending to be long-term compounders.",
+      "angle": "You claim your investments are a disciplined daily staple, but check the red screens with panic.",
+      "landing_options": [
+        {
+          "line": "App opened 14 times.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Zero compounding. High BP.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Papa was right about FD.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Breakfast skipped.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "\"Main long-term value investor hoon.\"",
+        "Nifty down 1% — opens app.\nNifty down 2% — pauses SIP.\nNifty up 0.1% — posts on LinkedIn about discipline.",
+        "Papa was right about FD."
+      ],
+      "caption": "You know who opened their trading app during lunch.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "dialogue",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock crash",
+        "portfolio tracker",
+        "nifty index"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkl5RTZNa3NfVzV0blhfdUZaOWt4cU5zUDA0U01JZWVFWnlHamlzRWJKRHkzcmhXTEp4Y0h6b0lhSEY4V1BHc2pFYzl5MnNJcWRFOFVkcDlZUFktNkxIOGR6ZTRCWGdqaHZHRDNWam9CUHgyVnNSTnM2Znl5LU5DZkJ4NHFYUDd1dmZtbXdaU0VmbkJBQUtSUGxfMS1NWTZweVNEUTFQWnZHUC1MY1NxZHVkRERSNUc1ejdId25oc2JtbGU3WFhnd0tyYnpySlNWV19rTDk1Z9IB3wFBVV95cUxPY3Ntb0VvVk1HRFJyM1F2ZlR1cVR2Z1NlR3NicEJadGVkVUgtU3JWSUVCYWxwcXZ2SDhLOHhESGFVUmpXcmpJaThHWlRSXzc2aGM4ZDNaY25ibVdIby1RallXVG5jTDZ5ZTlRSVJaVHo1UzJqVVI0Ym9RRWtPMVFuYVdiZlpSMFZDOFQxanNGVk52Q0xLM0lPb0UzT0lIM1ZnVm5TWk41bHZ2RlBGUzdyNlZmTUFfR1NXc3h0OU9RalV3b1Z5amNnTUJ4QzRmRGVFbl9BUk5OX2cwM3U4VGg4?oc=5",
+      "tweet": {
+        "setup": "Told everyone my SIP strategy is like daal chawal.",
+        "punch": "Checked my portfolio 14 times before lunch."
+      },
+      "comments": {
+        "source": "Desi Finance Tips",
+        "post": "Nifty is daal chawal. Hold for 20 years for wealth creation.",
+        "items": [
+          {
+            "user": "vikram_90",
+            "text": "Bhai daal bohot mehangi ho gayi hai."
+          },
+          {
+            "user": "sneha_trades",
+            "text": "20 years? Main 20 minute mein app delete kar deta hoon."
+          },
+          {
+            "user": "amit.wealth",
+            "text": "SIP paused. Money spent on actual daal chawal.",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2026-11-29",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "landing_replaced": "App opened 14 times.",
+      "id": "g127",
+      "rank_score": 74,
+      "rank_verdict": "Putting the funniest beat about posting LinkedIn discipline after a 0.1% bump in the middle leaves the ending stuck with a predictable FD cliché.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 3
+      },
+      "style": "comments",
+      "style_why": "fit 3, 1 of last 13; over card 2.4"
+    }
+  ]
+}
