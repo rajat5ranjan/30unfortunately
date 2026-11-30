@@ -194,12 +194,8 @@ def current_window(now: Optional[datetime] = None) -> Optional[Dict[str, Any]]:
     return None
 
 
-def window_used(conn, w: Dict[str, Any], now: Optional[datetime] = None) -> bool:
-    """Has something already published in this window today?
-
-    This is what makes polling safe: every poll inside an open window tries,
-    and the first one that finds the slot empty fills it.
-    """
+def window_post(conn, w: Dict[str, Any], now: Optional[datetime] = None) -> Optional[str]:
+    """The id of what published in this window today, or None."""
     now = now or local_now()
     off = timedelta(minutes=int(cfg("publish_utc_offset_minutes", 330)))
     a, b = _hhmm(w["after"]), _hhmm(w["before"])
@@ -212,8 +208,50 @@ def window_used(conn, w: Dict[str, Any], now: Optional[datetime] = None) -> bool
         except ValueError:
             continue
         if at.date() == now.date() and a <= at.time() < b:
-            return True
-    return False
+            return row["id"] or "?"
+    return None
+
+
+def window_used(conn, w: Dict[str, Any], now: Optional[datetime] = None) -> bool:
+    """Has something already published in this window today?
+
+    This is what makes polling safe: every poll inside an open window tries,
+    and the first one that finds the slot empty fills it.
+    """
+    return window_post(conn, w, now) is not None
+
+
+def todays_windows(conn, now: Optional[datetime] = None) -> List[Dict[str, Any]]:
+    """Each window today with its state, for the Pages site: posted (and what),
+    open, later, or missed."""
+    now = now or local_now()
+    out = []
+    for w in sorted(cfg("publish_windows", []), key=lambda x: x["after"]):
+        pid = window_post(conn, w, now)
+        if pid:
+            state = "posted"
+        elif now.time() < _hhmm(w["after"]):
+            state = "later"
+        elif now.time() < _hhmm(w["before"]):
+            state = "open"
+        else:
+            state = "missed"
+        out.append(dict(w, state=state, post=pid))
+    return out
+
+
+def upcoming_slots(conn, n: int, now: Optional[datetime] = None) -> List[Tuple[datetime, Dict[str, Any]]]:
+    """(day, window) for the next n posts, in order, if every window from now
+    on is filled: today's open and later ones first, then the days after."""
+    now = now or local_now()
+    wins = sorted(cfg("publish_windows", []), key=lambda x: x["after"])
+    out = [(now, dict(w, state=w["state"])) for w in todays_windows(conn, now)
+           if w["state"] in ("open", "later")]
+    day = now
+    while len(out) < n and wins:
+        day = day + timedelta(days=1)
+        out += [(day, w) for w in wins]
+    return out[:n]
 
 
 def last_publish_local(conn) -> Optional[datetime]:

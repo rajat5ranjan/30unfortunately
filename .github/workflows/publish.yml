@@ -134,7 +134,16 @@ jobs:
       # The commit is the persistence layer AND the keepalive: GitHub disables a
       # scheduled workflow after 60 days with no commit on the default branch.
       # Only the polls that did something reach it, which is enough — two a day.
+      # So the Pages site shows the window as posted straight away instead of
+      # at the next metrics run. Best-effort: a failed rebuild must never stop
+      # the commit, which is what records that the post went out.
+      - name: Refresh the Pages site
+        if: steps.due.outputs.go == 'yes'
+        run: |
+          pip install -q PyYAML Pillow && python3 render.py --sheet-only \
+            || echo "::warning::page not rebuilt; metrics will do it"
+
       - name: Commit state
         if: steps.due.outputs.go == 'yes'
         run: |
-          tools/commit_state.sh "state: $(date -u +%Y-%m-%dT%H:%MZ)" posts.db
+          tools/commit_state.sh "state: $(date -u +%Y-%m-%dT%H:%MZ)" posts.db docs/index.html

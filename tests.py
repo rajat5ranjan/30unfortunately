@@ -146,6 +146,23 @@ class Waiting(unittest.TestCase):
         last = self.wins()[-1]
         self.assertIsNone(self.run_with(self.at(last["before"], 5)))
 
+    def test_schedule_for_the_page(self):
+        first, second = self.wins()[:2]
+        real = publish.window_post
+        publish.window_post = lambda conn, w, n=None: "g900" if w["name"] == first["name"] else None
+        try:
+            now = self.at(first["before"], 30)
+            states = [(w["name"], w["state"], w["post"])
+                      for w in publish.todays_windows(None, now)]
+            self.assertEqual(states[0], (first["name"], "posted", "g900"))
+            self.assertEqual(states[1][1], "later")
+            slots = publish.upcoming_slots(None, 3, now)
+            self.assertEqual([(d.date() - now.date()).days for d, _ in slots], [0, 1, 1])
+            self.assertEqual([w["name"] for _, w in slots],
+                             [second["name"], first["name"], second["name"]])
+        finally:
+            publish.window_post = real
+
     def test_two_windows_a_day(self):
         self.assertEqual(len(self.wins()), 2)
 

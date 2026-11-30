@@ -285,6 +285,19 @@ p.sub{margin:0 0 28px;color:#5E5849;font-size:14px}
 .tag{position:absolute;top:10px;left:10px;z-index:2;font:700 11px/1 'Bricolage Grotesque',system-ui,sans-serif;
 letter-spacing:.7px;text-transform:uppercase;background:#FBF9F4;color:#15140F;padding:6px 9px;border-radius:999px}
 .tag.next{left:auto;right:10px;background:#D8451F;color:#FBF9F4}
+.slot{margin:0 0 10px;font-size:13px;font-weight:700;color:#5E5849}
+.slot.first{color:#D8451F}
+.sched{background:#FBF9F4;border-radius:12px;padding:16px 18px;margin:0 0 22px;
+box-shadow:0 3px 12px rgba(21,20,15,.08)}
+.sched .lead{margin:0 0 12px;font-weight:700;font-size:16px}
+.wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.win{border:1.5px solid #E2DCCD;border-radius:10px;padding:10px 12px;display:flex;
+flex-direction:column;gap:3px}
+.win b{font-size:15px}.win span{font-size:13px;color:#5E5849}
+.win i{font-style:normal;font-size:12px;font-weight:700;color:#9A9384}
+.win.posted i{color:#2F7D4F}.win.open{border-color:#D8451F}.win.open i{color:#D8451F}
+.win.missed i{color:#B23A2A}
+.sched .fine{margin:12px 0 0;font-size:12px;color:#6E675A}
 .script{font-size:13px;line-height:1.45;margin:12px 0 0;color:#15140F}
 .script .who{font-weight:700;color:#6E675A}
 .script p{margin:0 0 6px}
@@ -391,6 +404,50 @@ def dashboard() -> Dict[str, str]:
         return {}
 
 
+def _slot_label(day, today, w) -> str:
+    """'tonight', 'tomorrow morning', 'Wed 2 Dec, evening'."""
+    gap = (day.date() - today.date()).days
+    if gap == 0:
+        return "tonight" if w["name"] == "evening" else "today, %s" % w["name"]
+    if gap == 1:
+        return "tomorrow %s" % w["name"]
+    return "%s, %s" % (day.strftime("%a %-d %b"), w["name"])
+
+
+def schedule(n: int) -> Tuple[str, List[str]]:
+    """The posting windows as a strip for the Queue tab, and the slot each of
+    the next n queued reels lands in if every window is filled.
+
+    Best-effort, like the buttons: a page without it still works. The page is
+    a static file, so the strip says when it was drawn.
+    """
+    try:
+        import publish
+        import store
+        conn = store.connect()
+        now = publish.local_now()
+        wins = publish.todays_windows(conn, now)
+        slots = publish.upcoming_slots(conn, n, now)
+    except Exception as e:
+        print("contact sheet: no schedule (%s)" % e)
+        return "", []
+    word = {1: "One", 2: "Two", 3: "Three"}.get(len(wins), str(len(wins)))
+    chips = []
+    for w in wins:
+        state = {"posted": "posted %s &#10003;" % escape(w["post"] or ""),
+                 "open": "open now", "later": "later today",
+                 "missed": "missed"}[w["state"]]
+        chips.append('<div class="win %s"><b>%s</b><span>%s&ndash;%s IST</span>'
+                     '<i>%s</i></div>'
+                     % (w["state"], w["name"].capitalize(), w["after"], w["before"], state))
+    box = ('<div class="sched"><p class="lead">%s posts a day, one per window.</p>'
+           '<div class="wins">%s</div>'
+           '<p class="fine">A run that arrives early waits for its window to open. '
+           '<b>Post now</b> skips the wait. As of %s IST.</p></div>'
+           % (word, "".join(chips), now.strftime("%-d %b, %H:%M")))
+    return box, [_slot_label(d, now, w) for d, w in slots]
+
+
 def release_url(name: str) -> str:
     return "https://github.com/%s/releases/download/reels/%s" % (control.repo(), name)
 
@@ -475,27 +532,30 @@ def write_contact_sheet(posts: List[Dict[str, Any]], handle: str) -> None:
     # Posting order, so the first card is the one that ships next.
     order = list(status)
     posts.sort(key=lambda p: order.index(p["id"]) if p.get("id") in order else 1e9)
+    sched, slots = schedule(len(posts))
     cards = []
     for i, p in enumerate(posts):
         pid = p.get("id") or "c%03d" % (i + 1)
         style = p.get("style") or "card"
         cards.append(
-            '<div class="post">%s'
+            '<div class="post">%s%s'
             '<div class="meta"><b>%s</b> &middot; %s &middot; satire %s%s<br>%s</div>'
             '%s%s</div>'
-            % (reel_preview(pid, style, first=(i == 0)), pid, p.get("structure", ""),
+            % ('<p class="slot%s">Goes out %s</p>' % (" first" if i == 0 else "", escape(slots[i]))
+               if i < len(slots) else "",
+               reel_preview(pid, style, first=(i == 0)), pid, p.get("structure", ""),
                p.get("satire_level", ""),
                " &middot; hinglish" if p.get("hinglish") else "",
                escape(p.get("angle", "")), script_html(p, style),
                control.bar(pid, status.get(pid))))
-    queue = (
+    queue = sched + (
         '<p class="sub">In posting order: the first one ships next. Tap a reel to '
         'play it. %s</p>%s'
         % (("%d already published, skipped or unused are not listed &mdash; "
             "`publish.py posts` prints them one by one." % gone) if gone else "",
            ('<div class="grid">%s</div>' % "".join(cards)) if cards else
            '<p class="sub">Nothing is waiting. generate refills the queue when it '
-           'drops below six.</p>'))
+           'drops below four.</p>'))
     if tabs.get("candidates"):
         queue += ('<section class="dash" style="margin-top:30px"><h2>Today&rsquo;s '
                   'candidates</h2>%s</section>' % tabs["candidates"])
