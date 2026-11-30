@@ -35,20 +35,15 @@
     {
       "name": "morning",
       "after": "08:30",
-      "before": "12:30"
-    },
-    {
-      "name": "afternoon",
-      "after": "15:00",
-      "before": "18:45"
+      "before": "14:30"
     },
     {
       "name": "evening",
       "after": "19:30",
-      "before": "22:45"
+      "before": "23:45"
     }
   ],
-  "_note_windows": "Windows, not instants, and the deadline is the part that moved. GitHub does not deliver the cron it is given: from 2026-09-18 12:58 to 18:19 the */20 publish poll was due ~16 times and ran ONCE, and generate's schedule has fired once in its life. The 15:00-17:00 window was missed outright with a post sitting in the queue. So 'after' is still the researched best time and nothing publishes before it — 'before' is now hours later, because a window only catches a poll if it is wide enough to be hit. min_publish_gap_minutes is the cost of that: widening the deadlines put the end of one window within an hour of the next window's start, and two posts in one hour compete for the same audience. --now ignores it. A fixed UTC offset rather than a timezone name because IST has no DST.",
+  "_note_windows": "Two a day since 2026-11-30: morning and evening. Across the 97 v1 posts evening had the best median reach (20.5) and morning and afternoon tied (12.5 vs 12), so the afternoon window went. Publishing no longer depends on a cron landing inside a window: publish.yml's wait job sleeps until the next window opens (up to 5.5h ahead), and publish also wakes whenever metrics, generate or assets finish. Earlier history: Windows, not instants, and the deadline is the part that moved. GitHub does not deliver the cron it is given: from 2026-09-18 12:58 to 18:19 the */20 publish poll was due ~16 times and ran ONCE, and generate's schedule has fired once in its life. The 15:00-17:00 window was missed outright with a post sitting in the queue. So 'after' is still the researched best time and nothing publishes before it — 'before' is now hours later, because a window only catches a poll if it is wide enough to be hit. min_publish_gap_minutes is the cost of that: widening the deadlines put the end of one window within an hour of the next window's start, and two posts in one hour compete for the same audience. --now ignores it. A fixed UTC offset rather than a timezone name because IST has no DST.",
   "min_publish_gap_minutes": 90,
   "reel_audio": true,
   "_note_audio": "Synthesised in audio.py from the same plan() that draws the frames, so the keystroke ticks cannot drift off the typing. Sines only, every envelope a raised cosine, nothing below ~170 Hz that a phone speaker would swallow. Set false and encode() goes back to muxing silence — the stream stays either way, because a reel with no audio stream has historically been rejected outright.",

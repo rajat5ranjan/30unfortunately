@@ -1,29 +1,33 @@
 name: publish
 
-# Polls three times an hour and publishes on the first poll inside a window that
-# has not been used today. The windows live in config.json (08:30-12:30,
-# 15:00-18:45 and 19:30-22:45 IST).
+# Two posts a day, one per window in config.json (08:30-14:30 and 19:30-23:45
+# IST). Since 2026-11-30 a run does not have to land inside a window.
 #
-# It used to be two crons aimed at 08:40 and 19:40. That does not work: GitHub
-# runs scheduled workflows best-effort, queues them under load and drops them
-# outright when it is heavy.
+# History, because it explains the shape. First it was two crons aimed at 08:40
+# and 19:40; the 08:40 one never fired. Then a poll every 20 minutes and windows
+# hours wide. From 27 to 30 Nov that poll was due ~280 times and GitHub ran it
+# EIGHT — about as often as the six-a-day generate cron and the eight-a-day
+# metrics cron ran. GitHub delivers two or three scheduled runs a day per
+# workflow here, whatever the cron asks for. Only one post a day went out, the
+# queue filled, and generate stopped writing.
 #
-# The polling rewrite assumed the cron would at least mostly be delivered. It is
-# not. Measured on 2026-09-18: `*/20` landed on main at 12:58, was due ~16 times
-# by 18:19, and ran ONCE — at 17:51, between two windows, so it correctly did
-# nothing while a post sat in the queue and the 15:00-17:00 window passed unused.
+# So now:
+#   wait     takes any run that arrives up to 5.5h before an unused window and
+#            sleeps until it opens. It holds no lock and writes nothing, so a
+#            sleeping waiter never blocks generate, approve or Post now.
+#   publish  checks out afresh after the wait and asks `due` again under the
+#            shared state lock, so two waiters that wake together publish once.
 #
-# Two changes came out of that. The windows in config.json now run for hours
-# rather than two, because a window only catches a poll if it is wide. And the
-# minutes here avoid :00, :20 and :40 — GitHub's own docs say scheduled runs are
-# delayed most at the start of the hour, and `*/20` aimed a third of its
-# attempts straight at the worst minute of the hour for no reason.
-#
-# Public repos get unlimited Actions minutes, so polling is free either way, and
-# all but a few polls stop at the `due` step before any API call or mailbox read.
+# And more wake-ups than the cron alone gives: publish also starts whenever
+# metrics, generate or assets finish, which are delivered just as often. Any
+# one of ~8 runs a day landing between 03:00 and 14:30, or between 14:00 and
+# 23:45, fills that window. Public repo, so the minutes spent sleeping are free.
 on:
   schedule:
-    - cron: "7,27,47 * * * *"
+    - cron: "37 * * * *"
+  workflow_run:
+    workflows: ["metrics", "generate", "assets"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       now:
@@ -34,15 +38,46 @@ on:
 permissions:
   contents: write
 
-# Shared with generate and approve: posts.db is binary, so only one workflow
-# may be writing it at a time.
-concurrency:
-  group: state
-  cancel-in-progress: false
-
 jobs:
-  publish:
+  wait:
     runs-on: ubuntu-latest
+    timeout-minutes: 345
+    # One waiter at a time. A run that arrives while one sleeps queues behind
+    # it and finds the window used (or the next one) when it starts. A manual
+    # "now" gets a group of its own so it never queues behind a sleeper.
+    concurrency:
+      group: publish-wait${{ inputs.now == true && format('-{0}', github.run_id) || '' }}
+      cancel-in-progress: false
+    outputs:
+      go: ${{ steps.wait.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Wait for the next window
+        id: wait
+        run: |
+          if [ "${{ inputs.now }}" = "true" ]; then
+            echo "forced by hand"
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          elif python3 publish.py wait --max 330; then
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=no" >> "$GITHUB_OUTPUT"
+          fi
+
+  publish:
+    needs: wait
+    if: needs.wait.outputs.go == 'yes'
+    runs-on: ubuntu-latest
+    # Shared with generate and approve: posts.db is binary, so only one workflow
+    # may be writing it at a time. Taken here, after the sleep, not for it.
+    concurrency:
+      group: state
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
 

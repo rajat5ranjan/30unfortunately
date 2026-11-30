@@ -98,6 +98,58 @@ class Windows(unittest.TestCase):
             self.assertLessEqual(b1, a2, "%s overruns into %s" % (n1, n2))
 
 
+class Waiting(unittest.TestCase):
+    """GitHub delivers two or three scheduled runs a day per workflow here, so
+    a run that lands hours before a window has to sleep into it rather than
+    hope another one lands inside it."""
+
+    def wins(self):
+        return sorted(publish.cfg("publish_windows", []), key=lambda w: w["after"])
+
+    def at(self, hhmm, minutes=0):
+        h, m = map(int, hhmm.split(":"))
+        return datetime(2026, 11, 30, h, m) + timedelta(minutes=minutes)
+
+    def run_with(self, now, used=(), max_minutes=330):
+        real = publish.window_used
+        publish.window_used = lambda conn, w, n=None: w["name"] in used
+        try:
+            return publish.next_wait(None, now, max_minutes)
+        finally:
+            publish.window_used = real
+
+    def test_inside_an_unused_window_goes_now(self):
+        w = self.wins()[0]
+        secs, got = self.run_with(self.at(w["after"], 10))
+        self.assertEqual((secs, got["name"]), (0.0, w["name"]))
+
+    def test_before_a_window_sleeps_until_it_opens(self):
+        w = self.wins()[0]
+        secs, got = self.run_with(self.at(w["after"], -200))
+        self.assertEqual((secs, got["name"]), (200 * 60.0, w["name"]))
+
+    def test_too_far_ahead_does_not_sleep(self):
+        w = self.wins()[0]
+        self.assertIsNone(self.run_with(self.at(w["after"], -331)))
+
+    def test_a_used_window_is_skipped_for_the_next_one(self):
+        first, second = self.wins()[:2]
+        got = self.run_with(self.at(second["after"], -60), used=(first["name"],))
+        self.assertEqual(got[1]["name"], second["name"])
+        # inside the used first window, the second is too far away to wait for
+        # unless it is within max — either way it never returns the used one
+        got = self.run_with(self.at(first["after"], 5), used=(first["name"],),
+                            max_minutes=24 * 60)
+        self.assertEqual(got[1]["name"], second["name"])
+
+    def test_after_the_last_window_nothing_is_due(self):
+        last = self.wins()[-1]
+        self.assertIsNone(self.run_with(self.at(last["before"], 5)))
+
+    def test_two_windows_a_day(self):
+        self.assertEqual(len(self.wins()), 2)
+
+
 class Spacing(unittest.TestCase):
     """The widened deadlines put one window's end within an hour of the next
     window's start. Without this guard a single sparse afternoon could put two

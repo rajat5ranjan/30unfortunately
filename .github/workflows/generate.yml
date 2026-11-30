@@ -1,21 +1,21 @@
 name: generate
 
-# Every three hours, but it almost always stops at the first step.
+# Every four hours, but it almost always stops at the first step.
 # Generation is backlog-driven, and the numbers have to work or the
 # gate never trips:
 #
-#   publish consumes 3/day (three windows in config.json). If a run approves 3,
-#   the queue is empty again every morning, min-backlog is always satisfied, and
-#   Gemini is called daily — the opposite of the intent.
+#   publish consumes 2/day (two windows in config.json since 2026-11-30).
+#   Approving 4 per run, generating below 4:
+#     day 1  3 -> generate -> 7    publish 2 -> 5
+#     day 2  5 -> skip             publish 2 -> 3
+#     day 3  3 -> generate -> 7    publish 2 -> 5
 #
-#   Approving 6 per run, generating below 6:
-#     day 1  5 -> generate -> 11   publish 3 -> 8
-#     day 2  8 -> skip             publish 3 -> 5
-#     day 3  5 -> generate -> 11   publish 3 -> 8
-#
-#   so a call every other day, and a 5-11 post cushion if Gemini is down.
+#   so a call every other day, a 3-7 post cushion if Gemini is down, and no
+#   post older than about three days when it goes out. It was 6/6 at three a
+#   day; at two a day that would hold jokes for five or six days, and these
+#   are written off the news.
 #   posts_per_trend is 3 (config.json) so a run yields ~10-12 candidates and the
-#   top 6 is still the better half, not the whole batch.
+#   top 4 is the better third, not the whole batch.
 # Every three hours. What frequency buys is recovery time: if the queue drops
 # below the floor, it refills within three hours instead of twenty-four, so an
 # empty queue can never cost more than one of the day's three publish windows.
@@ -28,8 +28,8 @@ on:
   schedule:
     # Every four hours. Two-hourly was a response to GitHub dropping almost
     # every scheduled run; it is now delivering roughly one in two, which makes
-    # six slots a day about three real runs — enough to keep a floor of 6 for a
-    # pipeline that spends 3 a day. Going back to two-hourly only spends Gemini
+    # six slots a day about three real runs — enough to keep a floor of 4 for a
+    # pipeline that spends 2 a day. Going back to two-hourly only spends Gemini
     # calls regenerating the same jokes from the same feed.
     - cron: "13 */4 * * *"
   workflow_dispatch:
@@ -63,8 +63,8 @@ jobs:
         run: |
           set -euo pipefail
           Q=$(python3 -c "import store; print(store.counts(store.connect()).get('queued', 0))")
-          echo "$Q queued, floor is 6"
-          if [ "${{ inputs.force }}" = "true" ] || [ "$Q" -lt 6 ]; then
+          echo "$Q queued, floor is 4"
+          if [ "${{ inputs.force }}" = "true" ] || [ "$Q" -lt 4 ]; then
             echo "go=yes" >> "$GITHUB_OUTPUT"
           else
             echo "go=no" >> "$GITHUB_OUTPUT"
@@ -89,11 +89,11 @@ jobs:
       # means "skip when at least 0 are queued" — always true. Two days of
       # scheduled runs returned in zero seconds without calling the model.
       # brain.py now refuses a value below 1 outright.
-      - name: Generate, rank, auto-approve the best six
+      - name: Generate, rank, auto-approve the best four
         if: steps.backlog.outputs.go == 'yes'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 brain.py --auto 6
+        run: python3 brain.py --auto 4
 
       # Every approved post is rendered BOTH ways. Which one ships is decided on
       # the day it publishes (store.format_for), and publish.py is stdlib-only
@@ -141,7 +141,7 @@ jobs:
           set -euo pipefail
           Q=$(python3 -c "import store; print(store.counts(store.connect()).get('queued', 0))")
           echo "::warning::generate approved nothing — $Q posts still queued"
-          if [ "$Q" -ge 3 ]; then
+          if [ "$Q" -ge 2 ]; then
             echo "$Q queued, still enough for a day — not mailing about it"
             exit 0
           fi

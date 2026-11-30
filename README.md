@@ -1,6 +1,6 @@
 # Thirty Unfortunately
 
-An autonomous Instagram content agent. Three posts a day — reels — satirising Indian adulthood, generated from live trends,
+An autonomous Instagram content agent. Two posts a day — reels — satirising Indian adulthood, generated from live trends,
 rendered locally, published via the official Meta API.
 
 **Account:** [@30unfortunately](https://instagram.com/30unfortunately) ·
@@ -109,15 +109,23 @@ the checkout is always fresh; `SKIP_DB_GUARD=1` overrides it when offline.
 
 ## Windows, not clock times
 
-`publish.yml` polls every 20 minutes and publishes on the first poll inside a
-window that has not been used that day. Three windows, three posts a day, in
-`config.json`:
+`publish.yml` publishes once in each window that has not been used that day.
+Two windows, two posts a day, in `config.json` (three until 2026-11-30):
 
 ```
-morning    08:30 – 10:30 IST
-afternoon  15:00 – 17:00 IST     the strongest window for Indian audiences
-evening    19:30 – 21:30 IST
+morning    08:30 – 14:30 IST
+evening    19:30 – 23:45 IST     best median reach of the 97 v1 posts (20.5 vs 12.5)
 ```
+
+The afternoon window was dropped on 2026-11-30: across v1 it tied with morning
+(median first-day reach 12 vs 12.5) and evening beat both.
+
+A run does not have to land inside a window. `publish.py wait` takes any run
+that arrives up to 5.5 hours before an unused window and sleeps until it opens;
+the publish job after it checks out afresh and asks `due` again under the
+shared lock, so two waiters that wake together still post once. Publish also
+wakes whenever `metrics`, `generate` or `assets` finish (`workflow_run`), since
+GitHub delivers those about as often as its own cron.
 
 It used to be two crons aimed at 08:40 and 19:40, which does not work. GitHub
 runs scheduled workflows best-effort: they queue under load and are dropped
@@ -129,14 +137,14 @@ two-hour window with six attempts inside it is.
 sqlite read — no pip install, no RSS, no Gemini unless the backlog is actually
 low. Seven of the eight daily runs stop at that first step in about ten seconds.
 What the frequency buys is recovery time: an empty queue refills within three
-hours, so it can never cost more than one of the day's three windows.
+hours, so it can never cost more than one of the day's two windows.
 
 If a window opens and there is nothing queued, `publish.py` writes an alert to
 stderr and to the Actions job summary. It is the only way this system falls
 behind silently, so it is the one thing that shouts.
 
 `publish.py due` is the gate and is deliberately cheap — config and the local
-database, no network — so 70 of the 72 daily polls stop there, before any API
+database, no network — so most runs stop there, before any API
 call or mailbox read. It costs 0.1s. `publish.py next --now` ignores the
 windows, and so does running the workflow by hand with **now** ticked.
 
@@ -310,7 +318,7 @@ account's own structure-overuse stats back to the model each run.
   on GitHub Pages, hence the repo is public.
 - **No App Review needed** to post to your own account: a Meta app in
   Development mode plus your account added as an Instagram Tester.
-- **50 posts / 24h** rate limit. Three a day is not close.
+- **50 posts / 24h** rate limit. Two a day is not close.
 - **Tokens expire at 60 days** and can only be refreshed while alive. A 90-day
   experiment dies at day 60 without a refresh job. See **The token**.
 - **GitHub Actions cron is disabled after 60 days** with no commit on the default
@@ -325,12 +333,13 @@ account's own structure-overuse stats back to the model each run.
 ## The daily loop
 
 ```
-:13 / 2h   generate.yml   ONLY if fewer than 6 posts are queued:
+:13 / 4h   generate.yml   ONLY if fewer than 4 posts are queued:
                           trends -> generate -> judge ranks -> auto-approve
-                          top 6 -> render + reel -> queue -> email you the list
+                          top 4 -> render + reel -> queue -> email you the list
 :38 / 2h   assets.yml     make sure every queued post has an mp4 and a cover
-:07:27:47  publish.yml    in an unused window: read vetoes -> publish -> insights
-                          windows are 08:30-12:30, 15:00-18:45, 19:30-22:45 IST
+:37 / 1h   publish.yml    sleep until the next unused window (up to 5.5h), then
+ + after metrics/          read vetoes -> publish -> insights
+   generate/assets        windows are 08:30-14:30 and 19:30-23:45 IST
 on issue   command.yml    run the button that was tapped on the Pages site
 every 10d  refresh-token  emails you when the 60-day token needs rotating
 ```
@@ -360,6 +369,14 @@ So the current shape is:
   end within an hour of the next window's start, so a sparse afternoon could
   put two posts out fifty minutes apart, competing for the same audience.
   `--now` ignores it — that button means now.
+
+- **The waiter (since 2026-11-30).** From 27 to 30 Nov the `*/20` poll was
+  due ~280 times and ran 8 — the same two or three a day as the six-a-day
+  generate cron and the eight-a-day metrics cron. GitHub caps delivery per
+  workflow here, not per cron line, so asking more often buys nothing. One
+  post a day went out, the queue reached 9 and generate stopped writing. So a
+  run that lands early now sleeps into the window instead of leaving, and any
+  of the ~8 runs a day across four workflows can fill it.
 
 None of this makes the schedule reliable, and it is not meant to. It makes a
 missed run cheap. The buttons on the Pages site are the backstop: if a window

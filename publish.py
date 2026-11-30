@@ -8,6 +8,7 @@ publish.py — Instagram carousel publishing via the official Graph API.
     python3 publish.py next                      publish the next queued post
     python3 publish.py insights                  pull metrics for published posts
     python3 publish.py due                       is a publish slot open right now?
+    python3 publish.py wait [--max 330]          sleep until the next unused window opens
     python3 publish.py ab                        carousel vs reel, so far
     python3 publish.py styles                    reel style vs reel style (v2)
     python3 publish.py phases                    v1 (the 70-day test) vs v2
@@ -37,7 +38,7 @@ from datetime import datetime, timedelta, timezone
 from datetime import time as TimeOfDay   # NOT `time`: that is the stdlib module
                                          # this file polls with, and shadowing it
                                          # breaks every publish, not just reels
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 import envfile
 import metrics
@@ -262,6 +263,57 @@ def _alert(msg: str) -> None:
                 f.write("### Missed slot risk\n\n%s\n" % msg)
         except OSError:
             pass
+
+
+def next_wait(conn, now: Optional[datetime] = None,
+              max_minutes: int = 330) -> Optional[Tuple[float, Dict[str, Any]]]:
+    """(seconds to sleep, window) for the window this run should serve, or None.
+
+    GitHub delivers two or three runs a day per workflow on this repo whatever
+    the cron asks for: since 2026-11-27 the every-20-minutes publish poll ran 8
+    times in ~280 attempts, about as often as the six-a-day generate cron. So a
+    run cannot wait for a window to come to it. A run that lands inside an
+    unused window serves it now (0 seconds); one that lands up to max_minutes
+    before an unused window sleeps until it opens. Only today's windows count:
+    the local date rolls over at midnight, so a 03:00 run sees the morning one.
+    """
+    now = now or local_now()
+    w = current_window(now)
+    if w and not window_used(conn, w, now):
+        return 0.0, w
+    for x in sorted(cfg("publish_windows", []), key=lambda x: x["after"]):
+        a = _hhmm(x["after"])
+        start = now.replace(hour=a.hour, minute=a.minute, second=0, microsecond=0)
+        if start <= now or window_used(conn, x, now):
+            continue
+        secs = (start - now).total_seconds()
+        if secs <= max_minutes * 60:
+            return secs, x
+        return None
+    return None
+
+
+def cmd_wait(args: argparse.Namespace) -> int:
+    """Sleep until the next unused window opens; exit 1 if none is close enough.
+
+    Holds no lock and touches nothing: the publish job after it checks out
+    afresh and asks `due` again, so two waiters that wake together still
+    publish once.
+    """
+    now = local_now()
+    got = next_wait(store.connect(), now, args.max)
+    if got is None:
+        print("%s — no unused window opens in the next %d min"
+              % (now.strftime("%H:%M"), args.max))
+        return 1
+    secs, w = got
+    if secs > 0:
+        print("%s — sleeping %d min for the %s window (%s)"
+              % (now.strftime("%H:%M"), int(secs // 60), w["name"], w["after"]))
+        sys.stdout.flush()
+        time.sleep(secs + 5)
+    print("%s window is open" % w["name"])
+    return 0
 
 
 def cmd_due(args: argparse.Namespace) -> int:
@@ -991,6 +1043,10 @@ def main() -> None:
     n.set_defaults(fn=cmd_next)
 
     sub.add_parser("due").set_defaults(fn=cmd_due)
+    wt = sub.add_parser("wait")
+    wt.add_argument("--max", type=int, default=330,
+                    help="minutes ahead of a window worth sleeping for")
+    wt.set_defaults(fn=cmd_wait)
     sub.add_parser("ab").set_defaults(fn=cmd_ab)
     sub.add_parser("styles").set_defaults(fn=cmd_styles)
     sub.add_parser("phases").set_defaults(fn=cmd_phases)
