@@ -78,6 +78,13 @@ READ_CPS = float(CFG.get("reel_chars_per_second", 15.0))
 TAGLINE = CFG.get("reel_tagline", "Thirty, unfortunately.")
 TYPE_CPS = float(CFG.get("reel_type_cps", 30.0))
 LINE_PAUSE = 4          # characters' worth of pause at each line break
+# The ask, on screen. Not in the outro: people leave a reel at ~4s and the
+# outro starts after the joke, so nobody would see it there. It goes under the
+# punchline, a beat after it lands, which is the only moment a reader is
+# thinking of who to send it to. Empty string turns it off.
+SEND_LINE = CFG.get("reel_send_line", "")
+SEND_DELAY_S = 0.7      # after the punchline lands
+SEND_MIN_S = 1.8        # held at least this long before the reel moves on
 CRF = str(CFG.get("reel_crf", 21))
 AUDIO = bool(CFG.get("reel_audio", True))
 
@@ -102,8 +109,14 @@ def secs_for(text: str) -> float:
     The cap bites on long slides: 186 characters in 5.6s is 33 a second, which
     nobody reads. That is a content problem, not a timing one — the fix is a
     slide-length rule in brand.yaml, not more seconds here.
+
+    2026-12-01: the floor came down from 3.2s to 2.4s and the read rate went
+    from 15 to 17 a second (the rate the other styles already used). With
+    slides now ~50 characters, the floor was what set the pace: a 37-character
+    middle slide sat for 4.1s and the punchline of a 138-character card
+    landed at 10.4s, against people leaving at ~4s.
     """
-    return max(3.2, min(5.6, len(text) / READ_CPS)) + FADE_S * 2
+    return max(2.4, min(5.6, len(text) / READ_CPS)) + FADE_S * 2
 
 
 # --------------------------------------------------------------------- pieces
@@ -269,8 +282,40 @@ def _tagline(img: Image.Image, cy: float, alpha: float) -> None:
     img.alpha_composite(layer)
 
 
+def send_line(img: Image.Image, alpha: float, dark: bool = False,
+              cy: Optional[float] = None) -> None:
+    """The send ask as a pill above Instagram's bottom chrome, with the 30 in
+    brand red. A solid pill rather than bare text, because it has to read the
+    same over a chat thread, a lock screen, a tweet and a black card."""
+    if not SEND_LINE or alpha <= 0.004:
+        return
+    f = load_font(38, "Bold")
+    head, mid, tail = SEND_LINE.partition("30")
+    parts = [(head, None), (mid, RED), (tail, None)]
+    widths = [f.getlength(t) for t, _ in parts]
+    tw, padx, ph = sum(widths), 44, 88
+    cx = W / 2.0
+    cy = H - SAFE_BOTTOM - 150 if cy is None else cy
+    bg, fg = (PAPER, INK) if dark else (INK, PAPER)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    ld.rounded_rectangle([cx - tw / 2 - padx, cy - ph / 2, cx + tw / 2 + padx, cy + ph / 2],
+                         radius=ph // 2, fill=render._hex_rgba(bg, 0.96 * alpha))
+    x = cx - tw / 2
+    for (t, col), w in zip(parts, widths):
+        if t:
+            ld.text((x, cy), t, font=f, anchor="lm",
+                    fill=render._hex_rgba(col or fg, alpha))
+        x += w
+    img.alpha_composite(layer)
+
+
+def send_alpha(t: float, send_at: float) -> float:
+    return _ease(min(1.0, (t - send_at) / 0.3)) if t >= send_at else 0.0
+
+
 def outro_frames(n_frames: int) -> List[Image.Image]:
-    """The five seconds that CLOSE every reel, identically.
+    """The seconds that CLOSE every reel, identically.
 
     This used to open them, and that was the single most expensive mistake in
     the file. Measured across the three published reels it was 23-24% of the
@@ -283,6 +328,9 @@ def outro_frames(n_frames: int) -> List[Image.Image]:
     corner watermark it has been sitting in, the battery charges and drains,
     and the number it lands on IS the logo. Frame 0 of the video is now the
     hook.
+
+    2.5s since 2026-12-01 (was 3.5). The phases were re-cut with it so the
+    name still holds for about a second: the drain is faster, the hold is not.
     """
     asp = mark_aspect()
     cx, cy = W / 2.0, H * 0.46
@@ -294,21 +342,21 @@ def outro_frames(n_frames: int) -> List[Image.Image]:
         t = i / max(1, n_frames - 1)
         img, fg, muted = _surface(False)
 
-        if t < 0.16:                      # grow out of the corner watermark
-            e = _ease(t / 0.16)
+        if t < 0.12:                      # grow out of the corner watermark
+            e = _ease(t / 0.12)
             h, alpha, charge = MARK_H + (HERO_H - MARK_H) * e, 1.0, 0.0
-        elif t < 0.34:                    # charge to full
-            e = _ease((t - 0.16) / 0.18)
+        elif t < 0.26:                    # charge to full
+            e = _ease((t - 0.12) / 0.14)
             h, alpha, charge = HERO_H, 1.0, e
-        elif t < 0.70:                    # and drain, which is the whole point
-            e = _ease_io((t - 0.34) / 0.36)
+        elif t < 0.56:                    # and drain, which is the whole point
+            e = _ease_io((t - 0.26) / 0.30)
             h, alpha, charge = HERO_H, 1.0, 1.0 - 0.70 * e
         else:                             # hold on thirty, and say the name
             h, alpha, charge = HERO_H, 1.0, 0.30
 
         w = h * asp
-        if t < 0.16:
-            e = _ease(t / 0.16)
+        if t < 0.12:
+            e = _ease(t / 0.12)
             x = end_x + (cx - w / 2.0 - end_x) * e
             y = end_y + (cy - h / 2.0 - end_y) * e
         else:
@@ -321,22 +369,22 @@ def outro_frames(n_frames: int) -> List[Image.Image]:
 
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ld = ImageDraw.Draw(layer)
-        if 0.18 <= t < 0.78:              # the counter, landing on the logo
+        if 0.14 <= t < 0.62:              # the counter, landing on the logo
             lab = "%d%%" % int(round(charge * 100))
-            a = min(1.0, (t - 0.18) / 0.05) * min(1.0, (0.78 - t) / 0.05)
+            a = min(1.0, (t - 0.14) / 0.05) * min(1.0, (0.62 - t) / 0.05)
             ld.text((cx - pf.getlength(lab) / 2, cy + HERO_H * 0.62), lab,
                     font=pf, fill=render._hex_rgba(accent, a))
-        if t > 0.78:                      # the handle, readable, not a ghost:
-            a = _ease(min(1.0, (t - 0.78) / 0.08))   # it is the follow
+        if t > 0.62:                      # the handle, readable, not a ghost:
+            a = _ease(min(1.0, (t - 0.62) / 0.08))   # it is the follow
             ld.text((cx - hf.getlength("@30unfortunately") / 2,
                      cy + HERO_H * 0.62 + 96), "@30unfortunately",
                     font=hf, fill=render._hex_rgba(RED, a * 0.95))
         img.alpha_composite(layer)
 
         # the counter hands over to the name, in the same place on screen
-        if t > 0.74:
+        if t > 0.58:
             _tagline(img, cy + HERO_H * 0.62 + 8,
-                     _ease(min(1.0, (t - 0.74) / 0.08)) * 0.92)
+                     _ease(min(1.0, (t - 0.58) / 0.08)) * 0.92)
         frames.append(img)
     return frames
 
@@ -352,14 +400,11 @@ def plan(post: Dict[str, Any]) -> Dict[str, Any]:
     """
     slides = post["slides"]
     durs = [secs_for(t) for t in slides]
-    span = sum(durs)
-
-    segs, at, elapsed = [], 0, 0.0
+    fits = []
     for n, text in enumerate(slides):
         last = n == len(slides) - 1
         role = "hook" if n == 0 else "landing" if last else "list"
         lines, font, lh = _fit(text, role, 980)
-        nf = int(durs[n] * FPS)
         keys = type_length(lines)
         # The hook does not type. It used to, and budget = total * t/type_dur
         # meant frame 0 held zero characters — an empty card with a caret, on
@@ -369,10 +414,21 @@ def plan(post: Dict[str, Any]) -> Dict[str, Any]:
         # where it is pacing rather than an audition.
         type_dur = 0.0 if role == "hook" else min(
             max(0.4, (durs[n] - FADE_S) * 0.62), keys / TYPE_CPS)
+        send_at = None
+        if last and SEND_LINE:
+            # the punchline stays up long enough for the send ask to be read
+            send_at = type_dur + SEND_DELAY_S
+            durs[n] = max(durs[n], send_at + SEND_MIN_S + FADE_S)
+        fits.append((role, last, lines, font, lh, keys, type_dur, send_at))
+    span = sum(durs)
+
+    segs, at, elapsed = [], 0, 0.0
+    for n, (role, last, lines, font, lh, keys, type_dur, send_at) in enumerate(fits):
+        nf = int(durs[n] * FPS)
         segs.append({
             "role": role, "dark": last, "lines": lines, "font": font, "lh": lh,
             "frames": nf, "dur": nf / float(FPS), "start": at / float(FPS),
-            "keys": keys, "type_dur": type_dur,
+            "keys": keys, "type_dur": type_dur, "send_at": send_at,
             "charge0": 1.0 - elapsed / span,
             "charge1": 1.0 - (elapsed + durs[n]) / span,
         })
@@ -419,6 +475,8 @@ def slide_frames(seg: Dict[str, Any], handle: str) -> List[Image.Image]:
                    fill=muted)
             cw = 18.0 * (110 / 33.0)
             render.draw_comma(img, W - MARGIN_X - cw, fy - 110 * 0.52, 110, RED)
+        if seg.get("send_at") is not None:
+            send_line(img, send_alpha(t, seg["send_at"]) * alpha, dark)
         frames.append(img)
     return frames
 

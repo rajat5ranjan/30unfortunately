@@ -205,6 +205,12 @@ slides:
       - "POV: You're 30 and broke 😭"          # states the punchline
 
   max_chars_per_slide: 210
+  max_chars_total: 150
+  total_rule: |
+    All slides together: 150 characters at most, and 110-140 is the aim.
+    The slides are also the card reel, read at about 15 characters a second,
+    so 150 characters is ten seconds of reading — and the reader is gone at
+    four. Two short slides beat three full ones.
   # Enforced by gate_shape, which used to hardcode 240 and never say so anywhere
   # the writer could read it. Two of three posts in the 2026-09-20 run died on
   # it at 283 and 288 chars and the run approved nothing, which is how the queue
@@ -968,20 +974,35 @@ renditions:
     Same joke, same angle, same target. Not a new idea per rendition — the
     same idea in the shape a person would actually meet it in. Write every
     rendition as if it were the only one, because it will be.
+  short_reels: |
+    Every rendition becomes a reel, and people leave a reel at about four
+    seconds. Measured over 74 reels: the average watch was 4.0s whether the
+    reel ran 15s or 22s, so a punchline at second 12 is a punchline almost
+    nobody sees. Each rendition therefore has a TOTAL budget for all the text
+    it puts on screen (max_shown_chars below; for chat that is every message
+    added up, for comments the post plus every comment). Aim well under it.
+    Cut setup, never the turn: fewer messages, fewer items, shorter lines.
+    A rendition over its budget is dropped.
+  max_shown_chars:
+    card: 150
+    tweet: 150
+    chat: 170
+    notify: 170
+    comments: 170
   tweet:
-    max_setup_chars: 120
-    max_punch_chars: 140
+    max_setup_chars: 70
+    max_punch_chars: 90
     what: One post from this account, as it would look in the app everyone screenshots.
     voice: |
       First person is allowed HERE ("I", "my parents", "my manager"): it is the
       account speaking as a 30-year-old, which is how these posts read. Still
       deadpan, still specific, still never explaining the joke.
     setup: |
-      Max 120 characters. On screen from the first frame, so it must already be
+      Max 70 characters. On screen from the first frame, so it must already be
       funny or already be tense — the reader decides in a second whether the
       next line is worth waiting for. Not a title, not a question.
     punch: |
-      Max 140 characters. The punchline, under every rule in
+      Max 90 characters. The punchline, under every rule in
       slides.last_slide_is_the_LANDING — reinterpret the setup, funniest word
       last, no commentary. The turn. It arrives about two seconds later and
       lands alone. No hashtags, no emoji, no "lol", no question mark, no
@@ -991,16 +1012,16 @@ renditions:
       punch: I have a 2 hour 10 minute commute with a desk at the end of it.
   chat:
     min_messages: 3
-    max_messages: 7
-    max_message_chars: 110
+    max_messages: 5
+    max_message_chars: 70
     what: A phone chat thread, messages arriving one by one. Family groups, flat groups, landlords, managers.
     title: |
       The name as it is saved in the phone: "Sharma Parivaar", "Flat 302 (No Fighting)",
       "Landlord Ji", "Team Phoenix - Official", "Mummy". Invented. Never a real
       person, company, brand or app.
     messages: |
-      3 to 7. `from` is a role-name (Mummy, Papa, Mausi, Bua, Chachu, Landlord Ji,
-      Rakesh Sir, HR - Priya) or exactly "You" for the reader. Max 110 characters
+      3 to 5. `from` is a role-name (Mummy, Papa, Mausi, Bua, Chachu, Landlord Ji,
+      Rakesh Sir, HR - Priya) or exactly "You" for the reader. Max 70 characters
       each, typed the way that person types: Mummy in Hinglish with "beta",
       the manager in corporate English, the landlord with "ji". Short real-chat
       typing is allowed here and only here.
@@ -1022,25 +1043,24 @@ renditions:
     example:
       title: Sharma Parivaar
       messages:
-        - {from: Mummy, kind: forwarded, text: "Good morning. Garam paani at 6 AM cures 47 diseases."}
-        - {from: Papa, text: "Beta, office toh paas mein hi hai na? Kal raat 10 baje bhi online the"}
-        - {from: You, text: "Traffic tha papa. 10 km, 2 ghante"}
-        - {from: Mausi, text: "Sharma ji ka Rohan bhi wahi company mein hai. Ghar se kaam karta hai."}
-        - {from: Papa, kind: deleted, text: ""}
+        - {from: Mummy, kind: forwarded, text: "Garam paani at 6 AM cures 47 diseases."}
+        - {from: Papa, text: "Beta, office toh paas mein hi hai na?"}
+        - {from: You, text: "10 km, 2 ghante"}
+        - {from: Mausi, text: "Sharma ji ka Rohan ghar se kaam karta hai."}
         - {from: You, text: "Rohan is my manager."}
   notify:
     min_items: 3
-    max_items: 6
+    max_items: 4
     max_title_chars: 30
-    max_text_chars: 100
+    max_text_chars: 70
     apps: [bank, upi, messages, family, mail, work, calendar, reminder, news, delivery, food, health, landlord, system]
     what: The story told as lock-screen notifications, arriving one at a time. Money, family, work, rent — the phone tells it.
     items: |
-      3 to 6, OLDEST FIRST. Each is {app, title, text, time}. `app` is one of
+      3 to 4, OLDEST FIRST. Each is {app, title, text, time}. `app` is one of
       the list above and only picks the icon colour — never write an app or
       bank name anywhere. `title` is the sender or the alert as the phone shows
       it: "Salary credited", "Mummy", "Landlord Ji", "EMI due tomorrow",
-      "HR - Priya", "Low balance". `text` is the body, max 100 characters,
+      "HR - Priya", "Low balance". `text` is the body, max 70 characters,
       written the way that sender writes: a bank in flat system English with
       the rupee figure, Mummy in Hinglish, HR in corporate English. `time` is
       optional and short ("1 Dec", "9:02 AM", "2 days ago") — use it when the
@@ -1060,30 +1080,28 @@ renditions:
       time: "9:41"
       date: Monday, 1 December
       items:
-        - {app: bank, title: Salary credited, text: "Rs 84,000 credited to A/c XX4471. Have a great month!", time: 1 Dec}
-        - {app: upi, title: Payment successful, text: "Rs 32,000 paid to Landlord Ji", time: 1 Dec}
-        - {app: reminder, title: EMI due tomorrow, text: "Car loan EMI Rs 18,400. Please keep balance.", time: 2 Dec}
-        - {app: family, title: Mummy, text: "Beta Diwali pe sone ka kuch le lena. Rate gir gaya hai.", time: 3 Dec}
-        - {app: bank, title: Low balance, text: "Your balance is Rs 212. Salary day: 28 days away."}
+        - {app: bank, title: Salary credited, text: "Rs 84,000 credited. Have a great month!", time: 1 Dec}
+        - {app: upi, title: Rent paid, text: "Rs 32,000 to Landlord Ji", time: 1 Dec}
+        - {app: bank, title: Low balance, text: "Balance Rs 212. Salary in 28 days."}
   comments:
     min_items: 3
-    max_items: 6
-    max_post_chars: 140
-    max_comment_chars: 110
+    max_items: 4
+    max_post_chars: 90
+    max_comment_chars: 60
     what: A short post from an invented page, then its comment section, one comment at a time.
     source: |
       The page that posted it, invented and generic: "Office Updates",
       "Bengaluru Rent Watch", "Desi Finance Tips", "City News Daily", "HR
       Announcements". Never a real company, news outlet, brand or person.
     post: |
-      Max 140 characters. The thing people are reacting to — an announcement,
+      Max 90 characters. The thing people are reacting to — an announcement,
       a headline, a piece of advice — in the voice of whoever posted it,
       played straight. On screen from the first frame, so it is the hook: the
       reader must already see what is wrong with it.
     items: |
-      3 to 6 comments, each {user, text, reply}. `user` is an invented
+      3 to 4 comments, each {user, text, reply}. `user` is an invented
       lowercase handle ("priya.k_94", "rahul_codes", "sneha_30"). `text` max
-      110 characters, Hinglish or simple English, the way people actually
+      60 characters, Hinglish or simple English, the way people actually
       comment: short, sarcastic, specific. `reply: true` makes it a reply to
       the comment before it — use at most two. Each comment should be its own
       small joke; build them so each one tops the last.
@@ -1095,12 +1113,11 @@ renditions:
     no_forcing: If the joke is not something people would pile onto in the comments, leave `comments` out.
     example:
       source: Office Updates
-      post: "From Monday, everyone works from office 5 days a week. For collaboration."
+      post: "From Monday, 5 days in office. For collaboration."
       items:
-        - {user: priya.k_94, text: "Collaboration matlab ab Zoom call office ki desk se karenge"}
-        - {user: rahul_codes, text: "My team is in 4 countries. I will collaborate with the chair."}
-        - {user: ankit.verma, text: "Bhai same. Mera manager bhi WFH karega Goa se", reply: true}
-        - {user: the.real.deepak, text: "Finally. 2 ghante traffic mein main apne aap se collaborate karunga."}
+        - {user: priya.k_94, text: "Zoom calls, but from the office desk"}
+        - {user: rahul_codes, text: "My team is in 4 countries."}
+        - {user: the.real.deepak, text: "2 ghante traffic mein khud se collaborate karunga"}
   never: No emoji in any rendition (the renderer cannot draw them). No real names, brands, apps, banks, news outlets or companies.
 
 output_schema:

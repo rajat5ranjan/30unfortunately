@@ -144,8 +144,9 @@ def loop_frames(draw, duration: float, fps: int, loop: float) -> List[Image.Imag
 HANDOFF_S = 0.3
 
 
-def signed_off(draw, content_secs: float, fps: int,
-               loop: float) -> Tuple[List[Image.Image], float, float]:
+def signed_off(draw, content_secs: float, fps: int, loop: float,
+               send_at: float = None,
+               send_y: float = None) -> Tuple[List[Image.Image], float, float]:
     """The content, then the account's sign-off, then a seamless loop.
 
     Every reel ends the same way — the 30 mark charging and draining to 30%,
@@ -155,11 +156,25 @@ def signed_off(draw, content_secs: float, fps: int,
     it was sent. So: content runs as long as it needs, the sign-off follows,
     and only the sign-off's tail fades into frame 0.
 
+    send_at is when the punchline has landed: the send ask (reel.send_line)
+    fades in a beat later, and the content is held long enough to read it.
+    send_y moves it, for a layout whose own chrome sits where it would go.
+
     Returns (frames, total seconds, second the sign-off starts).
     """
     import reel
     first = draw(0.0).convert("RGB")
-    frames = [first] + [draw(i / float(fps)).convert("RGB")
+    if send_at is not None and reel.SEND_LINE:
+        send_at += reel.SEND_DELAY_S
+        content_secs = max(content_secs, send_at + reel.SEND_MIN_S)
+
+    def framed(t):
+        img = draw(t)
+        if send_at is not None and t >= send_at:
+            img = img.convert("RGBA")
+            reel.send_line(img, reel.send_alpha(t, send_at), cy=send_y)
+        return img.convert("RGB")
+    frames = [first] + [framed(i / float(fps))
                         for i in range(1, int(content_secs * fps))]
     outro = [f.convert("RGB") for f in reel.outro_frames(int(reel.OUTRO_S * fps))]
     n = int(HANDOFF_S * fps)

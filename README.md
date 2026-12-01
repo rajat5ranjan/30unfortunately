@@ -228,6 +228,19 @@ the tile. The cover also survives a second crop: the profile grid keeps a 4:5
 slice of the middle, so the hook is centred in the whole frame and the watermark
 sits below the crop line rather than at the video's margin.
 
+**Short, since 2026-12-01.** The account's insights showed an average watch of
+about 4 seconds whatever the reel's length, so most people never saw the punch
+of a 20-second reel. Each style now has a budget for everything it puts on
+screen (`renditions.max_shown_chars` in brand.yaml: 150 for card and tweet, 170
+for chat, notify and comments, and 150 for a card's slides). A rendition over
+its budget is dropped and the post falls back to a card. The outro is 2.5s,
+and the conversation styles stop at 11s. The writer is shown four hand-trimmed
+re-cuts first (`content/short_examples.json`), since no earlier post fits.
+About 0.7s after the punch lands, a pill fades in under it: "Send this to
+someone who's also 30." Shares were the only thing the long reels won, and the
+pill asks for one at the moment the joke lands. The pill sits in the video, not
+the outro, because nobody is still there by the outro.
+
 Everything visual is Pillow, drawn parametrically like the cards. Pillow cannot
 write H.264, so PyAV does the encode — a pip wheel with libav inside it, no
 system ffmpeg and nothing to install on a runner beyond `pip install av`.

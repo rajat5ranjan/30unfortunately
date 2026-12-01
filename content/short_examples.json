@@ -1,0 +1,106 @@
+{
+  "_note": "Hand-trimmed re-cuts of four published posts (2026-12-01), each inside the short-reel budget (brand.yaml renditions.max_shown_chars). None of the posts before that date fits, and the writer copies examples harder than rules, so these are shown first. Not part of the history: the approved files keep what actually went out.",
+  "posts": [
+    {
+      "id": "g117",
+      "trend": "₹500 coffee, ₹25,000 fitness, ₹40,000 rent: Is Gen Z really spending too much?",
+      "angle": "What finance articles and parents call vanity fitness spending is actually basic mechanical upkeep for a sitting job.",
+      "slides": [
+        "Subah 7 baje Papa ne article bheja: \"Gym pe paisa barbaad.\"",
+        "\"Papa, yeh shauk nahi hai.\"",
+        "\"Reedh ki haddi ki EMI hai.\""
+      ],
+      "structure": "whatsapp_forward",
+      "satire_level": 3,
+      "hinglish": true,
+      "style": "chat",
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "kind": "forwarded",
+            "text": "Aajkal ke bachche ₹25,000 gym pe uda rahe hain."
+          },
+          {
+            "from": "You",
+            "kind": "text",
+            "text": "Papa, 9 baje park mein sirf kutte hote hain"
+          },
+          {
+            "from": "Papa",
+            "kind": "text",
+            "text": "Paise bachao beta."
+          },
+          {
+            "from": "You",
+            "kind": "text",
+            "text": "Body nahi bana raha. Kamar ki EMI hai."
+          }
+        ]
+      }
+    },
+    {
+      "id": "g119",
+      "trend": "India’s top 8 office markets may need 260 m sq-ft of additional space: Study",
+      "angle": "The permanent remote work revolution lasted exactly until the next real estate lease was signed.",
+      "slides": [
+        "2021 mein sabne likha tha: \"Remote work is the future.\"",
+        "2023: \"Hybrid.\"\n2026: \"Sab wapas aao.\"",
+        "Remote forever wali post abhi bhi pinned hai."
+      ],
+      "structure": "list_collapse",
+      "satire_level": 3,
+      "hinglish": true,
+      "style": "card"
+    },
+    {
+      "id": "g120",
+      "trend": "India’s Alcobev Industry Gears Up for Festive and Wedding Season as Premium Liquor Demand Rises",
+      "angle": "The wedding industry charges per guest for theatrical smoke and foam that nobody actually wants to drink.",
+      "slides": [
+        "The wedding invite says \"Curated Craft Cocktail Experience.\"",
+        "Your uncle asked for whisky with plain water and broke the theme."
+      ],
+      "structure": "wedding_invite",
+      "satire_level": 3,
+      "hinglish": false,
+      "style": "comments",
+      "comments": {
+        "source": "Desi Wedding Planners",
+        "post": "Smoked mixology bars: the wedding trend of the season.",
+        "items": [
+          {
+            "user": "ananya_m",
+            "text": "Just wanted one drink before baraat"
+          },
+          {
+            "user": "dev.sharma",
+            "text": "20 min for a glass of leaves"
+          },
+          {
+            "user": "tanvi_k",
+            "text": "Chachu asked for whisky soda. Bartender looked hurt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "g114",
+      "trend": "West Bengal announces government school admission guidelines for 2027; lottery system to continue",
+      "angle": "School nursery admission is the only lottery in India where winning immediately unlocks ten years of fixed fees.",
+      "slides": [
+        "32 ki umar mein naya lucky draw: nursery admission.",
+        "Pehli lottery jisme jeetne pe bhi paise jaate hain."
+      ],
+      "structure": "list_collapse",
+      "satire_level": 4,
+      "hinglish": true,
+      "style": "tweet",
+      "tweet": {
+        "setup": "My twenties: entrance exams. My thirties: nursery admission lottery.",
+        "punch": "Only lottery where winning costs you your annual bonus."
+      }
+    }
+  ]
+}

@@ -97,7 +97,11 @@ def _layout(setup: str, punch: str) -> Dict[str, Any]:
             break
     head_h, meta_h, row_h = 150, 96, 120
     total = head_h + 36 + body + 40 + meta_h + row_h
-    top = SAFE_TOP + 80 + max(0, (H - SAFE_TOP - 80 - SAFE_BOTTOM - total) // 2)
+    # centred in the band left over once the send ask has its strip under
+    # the action row (reel.send_line), so the two never share a line
+    import reel
+    under = 150 if reel.SEND_LINE else 0
+    top = SAFE_TOP + 80 + max(0, (H - SAFE_TOP - 80 - SAFE_BOTTOM - under - total) // 2)
     return {"f": f, "lh": lh, "sl": sl, "pl": pl, "gap": gap, "top": top,
             "text_y": top + head_h + 36, "meta_y": top + head_h + 36 + body + 40,
             "row_y": top + head_h + 36 + body + 40 + meta_h}
@@ -213,7 +217,10 @@ def build(post: Dict[str, Any], handle: str, fps: int
         _row(img, L, n, liked, tap)
         return img
 
-    frames, duration, outro_at = signed_off(draw, content, fps, loop)
+    # under the action row, not on it; the row is where the default would land
+    send_y = min(H - SAFE_BOTTOM - 50, L["row_y"] + 120 + 60)
+    frames, duration, outro_at = signed_off(draw, content, fps, loop, send_at=t_like,
+                                            send_y=send_y)
     pops = ([(t_punch, 1318.5)] if punch else []) + [(t_like, 1760.0)]
     sc = score([b for b in (t_punch, t_like) if b], duration, loop, pops, outro_at)
     cover = draw(t_like - 0.05, like=False).convert("RGB")

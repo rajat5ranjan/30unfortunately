@@ -57,7 +57,7 @@ LH = int(TEXT_F * 1.3)
 GAP = 16
 STACK_TOP = 640                      # below the clock
 STACK_FLOOR = H - SAFE_BOTTOM - 20
-MAX_CONTENT_S = 16.0
+MAX_CONTENT_S = 11.0
 
 
 # ------------------------------------------------------------------ fields
@@ -315,7 +315,8 @@ def build(post: Dict[str, Any], handle: str, fps: int
                anchor="ra")
         return frame
 
-    frames, duration, outro_at = signed_off(draw, content, fps, loop)
+    frames, duration, outro_at = signed_off(draw, content, fps, loop,
+                                            send_at=arrive[-1])
     pops = [(a, 1318.5 if i == k - 1 else 987.8) for i, a in enumerate(arrive)]
     sc = score(arrive[1:], duration, loop, pops, outro_at)
     # cover: everything but the punchline, which is what makes someone tap

@@ -33,6 +33,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 BRAND = os.path.join(ROOT, "brand.yaml")
 CONFIG = os.path.join(ROOT, "config.json")
 SEED = os.path.join(ROOT, "content", "seed_posts.json")
+# Few-shot only, never history: hand-trimmed re-cuts that fit the short budget.
+SHORT_EXAMPLES = os.path.join(ROOT, "content", "short_examples.json")
 APPROVED_DIR = os.path.join(ROOT, "content", "approved")
 CANDIDATE_DIR = os.path.join(ROOT, "content", "candidates")
 LEGACY = os.path.join(ROOT, "content", "legacy_failures.json")
@@ -254,6 +256,11 @@ def gate_shape(post: Dict[str, Any], brand: Dict[str, Any]) -> List[str]:
         if len(s) > max_slide:
             fails.append("slide %d is %d chars (max %d) — cut lines, not the joke"
                          % (i + 1, len(s), max_slide))
+    max_total = brand["slides"].get("max_chars_total")
+    total = sum(len(s) for s in slides)
+    if max_total and total > max_total:
+        fails.append("slides total %d chars (max %d) — the card reel runs past the "
+                     "point people leave; cut setup, not the turn" % (total, max_total))
     landing = slides[-1]
     if landing.rstrip().endswith("?"):
         fails.append("landing ends on a question — this account states, it does not beg")
@@ -641,7 +648,41 @@ def vet_renditions(post: Dict[str, Any], brand: Dict[str, Any]) -> List[str]:
         if why:
             post.pop("comments", None)
             notes.append("comments dropped: " + "; ".join(sorted(set(why))))
+
+    # The whole-reel budget, after the per-line limits: five 70-char messages
+    # pass every line rule and still make a 20-second reel.
+    budget = R.get("max_shown_chars") or {}
+    for style in STYLES[1:]:
+        if post.get(style) and style in budget:
+            n = shown_chars(post, style)
+            if n > budget[style]:
+                post.pop(style, None)
+                notes.append("%s dropped: %d characters on screen (max %d) — "
+                             "people leave a reel at ~4s" % (style, n, budget[style]))
     return notes
+
+
+def shown_chars(post: Dict[str, Any], style: str) -> int:
+    """Every character a style puts on screen, which is what sets the reel's
+    length. Names, handles and timestamps are left out: they are glanced at,
+    not read."""
+    if style == "card":
+        return sum(len(t) for t in post.get("slides") or [])
+    r = post.get(style)
+    if not isinstance(r, dict):
+        return 0
+    if style == "tweet":
+        return len(r.get("setup") or "") + len(r.get("punch") or "")
+    if style == "chat":
+        return sum(len(m.get("text") or "") for m in r.get("messages") or []
+                   if isinstance(m, dict) and m.get("kind") != "voice")
+    if style == "notify":
+        return sum(len(i.get("title") or "") + len(i.get("text") or "")
+                   for i in r.get("items") or [] if isinstance(i, dict))
+    if style == "comments":
+        return len(r.get("post") or "") + sum(
+            len(i.get("text") or "") for i in r.get("items") or [] if isinstance(i, dict))
+    return 0
 
 
 def available_styles(post: Dict[str, Any]) -> List[str]:
@@ -737,11 +778,23 @@ def build_system_prompt(brand: Dict[str, Any], history: List[Dict[str, Any]],
     # ones that sound like the account should now: Hinglish first, then not
     # biting (satire 4-5 made the account bitter — see brand.yaml tone), then
     # the plainest. Stable sort, so ties keep their order.
+    # Short first, since 2026-12-01: an example outranks a rule, and almost
+    # every past post is longer than the new budget, so without this the
+    # writer would be shown eight 250-character posts and told to write 140.
+    max_total = brand["slides"].get("max_chars_total") or 10 ** 6
+
     def _plainness(p):
         issues = plain_language_issues("\n".join(p.get("slides") or []), brand)
-        return (0 if p.get("hinglish") else 1,
+        long_ = sum(len(t) for t in p.get("slides") or []) > max_total
+        return (1 if long_ else 0, 0 if p.get("hinglish") else 1,
                 1 if (p.get("satire_level") or 3) >= 4 else 0, len(issues))
-    examples = sorted(history, key=_plainness)[: cfg["few_shot_count"]]
+    # The hand-trimmed re-cuts go first: until approved posts fit the budget,
+    # they are the only short ones there are.
+    short = []
+    if os.path.exists(SHORT_EXAMPLES):
+        with open(SHORT_EXAMPLES) as f:
+            short = json.load(f).get("posts", [])
+    examples = (short + sorted(history, key=_plainness))[: cfg["few_shot_count"]]
     shares, _ = structure_report(history, brand["structures"]["max_share_of_output"],
                                  cfg["structure_enforce_from"])
     hinglish_share = (sum(1 for p in history if p.get("hinglish")) / max(len(history), 1))

@@ -852,6 +852,45 @@ class NewRenditionsAreVetted(unittest.TestCase):
 
 
 @unittest.skipIf(_brain is None, "brain.py needs PyYAML; publish.yml has none")
+class ShortReels(unittest.TestCase):
+    """People leave a reel at ~4s, so the whole reel has a character budget."""
+    def setUp(self):
+        self.brand = _brain.load_brand()
+
+    def test_a_chat_inside_every_line_limit_but_over_budget_is_dropped(self):
+        msgs = [{"from": "them" if i % 2 else "me", "text": "x" * 60} for i in range(5)]
+        p = {"chat": {"title": "Papa", "messages": msgs}}
+        notes = _brain.vet_renditions(p, self.brand)
+        self.assertNotIn("chat", p)
+        self.assertTrue(any("characters on screen" in n for n in notes))
+
+    def test_voice_notes_and_names_are_not_counted(self):
+        p = {"chat": {"title": "A very long contact name indeed",
+                      "messages": [{"from": "me", "text": "abc"},
+                                   {"from": "them", "kind": "voice", "text": "x" * 99}]}}
+        self.assertEqual(_brain.shown_chars(p, "chat"), 3)
+
+    def test_the_short_examples_fit_their_own_budget(self):
+        budget = self.brand["renditions"]["max_shown_chars"]
+        with open(_brain.SHORT_EXAMPLES) as f:
+            posts = json.load(f)["posts"]
+        self.assertTrue(posts)
+        for p in posts:
+            self.assertLessEqual(_brain.shown_chars(p, "card"),
+                                 self.brand["slides"]["max_chars_total"], p["id"])
+            self.assertLessEqual(_brain.shown_chars(p, p["style"]), budget[p["style"]], p["id"])
+
+    def test_the_short_examples_are_shown_first(self):
+        with open(_brain.SHORT_EXAMPLES) as f:
+            first = json.load(f)["posts"][0]["slides"][0]
+        prompt = _brain.build_system_prompt(self.brand, _brain.load_history(),
+                                            {"few_shot_count": 8,
+                                             "structure_enforce_from": 20})
+        examples = prompt.split("APPROVED EXAMPLES", 1)[1]
+        self.assertLess(examples.index(first), examples.index("==="))
+
+
+@unittest.skipIf(_brain is None, "brain.py needs PyYAML; publish.yml has none")
 class NewFormatsRender(unittest.TestCase):
     """The samples build: frames, a score with an outro, a full-size cover."""
 

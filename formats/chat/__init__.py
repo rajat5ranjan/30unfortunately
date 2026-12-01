@@ -46,7 +46,7 @@ THREAD_TOP = STATUS_H + HEAD_H + 34
 BAR_H = 112
 BAR_Y = H - SAFE_BOTTOM - BAR_H - 6
 TYPE_CPS = 26.0
-MAX_CONTENT_S = 17.0   # beyond this the thread is paced faster, never cut
+MAX_CONTENT_S = 11.0   # beyond this the thread is paced faster, never cut
 
 
 def _is_me(sender: str) -> bool:
@@ -425,7 +425,8 @@ def build(post: Dict[str, Any], handle: str, fps: int
                fill="#9C9384", anchor="ra")
         return frame
 
-    frames, duration, outro_at = signed_off(draw, content, fps, loop)
+    frames, duration, outro_at = signed_off(draw, content, fps, loop,
+                                            send_at=events[-1][1])
 
     lands = [e[1] for e in events]
     pops = [(e[1], 1174.7 if _is_me(m["from"]) else 880.0)

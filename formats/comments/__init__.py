@@ -41,7 +41,7 @@ LIST_TOP = HEAD_Y + 110
 BAR_H = 120
 BAR_Y = H - SAFE_BOTTOM - BAR_H
 FLOOR = BAR_Y - 20
-MAX_CONTENT_S = 17.0
+MAX_CONTENT_S = 11.0
 
 
 def _handle(u: str) -> str:
@@ -239,7 +239,8 @@ def build(post: Dict[str, Any], handle: str, fps: int
         ImageDraw.Draw(frame).rectangle([0, 0, W, HEAD_Y], fill=BG)
         return frame
 
-    frames, duration, outro_at = signed_off(draw, content, fps, loop)
+    frames, duration, outro_at = signed_off(draw, content, fps, loop,
+                                            send_at=arrive[-1])
     pops = [(a, 1318.5 if i == k - 1 else 880.0) for i, a in enumerate(arrive)]
     pops.append((t_like, 1760.0))
     sc = score(arrive + [t_like], duration, loop, pops, outro_at)
