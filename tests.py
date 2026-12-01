@@ -297,6 +297,16 @@ class Reconcile(unittest.TestCase):
         self.assertEqual(c["published"], ["g001"])
         self.assertEqual(c["requeued"], [])
 
+    def test_a_post_captioned_before_the_brand_tag_still_matches(self):
+        live = "cap-g001\n\n#rent #gym #thirties"
+        c = self.run_with([{"id": "17", "caption": live, "permalink": "http://x"}],
+                          9, keywords=["rent", "gym", "thirties"])
+        self.assertEqual(c["published"], ["g001"])
+        live = "cap-g001\n\n#rent #gym #being30"
+        c = self.run_with([{"id": "17", "caption": live, "permalink": "http://x"}],
+                          9, keywords=["rent", "gym", "thirties"])
+        self.assertEqual(c["published"], ["g001"])
+
     def test_a_post_queued_before_keywords_existed_still_matches(self):
         c = self.run_with([{"id": "17", "caption": "cap-g001",
                             "permalink": "http://x"}], 9, keywords=None)
@@ -327,7 +337,16 @@ class Discoverability(unittest.TestCase):
 
     def test_the_visible_caption_is_untouched_without_keywords(self):
         row = self._row("Whose mother is this?", None)
-        self.assertEqual(publish.full_caption(row), "Whose mother is this?")
+        self.assertEqual(publish.full_caption(row), "Whose mother is this?\n\n#being30")
+        self.assertEqual(publish.full_caption(row, brand=False), "Whose mother is this?")
+
+    def test_the_brand_tag_comes_last_after_two_of_the_post_own(self):
+        out = publish.full_caption(self._row("x", ["rent", "gym", "emi"]))
+        self.assertEqual(out.split("\n")[-1], "#rent #gym #being30")
+
+    def test_the_brand_tag_is_not_repeated_when_a_keyword_is_the_same(self):
+        out = publish.full_caption(self._row("x", ["being 30", "rent", "gym"]))
+        self.assertEqual(out.split("\n")[-1], "#rent #gym #being30")
 
     def test_tags_go_on_their_own_line_never_into_the_joke(self):
         out = publish.full_caption(self._row("Whose mother is this?",
@@ -339,7 +358,9 @@ class Discoverability(unittest.TestCase):
 
     def test_at_most_three_tags_and_no_duplicates(self):
         out = publish.full_caption(self._row("x", ["rent", "rent", "gym", "emi"]))
-        self.assertEqual(out.count("#"), 2)
+        self.assertEqual(out.count("#"), 3)
+        old = publish.full_caption(self._row("x", ["rent", "rent", "gym", "emi"]), brand=False)
+        self.assertEqual(old.split("\n")[-1], "#rent #gym #emi")
 
     def test_alt_text_carries_the_slide_text_verbatim(self):
         alt = publish.alt_text_for(self._row("x", ["rent"]),

@@ -30,6 +30,8 @@
   "reel_text_fade_seconds": 0.45,
   "reel_type_cps": 30.0,
   "reel_tagline": "Thirty, unfortunately.",
+  "_note_brand_hashtag": "Added 2026-12-01. One fixed tag on every caption, after two from the post's own keywords (three in all, the brand.yaml cap). Searched-for rather than ownable: nobody searches the account name yet.",
+  "brand_hashtag": "being30",
   "publish_utc_offset_minutes": 330,
   "publish_windows": [
     {

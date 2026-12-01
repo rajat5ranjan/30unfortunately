@@ -405,7 +405,7 @@ def keywords_of(row) -> List[str]:
         return []
 
 
-def full_caption(row) -> str:
+def full_caption(row, brand: bool = True) -> str:
     """The caption as Instagram receives it: the joke, then the search terms.
 
     The hashtags go on their own line and nowhere near the joke. Instagram
@@ -419,10 +419,20 @@ def full_caption(row) -> str:
     """
     base = (row["caption"] or "").strip()
     tags = []
-    for k in keywords_of(row)[:3]:
+    for k in keywords_of(row):
         t = "#" + re.sub(r"[^a-z0-9]", "", k.lower())
         if len(t) > 2 and t not in tags:
             tags.append(t)
+    # Since 2026-12-01 one of the three is fixed: the same tag on every post,
+    # so the account adds up under one search term instead of being spread
+    # over a hundred one-off keywords. It goes last, after the two that say
+    # what this post is about. brand=False is the old shape, kept because
+    # reconcile() must still recognise a post captioned before the change.
+    fixed = "#" + cfg("brand_hashtag", "") if brand else "#"
+    if len(fixed) > 1:
+        tags = [t for t in tags if t != fixed][:2] + [fixed]
+    else:
+        tags = tags[:3]
     return "%s\n\n%s" % (base, " ".join(tags)) if tags else base
 
 
@@ -474,7 +484,10 @@ def reconcile(conn, token: str, ig_id: str) -> None:
 
     feed = dict(((m.get("caption") or "").strip(), m) for m in data)
     for row in stuck:
-        hit = feed.get(full_caption(row).strip())
+        # either shape: a row parked just before the fixed tag shipped was
+        # sent without it
+        hit = (feed.get(full_caption(row).strip())
+               or feed.get(full_caption(row, brand=False).strip()))
         if hit:
             store.mark_published(conn, row["id"], hit["id"], hit.get("permalink"))
             print("reconciled: %s did publish -> %s"
