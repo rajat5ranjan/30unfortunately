@@ -113,9 +113,16 @@ the checkout is always fresh; `SKIP_DB_GUARD=1` overrides it when offline.
 Two windows, two posts a day, in `config.json` (three until 2026-11-30):
 
 ```
-morning    08:30 – 14:30 IST
-evening    19:30 – 23:45 IST     best median reach of the 97 v1 posts (20.5 vs 12.5)
+morning    12:00 – 14:30 IST
+evening    20:30 – 22:30 IST     aimed at 21:00, the best hour for reels
 ```
+
+Narrowed on 2026-12-01. Each of 72 reels older than two days was compared with
+its own week's median, to take out the weeks the whole account rose or fell:
+19:00–21:00 ran at 1.3×, after 21:00 at 1.2×, before 15:00 at 1.0× and
+15:00–19:00 at 0.9×. In the morning, 10–11 was the weakest slot and 12–14 the
+best, though only six reels went out then. A waiter publishes the moment a
+window opens, so `after` is in practice the time a post lands.
 
 The afternoon window was dropped on 2026-11-30: across v1 it tied with morning
 (median first-day reach 12 vs 12.5) and evening beat both.
@@ -352,7 +359,7 @@ account's own structure-overuse stats back to the model each run.
 :38 / 2h   assets.yml     make sure every queued post has an mp4 and a cover
 :37 / 1h   publish.yml    sleep until the next unused window (up to 5.5h), then
  + after metrics/          read vetoes -> publish -> insights
-   generate/assets        windows are 08:30-14:30 and 19:30-23:45 IST
+   generate/assets        windows are 12:00-14:30 and 20:30-22:30 IST
 on issue   command.yml    run the button that was tapped on the Pages site
 every 10d  refresh-token  emails you when the 60-day token needs rotating
 ```

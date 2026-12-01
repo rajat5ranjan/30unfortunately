@@ -1,6 +1,6 @@
 name: publish
 
-# Two posts a day, one per window in config.json (08:30-14:30 and 19:30-23:45
+# Two posts a day, one per window in config.json (12:00-14:30 and 20:30-22:30
 # IST). Since 2026-11-30 a run does not have to land inside a window.
 #
 # History, because it explains the shape. First it was two crons aimed at 08:40
@@ -20,8 +20,8 @@ name: publish
 #
 # And more wake-ups than the cron alone gives: publish also starts whenever
 # metrics, generate or assets finish, which are delivered just as often. Any
-# one of ~8 runs a day landing between 03:00 and 14:30, or between 14:00 and
-# 23:45, fills that window. Public repo, so the minutes spent sleeping are free.
+# one of ~8 runs a day landing between 06:30 and 14:30, or between 15:00 and
+# 22:30, fills that window. Public repo, so the minutes spent sleeping are free.
 on:
   schedule:
     - cron: "37 * * * *"
