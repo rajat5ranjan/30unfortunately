@@ -1,0 +1,1333 @@
+{
+  "generated_at": "20261204-012520",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "AI mental health chatbots in India show safety gaps, NIMHANS says",
+      "context": "When a 30-year-old mentions work stress, an AI bot gives generic calm lines while an Indian mother immediately recommends waking up at 6 AM and getting married.",
+      "angle": "A flawed chatbot still feels slightly safer than telling Mummy you are stressed, because the bot will not start looking for matches.",
+      "landing_options": [
+        {
+          "line": "Kam se kam bot ne shaadi nahi boli.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Dono mein se koi kaam nahi aaya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Bot ne paani bola, Mummy ne haldi.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Mummy ka response time zyada fast tha.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "30 pe stress hua. AI chatbot aur Mummy dono se poocha.",
+        "Bot: Set healthy boundaries. Mummy: Subah 6 baje utho.",
+        "Kam se kam bot ne shaadi nahi boli."
+      ],
+      "caption": "Send this to the friend who made the mistake of telling their parents they were tired.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "dialogue",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "indian moms",
+        "stress advice",
+        "marriage talk"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaGpMTHJmUjhnN0xXY0pYTmo3YlZZSmc1LXF3MDZ0OXNzWDh6a3hCdkpKcXVlY3VTQlhFRGljTC1KR2MyaVlxMXBFTzB3N3F6N1VVbENtaHVDcUZEMGRYRDNqYVBDQUNSQTY4dUtuMzJCUjZ2Z1ZEcGNEa2xGNFU?oc=5",
+      "tweet": {
+        "setup": "Asked an AI chatbot and my mom how to deal with stress at 30.",
+        "punch": "Both were unhelpful, but at least the bot did not mention marriage."
+      },
+      "chat": {
+        "title": "Mummy",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Mummy office ka bahut stress ho raha hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Phone kam chalao aur subah jaldi utho.",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Aur shaadi kar lo, sab theek ho jayega.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Wapas chatbot se baat karne ja raha hoon",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 120,
+      "_judge": "Pits corporate advice against Indian parenting to land a sharp, funny punchline.",
+      "_detail": {
+        "laugh": 5,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 5
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "With Lalbagh dropped, Hebbal–Silk Board tunnel may be routed through Shanthinagar or RGICD",
+      "context": "Urban 30-year-olds sit through 90-minute city bottlenecks while their parents in smaller towns live 10 minutes from everywhere.",
+      "angle": "Your father reads about multi-crore tunnel routes and still compares it to three cars waiting at his local crossing.",
+      "landing_options": [
+        {
+          "line": "Papa ke liye 3 gaadi bhi heavy jam hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Yahan flyover ka route 4 saal se ghoom raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ghar pe abhi bhi 10 minute mein sab milta hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mera 7 km, unka pura shehar.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa ne tunnel ki news bhej ke traffic poocha.",
+        "Yahan 7 km mein 90 min. Ghar pe pura shehar 10 min.",
+        "Papa ke liye 3 gaadi bhi heavy jam hai."
+      ],
+      "caption": "Somebody you know calls two scooters and an auto at a signal a terrible jam.",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru traffic",
+        "silk board",
+        "hometown life"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX2hzS1NfQmlxTVd6WGJrWk1ySk5aZHdPLTA2WHVhbEdLSzZwc083T3Y0UUxpVzNVaGx1QWZXSWZURUEzSTBzaGVCR3ctbXNEelY1OTBwSHR1cGZKRko3dzNETV8tTzYtNVp2cURDd1lsTEY2VGkxMUVJZ21JVEVrWUZfQi1KaVA5RU83dkJNSktYbTc5TF9oSTBuX1BLN0Vyb2ZQbjZNT0ExYng2OTg2RllSZk5Tb0t0NV9kTWQxbS03RDZTdnU5cEN0T0tIWnQ1RjYxYXJ1d0VqNm02SVd3d0NTWnd1d09mcHRJ0gHyAUFVX3lxTE12RktBX0xVdHE3bzdTMF9BSDFTUTh2YzVHbkJ1U2wwWnJ5YTQ5NzQybG9jTFpick5Ia2JoNU1WVU9kTHZjVElDNlN3eE5ScHdzRHBYclU5N29uT1lVc014ajRXS190Wmc2eEJVTlZ4LXlvZ3JFQnByQkR6VW9uRHhralpCODVUSGY3RnV1MGdPWmpiUVRYbTFObjc2UnhaUUNoV1J1bW1BS3VpS1pKQlFHdVRhRHVwY3lMWXFBNlhZTlQ2YWlFUDcxUzVlaXViT2JXSlNVZHI4MGJNTWRYc2FCY3MyNmZpc3duZEowLWVzUFNB?oc=5",
+      "tweet": {
+        "setup": "My dad sent an article about the new Silk Board tunnel plan.",
+        "punch": "He lives where 3 cars behind a tractor counts as heavy traffic."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Hebbal-Silk Board tunnel route change news",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Beta 7 km mein sach mein 90 minute lagte hain?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Haan Papa. Aap kahan ho?",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Chauraha pe fasa hoon, 3 gaadi aage hain",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 118,
+      "_judge": "A sharp contrast between small-town dad traffic standards and metro reality.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "IT Stocks Crash: Rs 92,000 crore mcap wiped out in 3 days; TCS, HCLTech, Infosys lead losses – Is more pain ahead?",
+      "context": "Every family wedding has an uncle giving loud stock tips, who mysteriously goes back to forwarding morning flowers during a crash.",
+      "angle": "The wedding stock-market expert disappears from financial commentary the exact morning IT stocks drop.",
+      "landing_options": [
+        {
+          "line": "Uncle aaj sirf Good Morning bhej rahe hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Last seen yesterday dikha raha hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Uncle ka tip 2029 mein chalega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Shaadi mein bade expert lag rahe the.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Shaadi mein Uncle ne pakka IT stock tip diya tha.",
+        "3 din mein market gira. Uncle ko group pe tag kiya.",
+        "Uncle aaj sirf Good Morning bhej rahe hain."
+      ],
+      "caption": "Send this to your cousin who actually bought the stock Chacha recommended at dinner.",
+      "trigger": "stock_market",
+      "target": "relatives",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock tips",
+        "family group",
+        "wedding uncle"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFhobVRBVGNVZnY1VlROcjkybmt5RllhX0w0Wlh0Nl9URnY2eTI1QmJNMHozaEh2NFk2OE1CNHNQOVRpVm5ULUt3a01MQ2k2MEQtYlBnUmV6NktlLWNucmk5SFR4TENFVUxBYmVuM2pzLTBwUW5LV0RGaEJDcWlfQnU4aEJfOGxSbnJ4SUJVSTJpbThta0RuNlhUVE5ocmRRcHNLNmZNUUVGTVhWVGlqQTVVVGZWU0owTmZPUTk0eG03R0xpVHRuSHVXVWJueGlvX0N1bmdIcXpDUGp6ZWpNVGRLTGwwenQtclo2Wkd3?oc=5",
+      "tweet": {
+        "setup": "The uncle who gave me a guaranteed IT stock tip at a wedding.",
+        "punch": "He has only forwarded Good Morning flowers since the crash."
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "chat dropped: 2 special kinds (max 1)"
+      ],
+      "_score": 116,
+      "_judge": "Nails the exact post-crash evasion strategy of unsolicited family advisors.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Microsoft CEO Nadella links AI to temporary junior hiring slowdown",
+      "context": "Relatives read one scary tech headline and immediately revert to pushing government jobs no matter how long you have been working.",
+      "angle": "Eight years into a private career, one AI news clip makes your aunt send you a government clerk application form.",
+      "landing_options": [
+        {
+          "line": "31 ki umar mein Bua ne sarkari form bhej diya.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Unke hisaab se kal se machine mera kaam karegi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Bua kehti hain govt exam abhi bhi try kar lo.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Mausi ne poocha: Beta typing toh nahi jaati?",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Bua ne news padhi: AI se IT jobs kam ho rahi hain.",
+        "Seedha phone: Beta tumhari naukri pakki hai na?",
+        "31 ki umar mein Bua ne sarkari form bhej diya."
+      ],
+      "caption": "Every family has one aunt who thinks every private job ends next Tuesday.",
+      "trigger": "parents",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "government exam",
+        "it jobs",
+        "indian aunties"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDR5bWVlNzVyUFRESU8xVjlRWmstUmRzTlJJMVMwSHNBZWVrLV9Xd2ItbFVzUzdwLTBzTHBjSzFtQlVnUW5XSC00X1dpN0YxdnVlV0VjMmt6OWN3Nll2WG1odXpwVExDZXViNi1SVUFCNjRZYnluVU9MZmRhbGRfSUI3OG9iS3dqcHZ0N3J1SzNSclZHcVNjcVQ1ZVd6cEQ4NUt1QXE3dTJmNFFrNkg40gG0AUFVX3lxTE8zYzVjZjZZSDlIMGpJY2VSeTlwUWZuWTBpSnh4LUNoajY3X2tyUXhFd09RNWpmeGxVaTJ6bVNQVjUyTEREeDZ0bFcxUnFQNnVFc3pTWU5PMDJ1b3F4bkEwT3N6QTkzaUMzUzVoRmlhRmJ4ODYyWVZGdnV0aW5mVzQ3dW1hNlVob1gzd1lJOGtJNWRoRHJ5N1g4LXRFbkhnZTFpSGhlbDZqV1U0TFB2Ni05M2pMZw?oc=5",
+      "tweet": {
+        "setup": "My aunt read one headline about AI slowing down tech hiring.",
+        "punch": "She just sent me a government clerk exam form at age thirty-one."
+      },
+      "chat": {
+        "title": "Bua Ji",
+        "messages": [
+          {
+            "from": "Bua Ji",
+            "text": "AI se junior IT hiring mein girawat.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Bua Ji",
+            "text": "Beta tumhari company mein AI aa gaya kya?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Main 8 saal se kaam kar raha hoon Bua.",
+            "kind": "text"
+          },
+          {
+            "from": "Bua Ji",
+            "text": "Phir bhi bank PO ka form bhar do.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 115,
+      "_judge": "Hilarious family panic dynamics brought to life perfectly in the chat layout.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Microsoft CEO Nadella links AI to temporary junior hiring slowdown",
+      "context": "Whenever a big tech CEO warns about hiring, online career gurus immediately turn the anxiety into a paid weekend webinar.",
+      "angle": "Nobody knows who is getting hired anymore, except the person selling you a ₹999 course about it.",
+      "landing_options": [
+        {
+          "line": "Course bik raha hai. Job ka pata nahi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Sab AI sikha rahe hain. Kaam koi nahi kar raha.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Kal se sab prompt engineer hain.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ab unke webinar ka link bio mein hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "LinkedIn friend ka 4-min voice note: AI se job jaayegi.",
+        "End mein pitch: Mera ₹999 course le lo.",
+        "Course bik raha hai. Job ka pata nahi."
+      ],
+      "caption": "Send this to the friend whose feed is 90% people selling prompt engineering PDFs.",
+      "trigger": "the_advice_industry",
+      "target": "LinkedIn",
+      "structure": "voice_note",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "linkedin guru",
+        "ai course",
+        "career webinar"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDR5bWVlNzVyUFRESU8xVjlRWmstUmRzTlJJMVMwSHNBZWVrLV9Xd2ItbFVzUzdwLTBzTHBjSzFtQlVnUW5XSC00X1dpN0YxdnVlV0VjMmt6OWN3Nll2WG1odXpwVExDZXViNi1SVUFCNjRZYnluVU9MZmRhbGRfSUI3OG9iS3dqcHZ0N3J1SzNSclZHcVNjcVQ1ZVd6cEQ4NUt1QXE3dTJmNFFrNkg40gG0AUFVX3lxTE8zYzVjZjZZSDlIMGpJY2VSeTlwUWZuWTBpSnh4LUNoajY3X2tyUXhFd09RNWpmeGxVaTJ6bVNQVjUyTEREeDZ0bFcxUnFQNnVFc3pTWU5PMDJ1b3F4bkEwT3N6QTkzaUMzUzVoRmlhRmJ4ODYyWVZGdnV0aW5mVzQ3dW1hNlVob1gzd1lJOGtJNWRoRHJ5N1g4LXRFbkhnZTFpSGhlbDZqV1U0TFB2Ni05M2pMZw?oc=5",
+      "tweet": {
+        "setup": "A tech CEO mentioned an AI hiring slowdown once.",
+        "punch": "Three hundred career gurus immediately launched ₹999 AI courses."
+      },
+      "comments": {
+        "source": "Career Growth Hub",
+        "post": "Hiring is slowing down. Learn my 5-step AI framework.",
+        "items": [
+          {
+            "user": "siddharth_dev",
+            "text": "Sir framework AI ne likha hai na"
+          },
+          {
+            "user": "megha.hr",
+            "text": "Comment LINK for the ₹999 PDF",
+            "reply": true
+          },
+          {
+            "user": "rahul_32",
+            "text": "Course bik raha hai. Job ka pata nahi."
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 104,
+      "_judge": "Satisfying satire of LinkedIn course grifters that finishes cleanly.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Microsoft CEO Nadella links AI to temporary junior hiring slowdown",
+      "context": "Thirty-year-old team leads are told AI replaced entry-level work, yet they end up doing the intern tasks themselves.",
+      "angle": "Management paused junior hiring for AI, leaving senior staff to resize forty PowerPoint slides by 6 PM.",
+      "landing_options": [
+        {
+          "line": "AI took the junior role. You took the junior tasks.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "You are the senior, the junior, and the intern.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Title: Lead. Daily job: formatting slides.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Still waiting for the AI to join the call.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Boss: AI slowed down junior hiring this year.",
+        "Also boss: Can you resize these 40 slides by 6 PM?",
+        "AI took the junior role. You took the junior tasks."
+      ],
+      "caption": "That senior manager on your floor who is still renaming PDFs at 8 PM.",
+      "trigger": "competence_theatre",
+      "target": "employer",
+      "structure": "interview",
+      "move": "the_banal_true_answer",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "junior hiring",
+        "office work",
+        "ai layoffs"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDR5bWVlNzVyUFRESU8xVjlRWmstUmRzTlJJMVMwSHNBZWVrLV9Xd2ItbFVzUzdwLTBzTHBjSzFtQlVnUW5XSC00X1dpN0YxdnVlV0VjMmt6OWN3Nll2WG1odXpwVExDZXViNi1SVUFCNjRZYnluVU9MZmRhbGRfSUI3OG9iS3dqcHZ0N3J1SzNSclZHcVNjcVQ1ZVd6cEQ4NUt1QXE3dTJmNFFrNkg40gG0AUFVX3lxTE8zYzVjZjZZSDlIMGpJY2VSeTlwUWZuWTBpSnh4LUNoajY3X2tyUXhFd09RNWpmeGxVaTJ6bVNQVjUyTEREeDZ0bFcxUnFQNnVFc3pTWU5PMDJ1b3F4bkEwT3N6QTkzaUMzUzVoRmlhRmJ4ODYyWVZGdnV0aW5mVzQ3dW1hNlVob1gzd1lJOGtJNWRoRHJ5N1g4LXRFbkhnZTFpSGhlbDZqV1U0TFB2Ni05M2pMZw?oc=5",
+      "tweet": {
+        "setup": "My company paused junior hiring because of AI.",
+        "punch": "Now I am a 31-year-old team lead making PDFs and renaming folders."
+      },
+      "notify": {
+        "time": "5:42 PM",
+        "date": "Wednesday, 18 March",
+        "items": [
+          {
+            "app": "mail",
+            "title": "Townhall",
+            "text": "AI now handles entry-level work.",
+            "time": "11:00 AM"
+          },
+          {
+            "app": "work",
+            "title": "Rakesh Sir",
+            "text": "No intern this year. Update the sheet.",
+            "time": "2:15 PM"
+          },
+          {
+            "app": "work",
+            "title": "Rakesh Sir",
+            "text": "Also fix the deck fonts by 6 PM.",
+            "time": "5:40 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 102,
+      "_judge": "Functions more like an accurate workplace reality check than a big laugh.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 5,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Crypto Tax in India 2026-27: Schedule VDA, TDS and Common Mistakes",
+      "context": "The college WhatsApp group expert who bragged about retiring early in 2021 is now quietly asking for tax-filing help.",
+      "angle": "Five years later, the only thing left from the bull run is a confused text about Schedule VDA.",
+      "landing_options": [
+        {
+          "line": "Crypto king ab CA ka number pooch raha hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ab woh Excel sheet maang raha hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Group admin ne chat clear kar diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ab sirf Form 16 bhejta hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "2021 ka crypto expert aaj group pe online aaya hai.",
+        "Tab: Bhai Lambo lenge. Ab: TDS refund aata hai kya?",
+        "Crypto king ab CA ka number pooch raha hai."
+      ],
+      "caption": "Whose college group chat has this exact guy? 👀",
+      "trigger": "friends",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "crypto investor",
+        "college friends",
+        "tax season"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUNTUTBseDRSZzZrYXp6TVFjY1FxVFlYWm9STUVCQ3l0WjM1WlF4Wk1aRWZFS0toYm5xZV9QN3RlSndDY0F6VWF0bTRFdzg4c3RXb1BkVkVpQUtPVWIwWlBET1NhMXhIdmpscWtVdHMtdF9DdmlDVXQ2OW5JYmJFdGg4Mmx5Tkh4WlgzTGE5NkZZOGg0dldz?oc=5",
+      "tweet": {
+        "setup": "The friend who gave crypto tips in 2021 just messaged our group.",
+        "punch": "He asked if Schedule VDA needs a CA or if we can ignore ₹400 losses."
+      },
+      "chat": {
+        "title": "Hostel Boys 2015",
+        "messages": [
+          {
+            "from": "Karan",
+            "text": "Bhai log crypto tax khud bhar sakte hain?",
+            "kind": "text"
+          },
+          {
+            "from": "Arjun",
+            "text": "Tu toh Dubai shift ho raha tha na",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Schedule VDA ka column samajh nahi aa raha",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Crypto king ab CA ka number pooch raha hai",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 100,
+      "_judge": "Accurate character satire that lands strongest in the group chat format.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 11
+    },
+    {
+      "trend": "With Lalbagh dropped, Hebbal–Silk Board tunnel may be routed through Shanthinagar or RGICD",
+      "context": "In your thirties, planning a weekend dinner across town requires cab surge math, and cancelling brings instant relief to both sides.",
+      "angle": "Crossing a single bottleneck junction feels like an interstate trip, so everybody secretly hopes the friend flakes first.",
+      "landing_options": [
+        {
+          "line": "Plan cancelled. Sabne chain ki saans li.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Plan Silk Board ke us paar tha. Cancel kar diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Monday se pehle ghar lautna mushkil tha.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Bas flyover cross karne ka plan ban ke reh gaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Saturday ko Silk Board paar karke dost se milne ka plan bana.",
+        "Cab: 75 min. Surge: ₹680. Wapsi: next morning.",
+        "Plan cancelled. Sabne chain ki saans li."
+      ],
+      "caption": "You both said next weekend pakka and neither of you meant it.",
+      "trigger": "traffic_and_home",
+      "target": "self",
+      "structure": "receipt",
+      "move": "the_institutional_frame",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "weekend plans",
+        "cab surge",
+        "outer ring road"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX2hzS1NfQmlxTVd6WGJrWk1ySk5aZHdPLTA2WHVhbEdLSzZwc083T3Y0UUxpVzNVaGx1QWZXSWZURUEzSTBzaGVCR3ctbXNEelY1OTBwSHR1cGZKRko3dzNETV8tTzYtNVp2cURDd1lsTEY2VGkxMUVJZ21JVEVrWUZfQi1KaVA5RU83dkJNSktYbTc5TF9oSTBuX1BLN0Vyb2ZQbjZNT0ExYng2OTg2RllSZk5Tb0t0NV9kTWQxbS03RDZTdnU5cEN0T0tIWnQ1RjYxYXJ1d0VqNm02SVd3d0NTWnd1d09mcHRJ0gHyAUFVX3lxTE12RktBX0xVdHE3bzdTMF9BSDFTUTh2YzVHbkJ1U2wwWnJ5YTQ5NzQybG9jTFpick5Ia2JoNU1WVU9kTHZjVElDNlN3eE5ScHdzRHBYclU5N29uT1lVc014ajRXS190Wmc2eEJVTlZ4LXlvZ3JFQnByQkR6VW9uRHhralpCODVUSGY3RnV1MGdPWmpiUVRYbTFObjc2UnhaUUNoV1J1bW1BS3VpS1pKQlFHdVRhRHVwY3lMWXFBNlhZTlQ2YWlFUDcxUzVlaXViT2JXSlNVZHI4MGJNTWRYc2FCY3MyNmZpc3duZEowLWVzUFNB?oc=5",
+      "tweet": {
+        "setup": "Tried to plan a Saturday dinner across Silk Board.",
+        "punch": "Both of us silently hoped the other person would cancel first."
+      },
+      "chat": {
+        "title": "Saturday Catchup",
+        "messages": [
+          {
+            "from": "Kabir",
+            "text": "Bro 7 baje Silk Board ke paas milein?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Cab 80 minute dikha raha hai",
+            "kind": "text"
+          },
+          {
+            "from": "Kabir",
+            "text": "Mera bhi surge ₹680 hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Next month pakka. Good night.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 99,
+      "_judge": "Captures the sweet relief of cancelled plans with great conversational pacing.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 12
+    },
+    {
+      "trend": "Crypto Tax in India 2026-27: Schedule VDA, TDS and Common Mistakes",
+      "context": "Thirty-year-olds who threw pocket money into meme coins in 2021 now face formal Schedule VDA tax compliance for tiny losses.",
+      "angle": "You forgot the app password four years ago, yet the tax form still demands an exact statement for a coin that is down 87%.",
+      "landing_options": [
+        {
+          "line": "Sir, mujhe app ka password bhi yaad nahi.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Dogecoin ka loss bhi file karna hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Loss dikhane ke liye bhi form bharna hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Paise gaye, ab CA ki fees alag.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "CA ka phone aaya: Schedule VDA bharna hai.",
+        "2021 mein ₹1,500 ka dog coin liya tha. Ab 87% down hai.",
+        "Sir, mujhe app ka password bhi yaad nahi."
+      ],
+      "caption": "Every CA in India has one client pretending they never downloaded a crypto app in 2021.",
+      "trigger": "admin",
+      "target": "app",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "crypto tax",
+        "schedule vda",
+        "tax filing"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUNTUTBseDRSZzZrYXp6TVFjY1FxVFlYWm9STUVCQ3l0WjM1WlF4Wk1aRWZFS0toYm5xZV9QN3RlSndDY0F6VWF0bTRFdzg4c3RXb1BkVkVpQUtPVWIwWlBET1NhMXhIdmpscWtVdHMtdF9DdmlDVXQ2OW5JYmJFdGg4Mmx5Tkh4WlgzTGE5NkZZOGg0dldz?oc=5",
+      "tweet": {
+        "setup": "My CA asked for my crypto trading statement for Schedule VDA.",
+        "punch": "I lost ₹1,500 on a dog coin in 2021 and forgot the app password."
+      },
+      "chat": {
+        "title": "CA Verma Ji",
+        "messages": [
+          {
+            "from": "CA Verma Ji",
+            "text": "Crypto ka Schedule VDA bhejo.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sir bas ₹1,500 lagaye the 2021 mein.",
+            "kind": "text"
+          },
+          {
+            "from": "CA Verma Ji",
+            "text": "Profit ya loss, statement chahiye.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sir, mujhe app ka password bhi yaad nahi.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 98,
+      "_judge": "Relies heavily on familiar crypto regret tropes, but the CA chat format delivers it well.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 5,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "IT Stocks Crash: Rs 92,000 crore mcap wiped out in 3 days; TCS, HCLTech, Infosys lead losses – Is more pain ahead?",
+      "context": "On a red market day, 30-year-olds open their investing app fourteen times before 3:30 PM as if staring will fix it.",
+      "angle": "Nobody admits they panicked over a three-day dip; they simply rebrand themselves as long-term investors by evening.",
+      "landing_options": [
+        {
+          "line": "Kal se tum long-term investor ho.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Bas app band karke phir khol liya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "14 baar dekha, laal hi raha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Refresh karne se green nahi hota.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Portfolio subah se red hai. Phir bhi 14 baar dekh chuke ho.",
+        "9:15 pe check. 12:00 pe check. 3:30 pe phir check.",
+        "Kal se tum long-term investor ho."
+      ],
+      "caption": "You know who you are, and so does your screen-time tracker on a red day.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "escalating_list",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "stock market",
+        "nifty crash",
+        "portfolio check"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFhobVRBVGNVZnY1VlROcjkybmt5RllhX0w0Wlh0Nl9URnY2eTI1QmJNMHozaEh2NFk2OE1CNHNQOVRpVm5ULUt3a01MQ2k2MEQtYlBnUmV6NktlLWNucmk5SFR4TENFVUxBYmVuM2pzLTBwUW5LV0RGaEJDcWlfQnU4aEJfOGxSbnJ4SUJVSTJpbThta0RuNlhUVE5ocmRRcHNLNmZNUUVGTVhWVGlqQTVVVGZWU0owTmZPUTk0eG03R0xpVHRuSHVXVWJueGlvX0N1bmdIcXpDUGp6ZWpNVGRLTGwwenQtclo2Wkd3?oc=5",
+      "tweet": {
+        "setup": "Checked my stock app 14 times today on a market crash.",
+        "punch": "Nothing turned green, so I am officially a long-term investor now."
+      },
+      "notify": {
+        "time": "3:31 PM",
+        "date": "Thursday, 19 March",
+        "items": [
+          {
+            "app": "bank",
+            "title": "Market Alert",
+            "text": "IT index down 4.2% at open.",
+            "time": "9:16 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Watchlist",
+            "text": "Your top holding hit a 52-week low.",
+            "time": "1:05 PM"
+          },
+          {
+            "app": "reminder",
+            "title": "Note to self",
+            "text": "Stop opening the app. Long-term investor.",
+            "time": "3:30 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 97,
+      "_judge": "A tight, universally relatable joke on retail investor coping mechanisms.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 4
+      },
+      "_penalty": 15
+    },
+    {
+      "trend": "IT Stocks Crash: Rs 92,000 crore mcap wiped out in 3 days; TCS, HCLTech, Infosys lead losses – Is more pain ahead?",
+      "context": "Investing apps gamify monthly SIP streaks with cheerful confetti even when your debit lands squarely in the middle of a crash.",
+      "angle": "The market is bleeding for three straight days and your phone still fires digital confetti for taking ₹5,000 from your bank.",
+      "landing_options": [
+        {
+          "line": "The app still sent confetti for my SIP.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Congrats, you bought the dip before the dip.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Discipline means watching it fall every month.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "My SIP date picked the exact crash day.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Market crashes three days straight. Your ₹5,000 SIP still debits.",
+        "Screen is blood red. App says: Great habit!",
+        "The app still sent confetti for my SIP."
+      ],
+      "caption": "Whose monthly SIP always picks the exact worst Tuesday of the month?",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "juxtaposition",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "mutual fund",
+        "sip debit",
+        "market crash"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFhobVRBVGNVZnY1VlROcjkybmt5RllhX0w0Wlh0Nl9URnY2eTI1QmJNMHozaEh2NFk2OE1CNHNQOVRpVm5ULUt3a01MQ2k2MEQtYlBnUmV6NktlLWNucmk5SFR4TENFVUxBYmVuM2pzLTBwUW5LV0RGaEJDcWlfQnU4aEJfOGxSbnJ4SUJVSTJpbThta0RuNlhUVE5ocmRRcHNLNmZNUUVGTVhWVGlqQTVVVGZWU0owTmZPUTk0eG03R0xpVHRuSHVXVWJueGlvX0N1bmdIcXpDUGp6ZWpNVGRLTGwwenQtclo2Wkd3?oc=5",
+      "tweet": {
+        "setup": "My ₹5,000 monthly SIP went through right during the market crash.",
+        "punch": "Everything is red and the app still congratulated me with confetti."
+      },
+      "notify": {
+        "time": "10:04 AM",
+        "date": "Friday, 20 March",
+        "items": [
+          {
+            "app": "news",
+            "title": "Market Watch",
+            "text": "IT stocks drop sharply for third day.",
+            "time": "9:30 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Auto-Debit",
+            "text": "Rs 5,000 debited for monthly SIP.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "upi",
+            "title": "Wealth App",
+            "text": "Congrats! Your investing streak continues.",
+            "time": "10:02 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 93,
+      "_judge": "Tone-deaf fintech UX satire that hits best as a lock-screen notification.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 5
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "AI mental health chatbots in India show safety gaps, NIMHANS says",
+      "context": "Companies deploy wellness chatbots instead of approving actual time off, creating a gap between what the app advises and what your manager allows.",
+      "angle": "The company AI wellness bot tells you to take a mental health day five minutes before your manager declines your Friday leave.",
+      "landing_options": [
+        {
+          "line": "Bot ne bola take rest. Manager ne bola join call.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Wellness app 24x7 hai. Leave aaj bhi pending hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "HR ne budget bacha ke bot laga diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Friday ko chhutti maangi thi, bot mil gaya.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "HR ne free AI wellness bot launch kiya hai.",
+        "Leave maango toh no reply. Bot kholo toh: Take care!",
+        "Bot ne bola take rest. Manager ne bola join call."
+      ],
+      "caption": "Forward this to your teammate who was given a wellness webinar instead of a long weekend.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "list_collapse",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "hr policy",
+        "sick leave",
+        "wellness bot"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaGpMTHJmUjhnN0xXY0pYTmo3YlZZSmc1LXF3MDZ0OXNzWDh6a3hCdkpKcXVlY3VTQlhFRGljTC1KR2MyaVlxMXBFTzB3N3F6N1VVbENtaHVDcUZEMGRYRDNqYVBDQUNSQTY4dUtuMzJCUjZ2Z1ZEcGNEa2xGNFU?oc=5",
+      "tweet": {
+        "setup": "Our company launched a 24x7 AI wellness chatbot for employees.",
+        "punch": "The bot told me to rest while my manager rejected my Friday leave."
+      },
+      "notify": {
+        "time": "9:12 AM",
+        "date": "Monday, 23 March",
+        "items": [
+          {
+            "app": "mail",
+            "title": "HR Updates",
+            "text": "Meet our new 24x7 AI wellness assistant.",
+            "time": "9:00 AM"
+          },
+          {
+            "app": "health",
+            "title": "Wellness Bot",
+            "text": "You seem stressed. Please take a day off.",
+            "time": "9:05 AM"
+          },
+          {
+            "app": "work",
+            "title": "Manager",
+            "text": "Leave declined. Client call at 10 AM.",
+            "time": "9:10 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 83,
+      "_judge": "Highlights corporate wellness hypocrisy clearly, benefiting heavily from notification format.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 5
+      },
+      "_penalty": 14
+    },
+    {
+      "trend": "With Lalbagh dropped, Hebbal–Silk Board tunnel may be routed through Shanthinagar or RGICD",
+      "context": "Commuters watch city tunnel plans get redrawn before a single brick is laid while employers enforce strict 9 AM desk mandates.",
+      "angle": "Infrastructure gets infinite route revisions before existing, but your morning swipe-in time has zero flexibility.",
+      "landing_options": [
+        {
+          "line": "The tunnel got a detour. You got a swipe card.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The road has a committee. You have a biometric swipe.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Still expected at your desk by nine.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The city is rerouting. HR is not.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Silk Board tunnel changed routes again before existing.",
+        "HR email: 5 days in office from Monday.",
+        "The tunnel got a detour. You got a swipe card."
+      ],
+      "caption": "Send this to the colleague who leaves home at 7:15 AM just to join a Zoom call at 9.",
+      "trigger": "traffic_and_home",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "office commute",
+        "bengaluru tunnel",
+        "work from office"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX2hzS1NfQmlxTVd6WGJrWk1ySk5aZHdPLTA2WHVhbEdLSzZwc083T3Y0UUxpVzNVaGx1QWZXSWZURUEzSTBzaGVCR3ctbXNEelY1OTBwSHR1cGZKRko3dzNETV8tTzYtNVp2cURDd1lsTEY2VGkxMUVJZ21JVEVrWUZfQi1KaVA5RU83dkJNSktYbTc5TF9oSTBuX1BLN0Vyb2ZQbjZNT0ExYng2OTg2RllSZk5Tb0t0NV9kTWQxbS03RDZTdnU5cEN0T0tIWnQ1RjYxYXJ1d0VqNm02SVd3d0NTWnd1d09mcHRJ0gHyAUFVX3lxTE12RktBX0xVdHE3bzdTMF9BSDFTUTh2YzVHbkJ1U2wwWnJ5YTQ5NzQybG9jTFpick5Ia2JoNU1WVU9kTHZjVElDNlN3eE5ScHdzRHBYclU5N29uT1lVc014ajRXS190Wmc2eEJVTlZ4LXlvZ3JFQnByQkR6VW9uRHhralpCODVUSGY3RnV1MGdPWmpiUVRYbTFObjc2UnhaUUNoV1J1bW1BS3VpS1pKQlFHdVRhRHVwY3lMWXFBNlhZTlQ2YWlFUDcxUzVlaXViT2JXSlNVZHI4MGJNTWRYc2FCY3MyNmZpc3duZEowLWVzUFNB?oc=5",
+      "tweet": {
+        "setup": "The city still cannot pick a route for the Silk Board tunnel.",
+        "punch": "HR still expects me at my desk by 9 AM for team synergy."
+      },
+      "comments": {
+        "source": "City Commute Watch",
+        "post": "Silk Board tunnel route under review again.",
+        "items": [
+          {
+            "user": "varun_blr",
+            "text": "My kids will graduate before this opens"
+          },
+          {
+            "user": "shruti.pm",
+            "text": "Will open right after my 2035 appraisal"
+          },
+          {
+            "user": "rohit_ops",
+            "text": "The tunnel got a detour. We got a swipe card."
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 65,
+      "_judge": "Hinges entirely on hyper-local city trivia while forcing a strained corporate parallel.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 1,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "AI mental health chatbots in India show safety gaps, NIMHANS says",
+      "context": "Doctors warn against AI therapy, yet urban 30-year-olds face ₹2,000 hourly fees and week-long waiting lists for real appointments.",
+      "angle": "Nobody thinks a chatbot is a real doctor, it is just the only thing listening at 1 AM that does not cost half your grocery budget.",
+      "landing_options": [
+        {
+          "line": "Real therapy costs rent. The bot is free.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Free chatbot has no waiting list and no fee.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The bot says I hear you. Costs zero.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "At least the bot does not prescribe morning walks.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Actual therapist: ₹2,000 per hour, slot next Tuesday.",
+        "1 AM chatbot: Take a deep breath, tell me more.",
+        "Real therapy costs rent. The bot is free."
+      ],
+      "caption": "Somebody you know has a 2 AM chat window open that knows more about them than their relatives do.",
+      "trigger": "health",
+      "target": "the wellness industry",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "therapy cost",
+        "ai chatbot",
+        "ai therapy"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaGpMTHJmUjhnN0xXY0pYTmo3YlZZSmc1LXF3MDZ0OXNzWDh6a3hCdkpKcXVlY3VTQlhFRGljTC1KR2MyaVlxMXBFTzB3N3F6N1VVbENtaHVDcUZEMGRYRDNqYVBDQUNSQTY4dUtuMzJCUjZ2Z1ZEcGNEa2xGNFU?oc=5",
+      "tweet": {
+        "setup": "Doctors warned people against using AI chatbots for mental health.",
+        "punch": "Real therapy is ₹2,000 an hour and the chatbot is free at 2 AM."
+      },
+      "comments": {
+        "source": "Health News India",
+        "post": "Doctors warn AI chatbots are not safe substitutes for therapy.",
+        "items": [
+          {
+            "user": "ananya_b",
+            "text": "Therapist charges ₹2,500 for 45 minutes"
+          },
+          {
+            "user": "kunal.m",
+            "text": "Bot is awake at 2 AM and does not judge"
+          },
+          {
+            "user": "priya_31",
+            "text": "Real therapy costs rent."
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 65,
+      "_judge": "Too bleak and literal about healthcare economics to generate a real laugh.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 2,
+        "plain": 5,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 11
+    },
+    {
+      "trend": "Crypto Tax in India 2026-27: Schedule VDA, TDS and Common Mistakes",
+      "context": "Retail investors in their thirties learned the hard way that crypto gains are taxed at 30% while losses cannot even be offset.",
+      "angle": "The tax code treats your crypto profits like a joint venture and your crypto losses like a personal hobby.",
+      "landing_options": [
+        {
+          "line": "Win, we split. Lose, good luck.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "You cannot deduct your own mistakes.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Still 30 percent on the one green trade.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The only guaranteed return is the form.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Crypto profit: 30% tax. Crypto loss: character building.",
+        "1% TDS every trade. Extra ₹5,000 if you skip Schedule VDA.",
+        "Win, we split. Lose, good luck."
+      ],
+      "caption": "Forward this to the friend still trying to calculate 1% TDS on a ₹300 loss.",
+      "trigger": "money",
+      "target": "platform",
+      "structure": "terms_and_conditions",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "crypto tds",
+        "vda tax",
+        "tax rules"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUNTUTBseDRSZzZrYXp6TVFjY1FxVFlYWm9STUVCQ3l0WjM1WlF4Wk1aRWZFS0toYm5xZV9QN3RlSndDY0F6VWF0bTRFdzg4c3RXb1BkVkVpQUtPVWIwWlBET1NhMXhIdmpscWtVdHMtdF9DdmlDVXQ2OW5JYmJFdGg4Mmx5Tkh4WlgzTGE5NkZZOGg0dldz?oc=5",
+      "tweet": {
+        "setup": "My crypto profit gets 30% tax and 1% TDS on every trade.",
+        "punch": "My losses get zero set-off and a mandatory line on Schedule VDA."
+      },
+      "comments": {
+        "source": "Desi Tax Updates",
+        "post": "File Schedule VDA even if your crypto is down 80%.",
+        "items": [
+          {
+            "user": "rohan_93",
+            "text": "Paying ₹500 CA fee to report a ₹200 coin"
+          },
+          {
+            "user": "ankit.trades",
+            "text": "1% TDS on a loss feels personal"
+          },
+          {
+            "user": "neha_finance",
+            "text": "Win, we split. Lose, good luck."
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 60,
+      "_judge": "Reads like a bitter summary of tax policy rather than an earned joke with a sharp turn.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 11
+    }
+  ],
+  "rejected": []
+}

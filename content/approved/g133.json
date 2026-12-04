@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Microsoft CEO Nadella links AI to temporary junior hiring slowdown",
+      "context": "Relatives read one scary tech headline and immediately revert to pushing government jobs no matter how long you have been working.",
+      "angle": "Eight years into a private career, one AI news clip makes your aunt send you a government clerk application form.",
+      "landing_options": [
+        {
+          "line": "31 ki umar mein Bua ne sarkari form bhej diya.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Unke hisaab se kal se machine mera kaam karegi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Bua kehti hain govt exam abhi bhi try kar lo.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Mausi ne poocha: Beta typing toh nahi jaati?",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Bua ne news padhi: AI se IT jobs kam ho rahi hain.",
+        "Seedha phone: Beta tumhari naukri pakki hai na?",
+        "31 ki umar mein Bua ne sarkari form bhej diya."
+      ],
+      "caption": "Every family has one aunt who thinks every private job ends next Tuesday.",
+      "trigger": "parents",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "government exam",
+        "it jobs",
+        "indian aunties"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDR5bWVlNzVyUFRESU8xVjlRWmstUmRzTlJJMVMwSHNBZWVrLV9Xd2ItbFVzUzdwLTBzTHBjSzFtQlVnUW5XSC00X1dpN0YxdnVlV0VjMmt6OWN3Nll2WG1odXpwVExDZXViNi1SVUFCNjRZYnluVU9MZmRhbGRfSUI3OG9iS3dqcHZ0N3J1SzNSclZHcVNjcVQ1ZVd6cEQ4NUt1QXE3dTJmNFFrNkg40gG0AUFVX3lxTE8zYzVjZjZZSDlIMGpJY2VSeTlwUWZuWTBpSnh4LUNoajY3X2tyUXhFd09RNWpmeGxVaTJ6bVNQVjUyTEREeDZ0bFcxUnFQNnVFc3pTWU5PMDJ1b3F4bkEwT3N6QTkzaUMzUzVoRmlhRmJ4ODYyWVZGdnV0aW5mVzQ3dW1hNlVob1gzd1lJOGtJNWRoRHJ5N1g4LXRFbkhnZTFpSGhlbDZqV1U0TFB2Ni05M2pMZw?oc=5",
+      "tweet": {
+        "setup": "My aunt read one headline about AI slowing down tech hiring.",
+        "punch": "She just sent me a government clerk exam form at age thirty-one."
+      },
+      "chat": {
+        "title": "Bua Ji",
+        "messages": [
+          {
+            "from": "Bua Ji",
+            "text": "AI se junior IT hiring mein girawat.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Bua Ji",
+            "text": "Beta tumhari company mein AI aa gaya kya?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Main 8 saal se kaam kar raha hoon Bua.",
+            "kind": "text"
+          },
+          {
+            "from": "Bua Ji",
+            "text": "Phir bhi bank PO ka form bhar do.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g133",
+      "rank_score": 115,
+      "rank_verdict": "Hilarious family panic dynamics brought to life perfectly in the chat layout.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 7 of last 19; over card 2.3, tweet 3.0"
+    }
+  ]
+}

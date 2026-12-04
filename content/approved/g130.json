@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "AI mental health chatbots in India show safety gaps, NIMHANS says",
+      "context": "When a 30-year-old mentions work stress, an AI bot gives generic calm lines while an Indian mother immediately recommends waking up at 6 AM and getting married.",
+      "angle": "A flawed chatbot still feels slightly safer than telling Mummy you are stressed, because the bot will not start looking for matches.",
+      "landing_options": [
+        {
+          "line": "Kam se kam bot ne shaadi nahi boli.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Dono mein se koi kaam nahi aaya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Bot ne paani bola, Mummy ne haldi.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Mummy ka response time zyada fast tha.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "30 pe stress hua. AI chatbot aur Mummy dono se poocha.",
+        "Bot: Set healthy boundaries. Mummy: Subah 6 baje utho.",
+        "Kam se kam bot ne shaadi nahi boli."
+      ],
+      "caption": "Send this to the friend who made the mistake of telling their parents they were tired.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "dialogue",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "indian moms",
+        "stress advice",
+        "marriage talk"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaGpMTHJmUjhnN0xXY0pYTmo3YlZZSmc1LXF3MDZ0OXNzWDh6a3hCdkpKcXVlY3VTQlhFRGljTC1KR2MyaVlxMXBFTzB3N3F6N1VVbENtaHVDcUZEMGRYRDNqYVBDQUNSQTY4dUtuMzJCUjZ2Z1ZEcGNEa2xGNFU?oc=5",
+      "tweet": {
+        "setup": "Asked an AI chatbot and my mom how to deal with stress at 30.",
+        "punch": "Both were unhelpful, but at least the bot did not mention marriage."
+      },
+      "chat": {
+        "title": "Mummy",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Mummy office ka bahut stress ho raha hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Phone kam chalao aur subah jaldi utho.",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Aur shaadi kar lo, sab theek ho jayega.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Wapas chatbot se baat karne ja raha hoon",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g130",
+      "rank_score": 120,
+      "rank_verdict": "Pits corporate advice against Indian parenting to land a sharp, funny punchline.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 5 of last 16; over card 2.2, tweet 4.1"
+    }
+  ]
+}

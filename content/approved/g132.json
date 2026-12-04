@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "IT Stocks Crash: Rs 92,000 crore mcap wiped out in 3 days; TCS, HCLTech, Infosys lead losses – Is more pain ahead?",
+      "context": "Every family wedding has an uncle giving loud stock tips, who mysteriously goes back to forwarding morning flowers during a crash.",
+      "angle": "The wedding stock-market expert disappears from financial commentary the exact morning IT stocks drop.",
+      "landing_options": [
+        {
+          "line": "Uncle aaj sirf Good Morning bhej rahe hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Last seen yesterday dikha raha hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Uncle ka tip 2029 mein chalega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Shaadi mein bade expert lag rahe the.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Shaadi mein Uncle ne pakka IT stock tip diya tha.",
+        "3 din mein market gira. Uncle ko group pe tag kiya.",
+        "Uncle aaj sirf Good Morning bhej rahe hain."
+      ],
+      "caption": "Send this to your cousin who actually bought the stock Chacha recommended at dinner.",
+      "trigger": "stock_market",
+      "target": "relatives",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock tips",
+        "family group",
+        "wedding uncle"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFhobVRBVGNVZnY1VlROcjkybmt5RllhX0w0Wlh0Nl9URnY2eTI1QmJNMHozaEh2NFk2OE1CNHNQOVRpVm5ULUt3a01MQ2k2MEQtYlBnUmV6NktlLWNucmk5SFR4TENFVUxBYmVuM2pzLTBwUW5LV0RGaEJDcWlfQnU4aEJfOGxSbnJ4SUJVSTJpbThta0RuNlhUVE5ocmRRcHNLNmZNUUVGTVhWVGlqQTVVVGZWU0owTmZPUTk0eG03R0xpVHRuSHVXVWJueGlvX0N1bmdIcXpDUGp6ZWpNVGRLTGwwenQtclo2Wkd3?oc=5",
+      "tweet": {
+        "setup": "The uncle who gave me a guaranteed IT stock tip at a wedding.",
+        "punch": "He has only forwarded Good Morning flowers since the crash."
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g132",
+      "rank_score": 116,
+      "rank_verdict": "Nails the exact post-crash evasion strategy of unsolicited family advisors.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 4
+      },
+      "style": "tweet",
+      "style_why": "fit 4, 3 of last 18; over card 3.3"
+    }
+  ]
+}

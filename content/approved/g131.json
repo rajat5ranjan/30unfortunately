@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "With Lalbagh dropped, Hebbal–Silk Board tunnel may be routed through Shanthinagar or RGICD",
+      "context": "Urban 30-year-olds sit through 90-minute city bottlenecks while their parents in smaller towns live 10 minutes from everywhere.",
+      "angle": "Your father reads about multi-crore tunnel routes and still compares it to three cars waiting at his local crossing.",
+      "landing_options": [
+        {
+          "line": "Papa ke liye 3 gaadi bhi heavy jam hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Yahan flyover ka route 4 saal se ghoom raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ghar pe abhi bhi 10 minute mein sab milta hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mera 7 km, unka pura shehar.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa ne tunnel ki news bhej ke traffic poocha.",
+        "Yahan 7 km mein 90 min. Ghar pe pura shehar 10 min.",
+        "Papa ke liye 3 gaadi bhi heavy jam hai."
+      ],
+      "caption": "Somebody you know calls two scooters and an auto at a signal a terrible jam.",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru traffic",
+        "silk board",
+        "hometown life"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX2hzS1NfQmlxTVd6WGJrWk1ySk5aZHdPLTA2WHVhbEdLSzZwc083T3Y0UUxpVzNVaGx1QWZXSWZURUEzSTBzaGVCR3ctbXNEelY1OTBwSHR1cGZKRko3dzNETV8tTzYtNVp2cURDd1lsTEY2VGkxMUVJZ21JVEVrWUZfQi1KaVA5RU83dkJNSktYbTc5TF9oSTBuX1BLN0Vyb2ZQbjZNT0ExYng2OTg2RllSZk5Tb0t0NV9kTWQxbS03RDZTdnU5cEN0T0tIWnQ1RjYxYXJ1d0VqNm02SVd3d0NTWnd1d09mcHRJ0gHyAUFVX3lxTE12RktBX0xVdHE3bzdTMF9BSDFTUTh2YzVHbkJ1U2wwWnJ5YTQ5NzQybG9jTFpick5Ia2JoNU1WVU9kTHZjVElDNlN3eE5ScHdzRHBYclU5N29uT1lVc014ajRXS190Wmc2eEJVTlZ4LXlvZ3JFQnByQkR6VW9uRHhralpCODVUSGY3RnV1MGdPWmpiUVRYbTFObjc2UnhaUUNoV1J1bW1BS3VpS1pKQlFHdVRhRHVwY3lMWXFBNlhZTlQ2YWlFUDcxUzVlaXViT2JXSlNVZHI4MGJNTWRYc2FCY3MyNmZpc3duZEowLWVzUFNB?oc=5",
+      "tweet": {
+        "setup": "My dad sent an article about the new Silk Board tunnel plan.",
+        "punch": "He lives where 3 cars behind a tractor counts as heavy traffic."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Hebbal-Silk Board tunnel route change news",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Beta 7 km mein sach mein 90 minute lagte hain?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Haan Papa. Aap kahan ho?",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Chauraha pe fasa hoon, 3 gaadi aage hain",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g131",
+      "rank_score": 118,
+      "rank_verdict": "A sharp contrast between small-town dad traffic standards and metro reality.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 6 of last 17; over card 2.2, tweet 3.1"
+    }
+  ]
+}
