@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Amazon Shuts India Kindle Store Along with UPI Payments",
+      "context": "Indian parents never understood paying money for digital books that you cannot touch, lend, or sell as scrap paper.",
+      "angle": "Mummy measures every book by its eventual raddi resale value, which makes a shuttered digital store look like pure scamming.",
+      "landing_options": [
+        {
+          "line": "Mummy: Iska raddi mein bhi kuch nahi milega.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mummy: Paise wapas maang phone wale se.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mummy: Kagaz hota toh samajh aata.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Mummy: Isse achha newspaper padh leta.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Mummy: ₹499 ki kitab li, kagaz kahan hai?",
+        "Tum: Phone mein hai. Ab store hi band ho gaya.",
+        "Mummy: Iska raddi mein bhi kuch nahi milega."
+      ],
+      "caption": "Every Indian mother measures a book's worth by its final resale value to the raddi wala.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "dialogue",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "kindle upi shutdown",
+        "indian mom logic",
+        "digital books india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXhPMHFQeloydHV1N01nN3dud1ZCVGFMNENBM1F5MHFrTzBpNG82b1E3dFBEcnV3eEcxZ2xfc1l0NmF5dUtfck4zRXdtYlFsdlh2VjBocHRNcjVMVWkwZC1BVm9RcWRISDU3N3JVQ3FUVWhoRTI3bTVMRFZQRW5GZWVaanZ4UzVMYzFqYzln?oc=5",
+      "tweet": {
+        "setup": "Told my mom the digital bookstore I bought books from just shut down.",
+        "punch": "She asked how much the scrap paper guy will pay for my screenshots."
+      },
+      "chat": {
+        "title": "Mummy",
+        "messages": [
+          {
+            "from": "Mummy",
+            "text": "Beta woh Rs 499 wali kitab kahan rakhi hai?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Phone mein hai Mummy, paper nahi hota",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Waise ab woh online store hi band ho gaya",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Raddi mein bhi nahi bikegi ab.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g134",
+      "rank_score": 104,
+      "rank_verdict": "The load-bearing joke hinges on understanding 'raddi' resale culture, which dulls the punch slightly outside South Asia.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 4
+      },
+      "style": "tweet",
+      "style_why": "fit 4, 4 of last 20; over card 2.4, chat 3.4"
+    }
+  ]
+}

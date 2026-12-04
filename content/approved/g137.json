@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Indian Racing Festival: Navi Mumbai Roads Closed, Traffic Diversions Announced",
+      "context": "Parents living in smaller towns call after seeing metro road closure news and compare it to waiting behind three cars back home.",
+      "angle": "While your metro closes highways for racing, Papa back home treats a 12-minute drive past three stopped cars as a major disaster.",
+      "landing_options": [
+        {
+          "line": "Teen gaadi ruki thi. Haan, woh heavy jam hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Yahan do ghante se same signal hai Papa.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar pe red light bhi optional hoti hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Aapke shehar mein gaadi race se tez chalti hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Haan Papa, yahan race ke liye road band hai.",
+        "Aapko station se 12 minute lag gaye. Bahut bura hua.",
+        "Teen gaadi ruki thi. Haan, woh heavy jam hai."
+      ],
+      "caption": "Send this to someone from a tier-2 city who still complains about ten-minute drives.",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "hometown traffic jam",
+        "mumbai road closure",
+        "indian dad logic"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1dXVG1QaGhZbmExTmhBbXFKVWVBQ1YzMU1YUWpjZE1wdVQ1MTBGOTRDWjdpQU1CcmdheHdialk0Rmh5djRFTFpvZ2ZGWld0NXVkWjlTRnpQcTlPSXF4VTN3X3lkMkJwU0s4cXlLWXFSN0ZRb01xdHNTY2ZuTkxwVDE0U2EzWkxnelpwd3pUVjFVa0hWYzNLZk12VkljQmhIaGxqdlk3T3E4VVk0SGFsZjJpcHdCZ2lTZXczM2UyTWFMdHpGendZc2NNM0xkb3hEclE?oc=5",
+      "tweet": {
+        "setup": "Navi Mumbai closed roads for a race and broke traffic.",
+        "punch": "Meanwhile my dad back home just called three cars at a signal a heavy jam."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Beta traffic kaisa hai aaj? Race ki news aayi.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "2 ghante se same signal pe hoon",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Yahan bhi bahut bheed thi aaj",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "4 gaadi khadi thi mandir ke paas",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g137",
+      "rank_score": 97,
+      "rank_verdict": "Written as a first-person phone monologue instead of second person, making the reader watch your call instead of living it.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 10 of last 23; over card 2.5, tweet 3.0"
+    }
+  ]
+}

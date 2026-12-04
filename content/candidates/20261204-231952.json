@@ -1,0 +1,1607 @@
+{
+  "generated_at": "20261204-231952",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "Amazon Shuts India Kindle Store Along with UPI Payments",
+      "context": "Indian parents never understood paying money for digital books that you cannot touch, lend, or sell as scrap paper.",
+      "angle": "Mummy measures every book by its eventual raddi resale value, which makes a shuttered digital store look like pure scamming.",
+      "landing_options": [
+        {
+          "line": "Mummy: Iska raddi mein bhi kuch nahi milega.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mummy: Paise wapas maang phone wale se.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mummy: Kagaz hota toh samajh aata.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Mummy: Isse achha newspaper padh leta.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Mummy: ₹499 ki kitab li, kagaz kahan hai?",
+        "Tum: Phone mein hai. Ab store hi band ho gaya.",
+        "Mummy: Iska raddi mein bhi kuch nahi milega."
+      ],
+      "caption": "Every Indian mother measures a book's worth by its final resale value to the raddi wala.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "dialogue",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "kindle upi shutdown",
+        "indian mom logic",
+        "digital books india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXhPMHFQeloydHV1N01nN3dud1ZCVGFMNENBM1F5MHFrTzBpNG82b1E3dFBEcnV3eEcxZ2xfc1l0NmF5dUtfck4zRXdtYlFsdlh2VjBocHRNcjVMVWkwZC1BVm9RcWRISDU3N3JVQ3FUVWhoRTI3bTVMRFZQRW5GZWVaanZ4UzVMYzFqYzln?oc=5",
+      "tweet": {
+        "setup": "Told my mom the digital bookstore I bought books from just shut down.",
+        "punch": "She asked how much the scrap paper guy will pay for my screenshots."
+      },
+      "chat": {
+        "title": "Mummy",
+        "messages": [
+          {
+            "from": "Mummy",
+            "text": "Beta woh Rs 499 wali kitab kahan rakhi hai?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Phone mein hai Mummy, paper nahi hota",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Waise ab woh online store hi band ho gaya",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Raddi mein bhi nahi bikegi ab.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 104,
+      "_judge": "The load-bearing joke hinges on understanding 'raddi' resale culture, which dulls the punch slightly outside South Asia.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 4,
+        "travels": 3,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 4
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "Indian Racing Festival: Navi Mumbai Roads Closed, Traffic Diversions Announced",
+      "context": "Metro commuters spend hours crawling down a 7-km stretch while managers expect clockwork attendance regardless of road closures.",
+      "angle": "Closing a city road for a car race makes no difference when your daily office commute already moves like a parked pit stop.",
+      "landing_options": [
+        {
+          "line": "Rohan: Main kal shaam se flyover pe hoon.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Manager: Race dekh ke fast aana.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Hum toh roz hi pit stop pe khade hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "You: Aaj auto bhi race track pe hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Manager: Car race ke liye road band hai, early aana.",
+        "You: Roz 7 km mein 80 minute lagte hain.",
+        "Rohan: Main kal shaam se flyover pe hoon."
+      ],
+      "caption": "Somebody in your office group lives on a flyover and still gets marked late. 🏎️",
+      "trigger": "traffic_and_home",
+      "target": "employer",
+      "structure": "group_chat",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "navi mumbai traffic",
+        "indian racing festival",
+        "office commute india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1dXVG1QaGhZbmExTmhBbXFKVWVBQ1YzMU1YUWpjZE1wdVQ1MTBGOTRDWjdpQU1CcmdheHdialk0Rmh5djRFTFpvZ2ZGWld0NXVkWjlTRnpQcTlPSXF4VTN3X3lkMkJwU0s4cXlLWXFSN0ZRb01xdHNTY2ZuTkxwVDE0U2EzWkxnelpwd3pUVjFVa0hWYzNLZk12VkljQmhIaGxqdlk3T3E4VVk0SGFsZjJpcHdCZ2lTZXczM2UyTWFMdHpGendZc2NNM0xkb3hEclE?oc=5",
+      "tweet": {
+        "setup": "Navi Mumbai closed roads for a high-speed car racing festival.",
+        "punch": "My manager still asked if I can reach office 15 minutes early."
+      },
+      "chat": {
+        "title": "Team Alpha - Office",
+        "messages": [
+          {
+            "from": "Rakesh Sir",
+            "text": "Roads closed for racing today. Leave early.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sir roz 7 km mein 80 min lagte hain",
+            "kind": "text"
+          },
+          {
+            "from": "Rakesh Sir",
+            "text": "Good, aim for 9:30 AM sharp",
+            "kind": "text"
+          },
+          {
+            "from": "Neha",
+            "text": "Main kal raat se signal pe hoon sir",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 103,
+      "_judge": "The flat script format on the card undersells a joke that naturally begs to be an office group chat screenshot.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 5
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Microsoft’s 60,000-employee voluntary buyout: Could AI eventually lead to layoffs? CEO Satya Nadella repli",
+      "context": "No matter how senior you are in tech, one layoff headline makes Indian relatives push government clerk exam forms at you.",
+      "angle": "A global AI layoff headline turns every family tea session into an unsolicited intervention for a bank PO exam.",
+      "landing_options": [
+        {
+          "line": "Bua: Bank PO ka form Friday tak bharna hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mausi: Sarkari naukri mein AI nahi aata.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Bua: 31 ke ho gaye, ab toh settle ho jao.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Mausi: Clerk ki seat abhi bhi khali hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Bua: 60,000 IT wale nikal rahe hain.",
+        "Mausi: Bechara 31 ka hai, private job hai.",
+        "Bua: Bank PO ka form Friday tak bharna hai."
+      ],
+      "caption": "Every family WhatsApp group turns a Silicon Valley layoff into a government exam reminder.",
+      "trigger": "parents",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "tech layoffs india",
+        "indian relatives joke",
+        "government job pressure"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVZ1NmR5eWF5cEg2M0s4UUtNci0zV3FSTGNRUHBsOE0zd2VGVWhZVnN6OWlGcHhrOHl2RzBvXzV6YzdmOW5wZjFodFc0MXJVWElsbV8xdDVIODNDTkFZQTgwWHFGT290cGIybDhsanJtVlZ5X2FWWTFnMXJ5ZTJwc2Y2b2ZfVmxtLTRUOUhzRmY4NWNtYnRwUGtiMl9kTy1WYkRrWnZfOFBtQzE4WlNuYnhsTHlxUnVrMGw5a25lTnNSNlJmLTZsQm9rS2RSVkdCS0JNQ05CUmMtclR1dXJkTUh6d3RBbFpuVlZGdVk2WmFDUHVYeVV0bzFUdEZYRmtSN3RJNXZ30gGLAkFVX3lxTFBkTW5MX0VEQkx1ODlvdk55SFcwRGt5RlRRTjZWakdneU9jenZDdzl0LXdCeWxiRnphQW1CVlZYRG04VkNvNHA4aEM2S1lROV9LT3lmZjVQbFlLUkR4WkVsY2JQNGlYcHdWQkxGTnhXdkFEZVcwNG12VTBtMmEwT2h6STlHaHRsZXM3TkNyRk5GakVnVHFZd1ktQlRKVVE4Z21oR01DWjNZQWlhY3JxSTh6VUJWOGlDZ1FVNDJPek85NXo4ck1DcWY5MkhWTnFZMFY0NjQ3eFk2RUFUd181OU8yYlh1R0Q4a3JWR2tYVkw5RUc0UGRTTFVFMTFkNlFWaFo4bGp0YThvZ3FZYw?oc=5",
+      "tweet": {
+        "setup": "Every tech layoff headline makes my aunts panic harder than me.",
+        "punch": "I have nine years of experience and they still sent a clerk exam link."
+      },
+      "chat": {
+        "title": "Parivaar Group",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "60,000 tech staff offered buyouts amid AI shift.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Mausi",
+            "text": "Beta private naukri ka bharosa nahi",
+            "kind": "text"
+          },
+          {
+            "from": "Bua",
+            "text": "Government bank exam ki last date Friday hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bua meri age limit nikal gayi hai",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 99,
+      "_judge": "Hits hard in India, but the punchline collapses completely if the reader does not know what a Bank PO exam is.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 3,
+        "travels": 2,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "Indian Racing Festival: Navi Mumbai Roads Closed, Traffic Diversions Announced",
+      "context": "Parents living in smaller towns call after seeing metro road closure news and compare it to waiting behind three cars back home.",
+      "angle": "While your metro closes highways for racing, Papa back home treats a 12-minute drive past three stopped cars as a major disaster.",
+      "landing_options": [
+        {
+          "line": "Teen gaadi ruki thi. Haan, woh heavy jam hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Yahan do ghante se same signal hai Papa.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar pe red light bhi optional hoti hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Aapke shehar mein gaadi race se tez chalti hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Haan Papa, yahan race ke liye road band hai.",
+        "Aapko station se 12 minute lag gaye. Bahut bura hua.",
+        "Teen gaadi ruki thi. Haan, woh heavy jam hai."
+      ],
+      "caption": "Send this to someone from a tier-2 city who still complains about ten-minute drives.",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "hometown traffic jam",
+        "mumbai road closure",
+        "indian dad logic"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1dXVG1QaGhZbmExTmhBbXFKVWVBQ1YzMU1YUWpjZE1wdVQ1MTBGOTRDWjdpQU1CcmdheHdialk0Rmh5djRFTFpvZ2ZGWld0NXVkWjlTRnpQcTlPSXF4VTN3X3lkMkJwU0s4cXlLWXFSN0ZRb01xdHNTY2ZuTkxwVDE0U2EzWkxnelpwd3pUVjFVa0hWYzNLZk12VkljQmhIaGxqdlk3T3E4VVk0SGFsZjJpcHdCZ2lTZXczM2UyTWFMdHpGendZc2NNM0xkb3hEclE?oc=5",
+      "tweet": {
+        "setup": "Navi Mumbai closed roads for a race and broke traffic.",
+        "punch": "Meanwhile my dad back home just called three cars at a signal a heavy jam."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Beta traffic kaisa hai aaj? Race ki news aayi.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "2 ghante se same signal pe hoon",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Yahan bhi bahut bheed thi aaj",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "4 gaadi khadi thi mandir ke paas",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 97,
+      "_judge": "Written as a first-person phone monologue instead of second person, making the reader watch your call instead of living it.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "RBI's Rate Hike Shock: Home Loan, Fixed Deposits And Stocks Face A New Test",
+      "context": "30-somethings paying floating-rate home loans watch their loan end-date silently drift into retirement every time rates rise.",
+      "angle": "Banks act helpful by keeping your monthly EMI unchanged while quietly adding another decade of your life to the tenure.",
+      "landing_options": [
+        {
+          "line": "Congratulations, aapka loan ab 2055 tak valid hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Sir, bas aapka budhapa extend hua hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Aap 64 saal ke hone pe free honge.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "EMI same hai. Bas retirement cancel hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Bank ne bola rate badha hai. EMI same rahegi.",
+        "Bas 20 saal ka loan ab 29 saal ka hai.",
+        "EMI same hai. Bas retirement cancel hai."
+      ],
+      "caption": "Somebody you know just opened their loan app and aged nine years.",
+      "trigger": "money",
+      "target": "bank",
+      "structure": "customer_support",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "home loan emi",
+        "rbi rate hike",
+        "loan tenure"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE84VGZKWHFmMmJsTThLM2VkNkNfSWJhVUJtM081cGU0aWpwUjZLVDNibnRPeUtlU3RRU1hESmJGUFBqNlA4N2NjWFVwY2dVTEFJaUxBaTZEMWF2UmpTbl9wam9pNWZBRG1YT1JjWHVVMW5URm02VG1JcTBrcHM2b2tDR0pGXzFMNUZGZld5TzMxUF9oSjVQcXpqcUNlVEp0U3hvYTEzN1g4SXRqZWJXVlUyMUc0QWPSAb8BQVVfeXFMUHVzdHo0cmg1bVVOZ2liYm5qeFBkcHlpdkxGM2VOQ0MyNldoZ2U5WF9uTnR1Q0tpYmZXbk9yRFF1a3Nnam5XQWNjUXJXRUtBX3ktbTZaU0x1djBZUndkN2VySEhjbWdRWW1ybEVKR0k5cWcxUGJlS3ROU2U1Q25wcUc1LTBaeGJnSkJvTFoydmFXN1dacnI3RHlpaDUtRVlyY3pkdFVOT0d5Vi13akh1Yl9lbzVzMmFFMHhZMjdpTk0?oc=5",
+      "tweet": {
+        "setup": "Bank said my home loan EMI won't change after the rate hike.",
+        "punch": "They just quietly added nine more years of my life to the end."
+      },
+      "notify": {
+        "time": "10:05",
+        "date": "Friday, 5 December",
+        "items": [
+          {
+            "app": "bank",
+            "title": "Rate Revised",
+            "text": "Your EMI stays Rs 44,000.",
+            "time": "10:02 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Tenure Update",
+            "text": "Term updated from 18 to 26 years.",
+            "time": "10:03 AM"
+          },
+          {
+            "app": "calendar",
+            "title": "Final EMI Date",
+            "text": "Last payment due March 2052.",
+            "time": "10:04 AM"
+          }
+        ]
+      },
+      "comments": {
+        "source": "City Homebuyers Forum",
+        "post": "Rates up again. Banks keeping EMIs unchanged to protect borrowers.",
+        "items": [
+          {
+            "user": "rohit_blore",
+            "text": "2042 se 2051 ho gaya mera"
+          },
+          {
+            "user": "neha_m32",
+            "text": "Agle janam mein NOC milega"
+          },
+          {
+            "user": "vikram.fin",
+            "text": "Bank ne mera pension plan bana diya"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Congratulations, aapka loan ab 2055 tak valid hai.",
+      "_score": 94,
+      "_judge": "The tenure-extension joke is well-worn financial grief that makes the reader nod grimly rather than laugh out loud.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 5,
+        "comments": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Amazon Shuts India Kindle Store Along with UPI Payments",
+      "context": "Online career influencers mourn the ebook store closure even though their reading list only existed for quote screenshots.",
+      "angle": "Nobody on LinkedIn is losing access to books; they are just worried about where to screenshot highlighted quotes from.",
+      "landing_options": [
+        {
+          "line": "The screenshots will survive.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Chapter Two remains untouched.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Podcast clips are still free.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Nobody noticed until the news broke.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "LinkedIn is mourning the India Kindle store today.",
+        "Books bought: 18. Quotes posted: 30. Chapters read: 2.",
+        "The screenshots will survive."
+      ],
+      "caption": "Somebody on your feed is currently drafting a 400-word eulogy for an app they opened twice in 2024.",
+      "trigger": "the_advice_industry",
+      "target": "LinkedIn",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "kindle india closed",
+        "linkedin reading flex",
+        "ebook store shutdown"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXhPMHFQeloydHV1N01nN3dud1ZCVGFMNENBM1F5MHFrTzBpNG82b1E3dFBEcnV3eEcxZ2xfc1l0NmF5dUtfck4zRXdtYlFsdlh2VjBocHRNcjVMVWkwZC1BVm9RcWRISDU3N3JVQ3FUVWhoRTI3bTVMRFZQRW5GZWVaanZ4UzVMYzFqYzln?oc=5",
+      "tweet": {
+        "setup": "Half of career feeds are writing tributes to the closed ebook store.",
+        "punch": "Relax, you can still post screenshots of page one without buying it."
+      },
+      "comments": {
+        "source": "Hustle Career Daily",
+        "post": "India ebook store shuts down. Huge loss for serious readers.",
+        "items": [
+          {
+            "user": "rohan_pm",
+            "text": "Read 52 books a year guys crying"
+          },
+          {
+            "user": "aditi.hr",
+            "text": "Page 4 highlights posted 12 times"
+          },
+          {
+            "user": "samir_31",
+            "text": "Now just read the tweet summary"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 94,
+      "_judge": "Dunks on LinkedIn cliches in the third person, which earns a knowing smirk rather than a personal forward.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
+      "context": "Every family wedding has an uncle giving confident AI stock tips near the chaat counter who vanishes on red days.",
+      "angle": "The wedding uncle who pitched global chip stocks over gulab jamun reverts strictly to Good Morning roses the day they sink 8%.",
+      "landing_options": [
+        {
+          "line": "Uncle only sent a Good Morning flower today.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Uncle left the group to focus on yoga.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "He suddenly believes in gold coins again.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Wait till the next wedding buffet.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "At Sunday's wedding, Uncle promised 40% returns on AI stocks.",
+        "Today semiconductor stocks fell 8%.",
+        "Uncle only sent a Good Morning flower today."
+      ],
+      "caption": "Somebody's wedding stock expert just switched back to forwarding morning health quotes. 🌺",
+      "trigger": "stock_market",
+      "target": "relatives",
+      "structure": "whatsapp_forward",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "uncle stock tips",
+        "nvidia stock drop",
+        "family whatsapp forward"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQms4MmVqeFg1T1JNeDYzb0ZEV3pUNlBaZ2xFYkpVN3hLd0lJcDhZNTdzOGxRcWR4ZUM0S2czZ3RZQ3ZXVmc2SGFqYUg5YkNzeVpObF9YOEhfdUpvUEZOWm9WVS1mV1VGOVpodnM4cWdCNWxzWUFXREhUV2ZocHB6V3RiQ0RfRWhnQWhDZXVSVjIxY2VTcndTTkR1SEVWaE1WUnM2Tmw4LVFuOUNCTFhSM3BHVGlybVdpLWM4?oc=5",
+      "tweet": {
+        "setup": "My uncle gave me three AI chip stock tips at a wedding last Sunday.",
+        "punch": "Tech stocks sank 8% today and he only sent a Good Morning rose."
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "chat dropped: 3 special kinds (max 1)"
+      ],
+      "_score": 94,
+      "_judge": "Written entirely in the third person without 'you', and clumsily repeats the word 'today' at the end of both slides 2 and 3.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4
+      },
+      "_penalty": 14
+    },
+    {
+      "trend": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
+      "context": "Young salaried investors chase global AI stocks for quick money and immediately rename their losses 'long-term investing' on red days.",
+      "angle": "Nobody becomes a disciplined long-term value investor faster than someone whose tech stock just dropped 8% in six hours.",
+      "landing_options": [
+        {
+          "line": "Raat 9 baje: Tum ab long-term investor ho.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Kal subah: App delete kar diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "2040 mein dekhenge bhai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Dividend ke liye liya tha waise bhi.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Subah 9 baje: Trading se quick paisa banega.",
+        "Shaam 4 baje: Tech stock 8% gir gaya.",
+        "Raat 9 baje: Tum ab long-term investor ho."
+      ],
+      "caption": "Every friend who bought tech stocks at the top suddenly has a 15-year vision today. 📉",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "definition_drift",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock market crash",
+        "long term investor",
+        "tech stocks drop"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQms4MmVqeFg1T1JNeDYzb0ZEV3pUNlBaZ2xFYkpVN3hLd0lJcDhZNTdzOGxRcWR4ZUM0S2czZ3RZQ3ZXVmc2SGFqYUg5YkNzeVpObF9YOEhfdUpvUEZOWm9WVS1mV1VGOVpodnM4cWdCNWxzWUFXREhUV2ZocHB6V3RiQ0RfRWhnQWhDZXVSVjIxY2VTcndTTkR1SEVWaE1WUnM2Tmw4LVFuOUNCTFhSM3BHVGlybVdpLWM4?oc=5",
+      "tweet": {
+        "setup": "Bought tech stocks this morning for a quick profit.",
+        "punch": "They dropped 8% by lunch, so I am now a generational wealth investor."
+      },
+      "chat": {
+        "title": "Stock Tips (No F&O)",
+        "messages": [
+          {
+            "from": "Vikram",
+            "text": "Bro US tech stocks aaj double honge",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "8% gir gaya bhai",
+            "kind": "text"
+          },
+          {
+            "from": "Vikram",
+            "text": "Main toh 2040 ke liye hold kar raha hoon",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 90,
+      "_judge": "Every trader on the internet has already read the 'become a long-term investor' joke a hundred times.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Indian Racing Festival: Navi Mumbai Roads Closed, Traffic Diversions Announced",
+      "context": "Weekend cabs get rerouted onto unknown highways while the navigation app stubbornly promises you are four minutes away.",
+      "angle": "Road diversions expose how maps apps freeze at '4 minutes away' while your cab slowly leaves the city.",
+      "landing_options": [
+        {
+          "line": "It now thinks you live on that flyover.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Plan cancel. See you next quarter.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The driver also opened maps to see.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The race finished before your cab.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Voice note, 0:47: Bro, your cab took the diversion.",
+        "Maps has said 4 minutes away since 7:15 PM.",
+        "It now thinks you live on that flyover."
+      ],
+      "caption": "Every weekend plan in Mumbai ends with a friend stuck on an unknown flyover.",
+      "trigger": "commute",
+      "target": "app",
+      "structure": "voice_note",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": false,
+      "keywords": [
+        "navi mumbai diversion",
+        "cab eta lie",
+        "weekend traffic mumbai"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1dXVG1QaGhZbmExTmhBbXFKVWVBQ1YzMU1YUWpjZE1wdVQ1MTBGOTRDWjdpQU1CcmdheHdialk0Rmh5djRFTFpvZ2ZGWld0NXVkWjlTRnpQcTlPSXF4VTN3X3lkMkJwU0s4cXlLWXFSN0ZRb01xdHNTY2ZuTkxwVDE0U2EzWkxnelpwd3pUVjFVa0hWYzNLZk12VkljQmhIaGxqdlk3T3E4VVk0SGFsZjJpcHdCZ2lTZXczM2UyTWFMdHpGendZc2NNM0xkb3hEclE?oc=5",
+      "tweet": {
+        "setup": "Road diversions turned my 15-minute cab ride into a highway tour.",
+        "punch": "The maps app has said 4 minutes away for the last forty minutes."
+      },
+      "chat": {
+        "title": "Flat 402 Boys",
+        "messages": [
+          {
+            "from": "Kabir",
+            "text": "2:14",
+            "kind": "voice"
+          },
+          {
+            "from": "Kabir",
+            "text": "Road closed for racing, cab took a weird U-turn",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "ETA kya dikha raha hai",
+            "kind": "text"
+          },
+          {
+            "from": "Kabir",
+            "text": "4 mins away since 7:15 PM",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 87,
+      "_judge": "The tacked-on 'Voice note, 0:47' framing confuses whose cab it is and adds zero comedy to a standard Maps joke.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
+      "context": "On red market days, salaried investors keep refreshing their brokerage app during meetings as if staring at red candles turns them green.",
+      "angle": "Checking a red portfolio 14 times before lunch works on the exact same logic as opening an empty fridge to see if paneer appeared.",
+      "landing_options": [
+        {
+          "line": "Khali fridge kholne se paneer nahi aata.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Screen ghoorne se green nahi hota.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "App ne bhi bol diya: kal aana.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Bas battery 8% aur kam ho gayi.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Voice note, 0:38: Market 8% down hai, phone rakh.",
+        "Subah se 14 baar portfolio refresh kiya.",
+        "Khali fridge kholne se paneer nahi aata."
+      ],
+      "caption": "Send this to the friend refreshing their red portfolio every eleven minutes.",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "voice_note",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "red market day",
+        "portfolio check habit",
+        "indian stock trader"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQms4MmVqeFg1T1JNeDYzb0ZEV3pUNlBaZ2xFYkpVN3hLd0lJcDhZNTdzOGxRcWR4ZUM0S2czZ3RZQ3ZXVmc2SGFqYUg5YkNzeVpObF9YOEhfdUpvUEZOWm9WVS1mV1VGOVpodnM4cWdCNWxzWUFXREhUV2ZocHB6V3RiQ0RfRWhnQWhDZXVSVjIxY2VTcndTTkR1SEVWaE1WUnM2Tmw4LVFuOUNCTFhSM3BHVGlybVdpLWM4?oc=5",
+      "tweet": {
+        "setup": "Tech stocks are down 8% and I checked my portfolio fourteen times.",
+        "punch": "Checking won't fix it, just like opening the fridge won't spawn dinner."
+      },
+      "notify": {
+        "time": "16:05",
+        "date": "Thursday, 4 December",
+        "items": [
+          {
+            "app": "news",
+            "title": "Market Alert",
+            "text": "Tech index drops 8% in heavy sell-off.",
+            "time": "10:05 AM"
+          },
+          {
+            "app": "system",
+            "title": "Screen Time",
+            "text": "Trading app opened 14 times today.",
+            "time": "2:30 PM"
+          },
+          {
+            "app": "reminder",
+            "title": "Portfolio Check",
+            "text": "Closing the app will not turn it green.",
+            "time": "4:00 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 87,
+      "_judge": "The ending is a standalone analogy that does not hook onto the setup, and the 'Voice note, 0:38' prefix is pointless.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 2
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
+      "context": "Customers paying platform fees still fight automated support bots over spilled biryani while delivery giants pivot into enterprise AI.",
+      "angle": "A food delivery giant launching an enterprise AI platform cannot stop its own support bot from closing your missing-spoon ticket.",
+      "landing_options": [
+        {
+          "line": "Support bot ne chat hi band kar di.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Bot bola: Photo clear nahi hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "AI ne ticket resolve mark kar diya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ab biryani haath se khaani padegi.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Zomato ne naya enterprise AI launch kiya hai.",
+        "Par ₹12 platform fee leke bhi raita gir gaya.",
+        "AI ne ticket resolve mark kar diya."
+      ],
+      "caption": "Send this to the friend who spends twenty minutes arguing with a food app chatbot.",
+      "trigger": "big_company_drama",
+      "target": "platform",
+      "structure": "customer_support",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "zomato enterprise ai",
+        "food delivery support",
+        "platform fee india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjJ4b2FiYllJdTBqVFlrd3ZCdVBtSmRzNnBmUkJjV0hkQ1VNQ1lIUlNyYU5peWFtdTYyZEJoYnBjR2hiM1VTeE12aTVCcHVQdjRON1RtZER6WXMxT2JTS2puRnJGSTkwRF92eENLOGdmODlhWndhM2pPYVhqZG9DT2dNREs3UTdidXRuYUVVRjlTVVJiZzJ6aG5qSThaQ185d1BaV1h6TmIzTnVrdmRkVWdNZFN5RTFLYVNfUA?oc=5",
+      "tweet": {
+        "setup": "My food delivery app just launched an enterprise AI platform.",
+        "punch": "Their support bot still closes my chat when the curry spills."
+      },
+      "chat": {
+        "title": "Order Help Chat",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Bhai biryani mein raita aur spoon nahi aaya",
+            "kind": "text"
+          },
+          {
+            "from": "Help Bot",
+            "text": "We are building enterprise AI for India!",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mera khana aur spoon kahan hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Help Bot",
+            "text": "This ticket has been marked resolved.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Support bot ne chat hi band kar di.",
+      "_score": 87,
+      "_judge": "A familiar customer-support gripe dressed up with current tech news, lacking a genuinely surprising turn.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 5,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "RBI's Rate Hike Shock: Home Loan, Fixed Deposits And Stocks Face A New Test",
+      "context": "Parents cheer a tiny fixed deposit rate bump while their 30-year-old child's loan and budget absorb the hit.",
+      "angle": "In an Indian household, the same rate hike gives Papa pocket change on his FD and lectures you for not buying one.",
+      "landing_options": [
+        {
+          "line": "Papa bole: Beta, isliye FD best hota hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar mein ek hi insaan khush hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Papa ne poocha, tera FD kitne ka hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unhone bola, aaj shaam mithai le aana.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Papa ne FD rate hike ka forward bheja.",
+        "Unko ₹1,500 extra milega. Meri EMI badh gayi.",
+        "Papa bole: Beta, isliye FD best hota hai."
+      ],
+      "caption": "Send this to the friend whose dad still treats a fixed deposit like venture capital. 📈",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "fixed deposit rate",
+        "rbi rate hike",
+        "indian parents money"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE84VGZKWHFmMmJsTThLM2VkNkNfSWJhVUJtM081cGU0aWpwUjZLVDNibnRPeUtlU3RRU1hESmJGUFBqNlA4N2NjWFVwY2dVTEFJaUxBaTZEMWF2UmpTbl9wam9pNWZBRG1YT1JjWHVVMW5URm02VG1JcTBrcHM2b2tDR0pGXzFMNUZGZld5TzMxUF9oSjVQcXpqcUNlVEp0U3hvYTEzN1g4SXRqZWJXVlUyMUc0QWPSAb8BQVVfeXFMUHVzdHo0cmg1bVVOZ2liYm5qeFBkcHlpdkxGM2VOQ0MyNldoZ2U5WF9uTnR1Q0tpYmZXbk9yRFF1a3Nnam5XQWNjUXJXRUtBX3ktbTZaU0x1djBZUndkN2VySEhjbWdRWW1ybEVKR0k5cWcxUGJlS3ROU2U1Q25wcUc1LTBaeGJnSkJvTFoydmFXN1dacnI3RHlpaDUtRVlyY3pkdFVOT0d5Vi13akh1Yl9lbzVzMmFFMHhZMjdpTk0?oc=5",
+      "tweet": {
+        "setup": "My dad forwarded the rate hike news with a thumbs up.",
+        "punch": "He gets 0.25% more on his FD. I get three more years on my home loan."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Central bank hikes rates! Big win for FD holders.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Dekha beta, achhe din aa gaye.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa meri home loan EMI badh gayi aaj",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Isliye bola tha FD kara le.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 81,
+      "_judge": "Breaks the account's second-person rule with 'Meri EMI' and lands on an expected dad line rather than a surprise.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 11
+    },
+    {
+      "trend": "Amazon Shuts India Kindle Store Along with UPI Payments",
+      "context": "30-year-olds impulse-bought self-improvement ebooks via UPI at 1 AM and never made it past chapter one.",
+      "angle": "Closing the India Kindle store only affects your buying habit because you already stopped reading the books last year.",
+      "landing_options": [
+        {
+          "line": "Store aaj band hua. Reading pichle saal ruki.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Page 15 aaj bhi wait kar raha hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ab sirf charger dhoondhna baaki hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Kam se kam UPI bach gaya.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Kindle store band. 11 books abhi bhi unread hain.",
+        "1 AM ko UPI se li. Page 14 pe ruk gaye.",
+        "Store aaj band hua. Reading pichle saal ruki."
+      ],
+      "caption": "Forward this to the friend who owns nine productivity books and zero bookmarks. 📚",
+      "trigger": "upi",
+      "target": "self",
+      "structure": "list_collapse",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "kindle india shut",
+        "unread books habit",
+        "upi impulse buy"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXhPMHFQeloydHV1N01nN3dud1ZCVGFMNENBM1F5MHFrTzBpNG82b1E3dFBEcnV3eEcxZ2xfc1l0NmF5dUtfck4zRXdtYlFsdlh2VjBocHRNcjVMVWkwZC1BVm9RcWRISDU3N3JVQ3FUVWhoRTI3bTVMRFZQRW5GZWVaanZ4UzVMYzFqYzln?oc=5",
+      "tweet": {
+        "setup": "India's biggest ebook store just shut down its checkout.",
+        "punch": "My eleven books bought at 1 AM are safe on page fourteen forever."
+      },
+      "notify": {
+        "time": "10:12",
+        "date": "Thursday, 4 December",
+        "items": [
+          {
+            "app": "upi",
+            "title": "Payment Successful",
+            "text": "Rs 399 paid for self-help ebook.",
+            "time": "1:14 AM"
+          },
+          {
+            "app": "reminder",
+            "title": "Reading Goal",
+            "text": "Read 20 pages before sleep.",
+            "time": "10:00 PM"
+          },
+          {
+            "app": "news",
+            "title": "Store Update",
+            "text": "Ebook store shuts India payments.",
+            "time": "Today"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 79,
+      "_judge": "Slide 1 gives away the entire punchline immediately, leaving the final line to repeat what the reader already knows.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Microsoft’s 60,000-employee voluntary buyout: Could AI eventually lead to layoffs? CEO Satya Nadella repli",
+      "context": "Employees sit through uplifting AI townhalls while layoffs roll out and basic leave requests still get blocked by managers.",
+      "angle": "Leadership promises AI will free you from grunt work, right before cutting headcount and still rejecting your Friday leave.",
+      "landing_options": [
+        {
+          "line": "Team chat: Chhutti abhi bhi manager se leni hai.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Neha: Apna AI manager ka naam pooch raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Rohan: Monday se sirf chatbot login karega.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "HR: Friday ko optional farewell hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Townhall: AI aapko replace nahi karega.",
+        "Next slide: 60,000 voluntary buyouts.",
+        "Team chat: Chhutti abhi bhi manager se leni hai."
+      ],
+      "caption": "Forward this to the teammate who still believes every townhall promise. 🤖",
+      "trigger": "big_company_drama",
+      "target": "employer",
+      "structure": "group_chat",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "ai layoffs tech",
+        "corporate townhall joke",
+        "office leave policy"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVZ1NmR5eWF5cEg2M0s4UUtNci0zV3FSTGNRUHBsOE0zd2VGVWhZVnN6OWlGcHhrOHl2RzBvXzV6YzdmOW5wZjFodFc0MXJVWElsbV8xdDVIODNDTkFZQTgwWHFGT290cGIybDhsanJtVlZ5X2FWWTFnMXJ5ZTJwc2Y2b2ZfVmxtLTRUOUhzRmY4NWNtYnRwUGtiMl9kTy1WYkRrWnZfOFBtQzE4WlNuYnhsTHlxUnVrMGw5a25lTnNSNlJmLTZsQm9rS2RSVkdCS0JNQ05CUmMtclR1dXJkTUh6d3RBbFpuVlZGdVk2WmFDUHVYeVV0bzFUdEZYRmtSN3RJNXZ30gGLAkFVX3lxTFBkTW5MX0VEQkx1ODlvdk55SFcwRGt5RlRRTjZWakdneU9jenZDdzl0LXdCeWxiRnphQW1CVlZYRG04VkNvNHA4aEM2S1lROV9LT3lmZjVQbFlLUkR4WkVsY2JQNGlYcHdWQkxGTnhXdkFEZVcwNG12VTBtMmEwT2h6STlHaHRsZXM3TkNyRk5GakVnVHFZd1ktQlRKVVE4Z21oR01DWjNZQWlhY3JxSTh6VUJWOGlDZ1FVNDJPek85NXo4ck1DcWY5MkhWTnFZMFY0NjQ3eFk2RUFUd181OU8yYlh1R0Q4a3JWR2tYVkw5RUc0UGRTTFVFMTFkNlFWaFo4bGp0YThvZ3FZYw?oc=5",
+      "tweet": {
+        "setup": "The CEO said AI is here to help us, right before offering 60k buyouts.",
+        "punch": "Great, now I still have to beg my manager for two days of sick leave."
+      },
+      "notify": {
+        "time": "11:22",
+        "date": "Wednesday, 3 December",
+        "items": [
+          {
+            "app": "mail",
+            "title": "CEO All-Hands",
+            "text": "AI will empower every employee.",
+            "time": "11:00 AM"
+          },
+          {
+            "app": "news",
+            "title": "Tech Alert",
+            "text": "60,000 staff offered exit packages.",
+            "time": "11:15 AM"
+          },
+          {
+            "app": "work",
+            "title": "Manager",
+            "text": "Leave request for Friday rejected.",
+            "time": "11:20 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 77,
+      "_judge": "The third slide feels like an unrelated office gripe stitched onto an AI layoff setup rather than an earned turn.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 2,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "notify": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
+      "context": "Indian tech workers face strict moonlighting crackdowns while founders celebrate 'rogue' internal side projects on social media.",
+      "angle": "Building an unapproved side tool gets praised as 'rogue innovation' for the CEO and flagged as misconduct for everyone else.",
+      "landing_options": [
+        {
+          "line": "Sirf founder ka tag kam tha.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Weekend pe kaam karne ka farak hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Kal HR call pe explain kar lena.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Company laptop pe mat karna bas.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Zomato ke engineers ne side tool banaya. CEO ne launch kar diya.",
+        "Tumne side project kiya. HR ne warning bheji.",
+        "Sirf founder ka tag kam tha."
+      ],
+      "caption": "Send this to the colleague hiding their freelance laptop every time the manager walks past.",
+      "trigger": "big_company_drama",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "zomato ether ai",
+        "moonlighting policy india",
+        "indian startup ceo"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjJ4b2FiYllJdTBqVFlrd3ZCdVBtSmRzNnBmUkJjV0hkQ1VNQ1lIUlNyYU5peWFtdTYyZEJoYnBjR2hiM1VTeE12aTVCcHVQdjRON1RtZER6WXMxT2JTS2puRnJGSTkwRF92eENLOGdmODlhWndhM2pPYVhqZG9DT2dNREs3UTdidXRuYUVVRjlTVVJiZzJ6aG5qSThaQ185d1BaV1h6TmIzTnVrdmRkVWdNZFN5RTFLYVNfUA?oc=5",
+      "tweet": {
+        "setup": "When company engineers build a side project, the CEO turns it into AI.",
+        "punch": "When I do a side project on Sunday, HR calls it a policy violation."
+      },
+      "comments": {
+        "source": "Startup News India",
+        "post": "Food delivery CEO launches new AI platform built by rogue engineers.",
+        "items": [
+          {
+            "user": "kunal_dev",
+            "text": "Mera side project moonlighting tha"
+          },
+          {
+            "user": "sana_ux",
+            "text": "Uska rogue, mera HR warning"
+          },
+          {
+            "user": "varun.30",
+            "text": "Bas founder tag ka farak hai bhai"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 74,
+      "_judge": "The contrast is fully spent by slide 2, leaving the final line to merely explain the joke out loud.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "RBI's Rate Hike Shock: Home Loan, Fixed Deposits And Stocks Face A New Test",
+      "context": "Urban renters face double-digit rent hikes via text message while business news debates a 0.25% policy shift.",
+      "angle": "Financial television panics over a quarter-percent move when your landlord runs an unregulated monetary policy on WhatsApp.",
+      "landing_options": [
+        {
+          "line": "Your landlord runs his own central bank.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Only one of those made the 9 PM news.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Nobody rang a closing bell for you.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Wait till next April for the next hike.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Markets panicked over a 0.25% RBI rate hike.",
+        "Your landlord hiked rent ₹3,000 on WhatsApp.",
+        "Your landlord runs his own central bank."
+      ],
+      "caption": "Every renter in a metro city has a landlord who moves faster than the Reserve Bank.",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "juxtaposition",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "rbi monetary policy",
+        "bangalore rent hike",
+        "metro rent india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE84VGZKWHFmMmJsTThLM2VkNkNfSWJhVUJtM081cGU0aWpwUjZLVDNibnRPeUtlU3RRU1hESmJGUFBqNlA4N2NjWFVwY2dVTEFJaUxBaTZEMWF2UmpTbl9wam9pNWZBRG1YT1JjWHVVMW5URm02VG1JcTBrcHM2b2tDR0pGXzFMNUZGZld5TzMxUF9oSjVQcXpqcUNlVEp0U3hvYTEzN1g4SXRqZWJXVlUyMUc0QWPSAb8BQVVfeXFMUHVzdHo0cmg1bVVOZ2liYm5qeFBkcHlpdkxGM2VOQ0MyNldoZ2U5WF9uTnR1Q0tpYmZXbk9yRFF1a3Nnam5XQWNjUXJXRUtBX3ktbTZaU0x1djBZUndkN2VySEhjbWdRWW1ybEVKR0k5cWcxUGJlS3ROU2U1Q25wcUc1LTBaeGJnSkJvTFoydmFXN1dacnI3RHlpaDUtRVlyY3pkdFVOT0d5Vi13akh1Yl9lbzVzMmFFMHhZMjdpTk0?oc=5",
+      "tweet": {
+        "setup": "News channels spent four hours on a 0.25% rate hike.",
+        "punch": "My landlord hiked rent by 10% on WhatsApp and runs his own central bank."
+      },
+      "comments": {
+        "source": "Desi Market Watch",
+        "post": "0.25% rate hike shocks borrowers and investors across India.",
+        "items": [
+          {
+            "user": "arjun_pune",
+            "text": "Landlord did 10% hike in March"
+          },
+          {
+            "user": "meera.k",
+            "text": "Delivery app hiked fee too"
+          },
+          {
+            "user": "karan_95",
+            "text": "My landlord is the real central bank"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 73,
+      "_judge": "Pure observation with an ironic shape rather than an actual joke, and the ending merely states the metaphor.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 2
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Microsoft’s 60,000-employee voluntary buyout: Could AI eventually lead to layoffs? CEO Satya Nadella repli",
+      "context": "Tech workers in their 30s are watching massive layoffs get rebranded in HR vocabulary as voluntary life choices.",
+      "angle": "Corporate HR calls it a 'voluntary buyout' only until Friday, when declining it turns into a restructuring.",
+      "landing_options": [
+        {
+          "line": "Answer: Next week it is called restructuring.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Answer: Your badge stops working on Monday.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Answer: You get to volunteer again next month.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Answer: We will send a calendar invite.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "60,000 staff got a voluntary buyout offer.",
+        "Question: What happens if you decline?",
+        "Answer: Next week it is called restructuring."
+      ],
+      "caption": "Send this to your friend who just got invited to a 15-minute 'optional' calendar invite with HR.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "interview",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "voluntary buyout tech",
+        "corporate layoffs india",
+        "hr terminology joke"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVZ1NmR5eWF5cEg2M0s4UUtNci0zV3FSTGNRUHBsOE0zd2VGVWhZVnN6OWlGcHhrOHl2RzBvXzV6YzdmOW5wZjFodFc0MXJVWElsbV8xdDVIODNDTkFZQTgwWHFGT290cGIybDhsanJtVlZ5X2FWWTFnMXJ5ZTJwc2Y2b2ZfVmxtLTRUOUhzRmY4NWNtYnRwUGtiMl9kTy1WYkRrWnZfOFBtQzE4WlNuYnhsTHlxUnVrMGw5a25lTnNSNlJmLTZsQm9rS2RSVkdCS0JNQ05CUmMtclR1dXJkTUh6d3RBbFpuVlZGdVk2WmFDUHVYeVV0bzFUdEZYRmtSN3RJNXZ30gGLAkFVX3lxTFBkTW5MX0VEQkx1ODlvdk55SFcwRGt5RlRRTjZWakdneU9jenZDdzl0LXdCeWxiRnphQW1CVlZYRG04VkNvNHA4aEM2S1lROV9LT3lmZjVQbFlLUkR4WkVsY2JQNGlYcHdWQkxGTnhXdkFEZVcwNG12VTBtMmEwT2h6STlHaHRsZXM3TkNyRk5GakVnVHFZd1ktQlRKVVE4Z21oR01DWjNZQWlhY3JxSTh6VUJWOGlDZ1FVNDJPek85NXo4ck1DcWY5MkhWTnFZMFY0NjQ3eFk2RUFUd181OU8yYlh1R0Q4a3JWR2tYVkw5RUc0UGRTTFVFMTFkNlFWaFo4bGp0YThvZ3FZYw?oc=5",
+      "tweet": {
+        "setup": "Tech giants are now offering 60,000 people a voluntary buyout.",
+        "punch": "Voluntary means you choose between leaving today or leaving Friday."
+      },
+      "comments": {
+        "source": "Corporate Updates India",
+        "post": "Global tech firm offers 60,000 employees a voluntary exit package.",
+        "items": [
+          {
+            "user": "ankit.dev",
+            "text": "Voluntary like working Saturdays"
+          },
+          {
+            "user": "priya_mba",
+            "text": "HR calls it career exploration"
+          },
+          {
+            "user": "deepak_33",
+            "text": "Accept today or get fired Monday"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 69,
+      "_judge": "Reads like a bleak, predictable corporate meme with no local texture and no real laugh.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 2
+      },
+      "_penalty": 3
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
+      "context": "Offer letters forbid outside coding projects under strict IP clauses until leadership decides the side project looks profitable.",
+      "angle": "Corporate employment contracts treat your weekend code as a fireable offense unless the founder wants to announce it on LinkedIn.",
+      "landing_options": [
+        {
+          "line": "Then it is called company innovation.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "You still do not get overtime.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Read clause 14 again before Monday.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Your bonus remains zero percent.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Offer letter: Side projects are strictly banned.",
+        "Update: Unless the founder launches them on LinkedIn.",
+        "Then it is called company innovation."
+      ],
+      "caption": "Every corporate offer letter has a hidden clause about who gets credit for your weekend.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "terms_and_conditions",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "offer letter clause",
+        "side project policy",
+        "corporate india hr"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjJ4b2FiYllJdTBqVFlrd3ZCdVBtSmRzNnBmUkJjV0hkQ1VNQ1lIUlNyYU5peWFtdTYyZEJoYnBjR2hiM1VTeE12aTVCcHVQdjRON1RtZER6WXMxT2JTS2puRnJGSTkwRF92eENLOGdmODlhWndhM2pPYVhqZG9DT2dNREs3UTdidXRuYUVVRjlTVVJiZzJ6aG5qSThaQ185d1BaV1h6TmIzTnVrdmRkVWdNZFN5RTFLYVNfUA?oc=5",
+      "tweet": {
+        "setup": "My offer letter bans side projects under Section 14.",
+        "punch": "Unless the CEO finds it, calls it rogue, and owns the whole thing."
+      },
+      "notify": {
+        "time": "15:10",
+        "date": "Wednesday, 3 December",
+        "items": [
+          {
+            "app": "work",
+            "title": "HR Policy Reminder",
+            "text": "Moonlighting violates clause 14.",
+            "time": "9:00 AM"
+          },
+          {
+            "app": "news",
+            "title": "Startup Update",
+            "text": "CEO launches rogue staff AI tool.",
+            "time": "12:00 PM"
+          },
+          {
+            "app": "mail",
+            "title": "CEO Announcement",
+            "text": "Congrats to all of us on my launch.",
+            "time": "3:00 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic"
+      ]
+    }
+  ]
+}

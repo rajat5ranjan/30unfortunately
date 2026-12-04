@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Indian Racing Festival: Navi Mumbai Roads Closed, Traffic Diversions Announced",
+      "context": "Metro commuters spend hours crawling down a 7-km stretch while managers expect clockwork attendance regardless of road closures.",
+      "angle": "Closing a city road for a car race makes no difference when your daily office commute already moves like a parked pit stop.",
+      "landing_options": [
+        {
+          "line": "Rohan: Main kal shaam se flyover pe hoon.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Manager: Race dekh ke fast aana.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Hum toh roz hi pit stop pe khade hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "You: Aaj auto bhi race track pe hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Manager: Car race ke liye road band hai, early aana.",
+        "You: Roz 7 km mein 80 minute lagte hain.",
+        "Rohan: Main kal shaam se flyover pe hoon."
+      ],
+      "caption": "Somebody in your office group lives on a flyover and still gets marked late. 🏎️",
+      "trigger": "traffic_and_home",
+      "target": "employer",
+      "structure": "group_chat",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "navi mumbai traffic",
+        "indian racing festival",
+        "office commute india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1dXVG1QaGhZbmExTmhBbXFKVWVBQ1YzMU1YUWpjZE1wdVQ1MTBGOTRDWjdpQU1CcmdheHdialk0Rmh5djRFTFpvZ2ZGWld0NXVkWjlTRnpQcTlPSXF4VTN3X3lkMkJwU0s4cXlLWXFSN0ZRb01xdHNTY2ZuTkxwVDE0U2EzWkxnelpwd3pUVjFVa0hWYzNLZk12VkljQmhIaGxqdlk3T3E4VVk0SGFsZjJpcHdCZ2lTZXczM2UyTWFMdHpGendZc2NNM0xkb3hEclE?oc=5",
+      "tweet": {
+        "setup": "Navi Mumbai closed roads for a high-speed car racing festival.",
+        "punch": "My manager still asked if I can reach office 15 minutes early."
+      },
+      "chat": {
+        "title": "Team Alpha - Office",
+        "messages": [
+          {
+            "from": "Rakesh Sir",
+            "text": "Roads closed for racing today. Leave early.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sir roz 7 km mein 80 min lagte hain",
+            "kind": "text"
+          },
+          {
+            "from": "Rakesh Sir",
+            "text": "Good, aim for 9:30 AM sharp",
+            "kind": "text"
+          },
+          {
+            "from": "Neha",
+            "text": "Main kal raat se signal pe hoon sir",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g135",
+      "rank_score": 103,
+      "rank_verdict": "The flat script format on the card undersells a joke that naturally begs to be an office group chat screenshot.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 8 of last 21; over card 2.4"
+    }
+  ]
+}

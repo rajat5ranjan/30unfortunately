@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Microsoft’s 60,000-employee voluntary buyout: Could AI eventually lead to layoffs? CEO Satya Nadella repli",
+      "context": "No matter how senior you are in tech, one layoff headline makes Indian relatives push government clerk exam forms at you.",
+      "angle": "A global AI layoff headline turns every family tea session into an unsolicited intervention for a bank PO exam.",
+      "landing_options": [
+        {
+          "line": "Bua: Bank PO ka form Friday tak bharna hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mausi: Sarkari naukri mein AI nahi aata.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Bua: 31 ke ho gaye, ab toh settle ho jao.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Mausi: Clerk ki seat abhi bhi khali hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Bua: 60,000 IT wale nikal rahe hain.",
+        "Mausi: Bechara 31 ka hai, private job hai.",
+        "Bua: Bank PO ka form Friday tak bharna hai."
+      ],
+      "caption": "Every family WhatsApp group turns a Silicon Valley layoff into a government exam reminder.",
+      "trigger": "parents",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "tech layoffs india",
+        "indian relatives joke",
+        "government job pressure"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVZ1NmR5eWF5cEg2M0s4UUtNci0zV3FSTGNRUHBsOE0zd2VGVWhZVnN6OWlGcHhrOHl2RzBvXzV6YzdmOW5wZjFodFc0MXJVWElsbV8xdDVIODNDTkFZQTgwWHFGT290cGIybDhsanJtVlZ5X2FWWTFnMXJ5ZTJwc2Y2b2ZfVmxtLTRUOUhzRmY4NWNtYnRwUGtiMl9kTy1WYkRrWnZfOFBtQzE4WlNuYnhsTHlxUnVrMGw5a25lTnNSNlJmLTZsQm9rS2RSVkdCS0JNQ05CUmMtclR1dXJkTUh6d3RBbFpuVlZGdVk2WmFDUHVYeVV0bzFUdEZYRmtSN3RJNXZ30gGLAkFVX3lxTFBkTW5MX0VEQkx1ODlvdk55SFcwRGt5RlRRTjZWakdneU9jenZDdzl0LXdCeWxiRnphQW1CVlZYRG04VkNvNHA4aEM2S1lROV9LT3lmZjVQbFlLUkR4WkVsY2JQNGlYcHdWQkxGTnhXdkFEZVcwNG12VTBtMmEwT2h6STlHaHRsZXM3TkNyRk5GakVnVHFZd1ktQlRKVVE4Z21oR01DWjNZQWlhY3JxSTh6VUJWOGlDZ1FVNDJPek85NXo4ck1DcWY5MkhWTnFZMFY0NjQ3eFk2RUFUd181OU8yYlh1R0Q4a3JWR2tYVkw5RUc0UGRTTFVFMTFkNlFWaFo4bGp0YThvZ3FZYw?oc=5",
+      "tweet": {
+        "setup": "Every tech layoff headline makes my aunts panic harder than me.",
+        "punch": "I have nine years of experience and they still sent a clerk exam link."
+      },
+      "chat": {
+        "title": "Parivaar Group",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "60,000 tech staff offered buyouts amid AI shift.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Mausi",
+            "text": "Beta private naukri ka bharosa nahi",
+            "kind": "text"
+          },
+          {
+            "from": "Bua",
+            "text": "Government bank exam ki last date Friday hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bua meri age limit nikal gayi hai",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-04",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g136",
+      "rank_score": 99,
+      "rank_verdict": "Hits hard in India, but the punchline collapses completely if the reader does not know what a Bank PO exam is.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 9 of last 22; over card 2.4, tweet 3.0"
+    }
+  ]
+}
