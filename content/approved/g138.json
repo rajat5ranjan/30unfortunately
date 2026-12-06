@@ -1,0 +1,83 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Can you solve 80 maths questions in 8 minutes? Try this IIT hiring challenge",
+      "context": "Parents still forward competitive exam links to 30-year-olds and blame mobile screen time if they hesitate.",
+      "angle": "Even with eight years of work experience, a tough maths test online makes your dad blame your phone usage.",
+      "landing_options": [
+        {
+          "line": "Raat ko phone kam chalao, speed badhegi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa ko lagta hai maths se appraisal badhta hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Agle Sunday table pe stopwatch rakhi jayegi.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unke liye yeh subah ka homework hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa ne link bheja: 8 min mein 80 maths ke sawal.",
+        "Bole: 31 pe bhi aisi taiyari rakhni chahiye.",
+        "Raat ko phone kam chalao, speed badhegi."
+      ],
+      "caption": "Whose father still forwards competitive exam links to a 31-year-old with eight years of work experience?",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "literalisation",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "indian parents job",
+        "maths exam link",
+        "whatsapp family forward"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFRSRWFZNGNmV2U2QkRXSHZDRXJyLXpwTjFsMWpOSmFkRk1IQS1oV2g2dWtGS2xMemRJclYtMDl4ckQxaVRLWUFrQjZwbExCWkNZeFdJR1NiUnB4Vzh1Q01rU05COVNOMXdYaXZpQ1N5UFVCVWdINTg3Vkx2UFVINGRrOEhJNlROTzJmS3ZLTlVUd0pQdEExdkxReEdETF9mMXVLOWN2b3ZXQkl5aElxZU9yMm1VR0F1Sk1oY0pCT1R0UDlqcHVsUEhLYlJzb3lJeGFhcy1zRHRzdUVRTHfSAd4BQVVfeXFMUFRUUkVhWTRjZldlNkJEV0h2Q0Vyci16cE4xbDFqTkphZEZNSEEtaFdoNnVrRktsTHpkSXJWLTA5eHJEMWlUS1lBa0I2cGxMQlpDWXhXSUdTYlJweFc4dUNNa1NOQjlTTjF3WGl2aUNTeVBVQlVnSDU4N1ZMdlBVSDRkazhISTZUTk8yZkt2S05VVHdKUHRBMXZMUXhHRExfZjF1Szljdm92V0JJeWhJcWVPcjJtVUdBdUpNaGNKQk9UdFA5anB1bFBIS2JSc295SXhhYXMtc0R0c3VFUUx3?oc=5",
+      "tweet": {
+        "setup": "My dad forwarded an 80-question 8-minute maths hiring test to me.",
+        "punch": "I have worked for 8 years and he still blamed my phone for my speed."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Solve 80 maths questions in 8 minutes. Top job.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "You",
+            "text": "Papa main 31 ka hoon, manager hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Phone kam chalao, speed waapas aa jayegi.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g138",
+      "rank_score": 106,
+      "rank_verdict": "Sharpest comedic turn in the set, though it breaks the account's second-person voice rule by framing it in first-person family dialogue.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 11 of last 24; over card 3.5, tweet 3.0"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Anand Mahindra says India’s first traffic-light-free city is Rajasthan’s underrated travel gem; why he wan",
+      "context": "While smaller towns celebrate traffic-light-free roads, 30-year-olds in metros sit in gridlock while parents complain about three scooters.",
+      "angle": "Your parents' idea of a terrible hometown traffic jam ends faster than one green light in your metro city.",
+      "landing_options": [
+        {
+          "line": "Unka traffic jam mere green light se chhota hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ghar pe log bina signal ke bhi time pe hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Yahan flyover pe ek web series khatam ho jati hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Teen scooter dekh ke unka BP badh jata hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Yahan 6 km mein 70 minute. Ghar pe 3 scooter dekh ke bheed lagti hai.",
+        "Unka traffic jam mere green light se chhota hai."
+      ],
+      "caption": "Somebody's father is currently calling a four-minute wait at a railway crossing a tragedy.",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "juxtaposition",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "bangalore traffic jam",
+        "hometown vs metro",
+        "indian city commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQWXJRN0FjM2dLR1VNN2JILUo1VEdBVF9WalFBTU50aEF3dnhrTFhsQnR5ODFXLURjOG5naVZFSm1uNVNtRDFhUFNNcHVSc1RMY1g4a1Q2NmVkQ3FXVjdoU21HajJIVWVXNjVjYy1ZX0gzbXNQaE5mRzljUUk2YjZvbmxZOXdHckZMUTh2MkFmN0lqa0NPT1lwTzM2bnJrVGE0UnNFem0zUlB0ZWZyWUZtLVRUMTIwYmxyQ3hQWUo3VEdoeVJGWXpfbVN4OW5DZnBac3c4ZHNNaU1EMGZsM1RhU2ZXb2FDenkwZnlSWktHbG1TTVV3aWZZM1lrd3VFTEs4YVdqWU5OdGlGSFNiM1cwczdVemFTVlVQQ2s3VGV4RmNKQ2xrSm05aGJ6SkMyVTBqSl9CZWoxNlpzd011X3lReXg3blJyQU5ZYUww0gHQAkFVX3lxTE1NWWZQWVRJc0pjWTNFR1RqTm1SelRSQjRxemtFWlhDY2F0NVZLZF9ub0tQZGhwWVZ2QjJsRXZVdXFJZ1UxUzNuXzF0cmluclRvWjFZWkNWdTFVN1VHNWttUEFHUlExRVVVczJ0SHZjekVwNnhQVG1VU1F0YUQ5V3ExcFZNaTNBRzdWRjg2QUpKRWpqR2ZvNVdHX1pxbFBEN3NHQ05TUWNrdkRjSVJFTjZscXNLMFFrQTRaVEpaeXU0VUE2eEViUmswUWgzVVFZZ1pUb3ZXUlhHSnNZTjJORUdyNWZWMmhuSVBKemF0S00wVFAtdkRjWEgtSk1LWW50M1hkZlBNRDN0eU1EaGd5TU5KQzNsU0xGLU5HV1pHaXg5SUxabHU0YkpLVVIwV2ZlUWcwZDJnNTRuMFBUSW5IYUVRQWFwU0NKdFY1NTc3aGNoZw?oc=5",
+      "tweet": {
+        "setup": "My city takes 70 minutes for 6 km.",
+        "punch": "Meanwhile my dad called 4 scooters at a roundabout a massive jam."
+      },
+      "chat": {
+        "title": "Mummy",
+        "messages": [
+          {
+            "from": "Mummy",
+            "text": "Beta aaj market mein bahut jam tha.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Kitni der lagi?",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Poora 4 minute khadi rahi.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mera signal isse lamba khulta hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g141",
+      "rank_score": 94,
+      "rank_verdict": "Slide 1 states the full contrast up front, leaving slide 2 as a sharper restatement rather than a genuine surprise.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 12 of last 27; over card 2.5"
+    }
+  ]
+}

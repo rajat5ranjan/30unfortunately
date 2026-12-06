@@ -1,0 +1,1245 @@
+{
+  "generated_at": "20261206-230603",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "Can you solve 80 maths questions in 8 minutes? Try this IIT hiring challenge",
+      "context": "Parents still forward competitive exam links to 30-year-olds and blame mobile screen time if they hesitate.",
+      "angle": "Even with eight years of work experience, a tough maths test online makes your dad blame your phone usage.",
+      "landing_options": [
+        {
+          "line": "Raat ko phone kam chalao, speed badhegi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa ko lagta hai maths se appraisal badhta hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Agle Sunday table pe stopwatch rakhi jayegi.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unke liye yeh subah ka homework hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa ne link bheja: 8 min mein 80 maths ke sawal.",
+        "Bole: 31 pe bhi aisi taiyari rakhni chahiye.",
+        "Raat ko phone kam chalao, speed badhegi."
+      ],
+      "caption": "Whose father still forwards competitive exam links to a 31-year-old with eight years of work experience?",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "literalisation",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "indian parents job",
+        "maths exam link",
+        "whatsapp family forward"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFRSRWFZNGNmV2U2QkRXSHZDRXJyLXpwTjFsMWpOSmFkRk1IQS1oV2g2dWtGS2xMemRJclYtMDl4ckQxaVRLWUFrQjZwbExCWkNZeFdJR1NiUnB4Vzh1Q01rU05COVNOMXdYaXZpQ1N5UFVCVWdINTg3Vkx2UFVINGRrOEhJNlROTzJmS3ZLTlVUd0pQdEExdkxReEdETF9mMXVLOWN2b3ZXQkl5aElxZU9yMm1VR0F1Sk1oY0pCT1R0UDlqcHVsUEhLYlJzb3lJeGFhcy1zRHRzdUVRTHfSAd4BQVVfeXFMUFRUUkVhWTRjZldlNkJEV0h2Q0Vyci16cE4xbDFqTkphZEZNSEEtaFdoNnVrRktsTHpkSXJWLTA5eHJEMWlUS1lBa0I2cGxMQlpDWXhXSUdTYlJweFc4dUNNa1NOQjlTTjF3WGl2aUNTeVBVQlVnSDU4N1ZMdlBVSDRkazhISTZUTk8yZkt2S05VVHdKUHRBMXZMUXhHRExfZjF1Szljdm92V0JJeWhJcWVPcjJtVUdBdUpNaGNKQk9UdFA5anB1bFBIS2JSc295SXhhYXMtc0R0c3VFUUx3?oc=5",
+      "tweet": {
+        "setup": "My dad forwarded an 80-question 8-minute maths hiring test to me.",
+        "punch": "I have worked for 8 years and he still blamed my phone for my speed."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Solve 80 maths questions in 8 minutes. Top job.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "You",
+            "text": "Papa main 31 ka hoon, manager hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Phone kam chalao, speed waapas aa jayegi.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 106,
+      "_judge": "Sharpest comedic turn in the set, though it breaks the account's second-person voice rule by framing it in first-person family dialogue.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Can you solve 80 maths questions in 8 minutes? Try this IIT hiring challenge",
+      "context": "Indian tech and corporate hiring uses absurd speed-maths filters for mundane jobs.",
+      "angle": "They test you on 80 equations in 8 minutes only to hire you to send polite follow-up emails.",
+      "landing_options": [
+        {
+          "line": "Actual job: Typing 'gentle reminder' twice a day.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "All that algebra to update one colour.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Daily maths is splitting the team lunch bill.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your manager still takes 4 minutes to unmute.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Hiring test: Solve 80 maths questions in 8 minutes.",
+        "Actual job: Typing 'gentle reminder' twice a day."
+      ],
+      "caption": "Send this to the friend who spent three weekends preparing for an aptitude test just to update a tracker.",
+      "trigger": "competence_theatre",
+      "target": "HR",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "hiring test india",
+        "corporate job reality",
+        "aptitude test memes"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFRSRWFZNGNmV2U2QkRXSHZDRXJyLXpwTjFsMWpOSmFkRk1IQS1oV2g2dWtGS2xMemRJclYtMDl4ckQxaVRLWUFrQjZwbExCWkNZeFdJR1NiUnB4Vzh1Q01rU05COVNOMXdYaXZpQ1N5UFVCVWdINTg3Vkx2UFVINGRrOEhJNlROTzJmS3ZLTlVUd0pQdEExdkxReEdETF9mMXVLOWN2b3ZXQkl5aElxZU9yMm1VR0F1Sk1oY0pCT1R0UDlqcHVsUEhLYlJzb3lJeGFhcy1zRHRzdUVRTHfSAd4BQVVfeXFMUFRUUkVhWTRjZldlNkJEV0h2Q0Vyci16cE4xbDFqTkphZEZNSEEtaFdoNnVrRktsTHpkSXJWLTA5eHJEMWlUS1lBa0I2cGxMQlpDWXhXSUdTYlJweFc4dUNNa1NOQjlTTjF3WGl2aUNTeVBVQlVnSDU4N1ZMdlBVSDRkazhISTZUTk8yZkt2S05VVHdKUHRBMXZMUXhHRExfZjF1Szljdm92V0JJeWhJcWVPcjJtVUdBdUpNaGNKQk9UdFA5anB1bFBIS2JSc295SXhhYXMtc0R0c3VFUUx3?oc=5",
+      "tweet": {
+        "setup": "The hiring test gave me 8 minutes to solve 80 maths questions.",
+        "punch": "My actual job is typing 'gentle reminder' in two different fonts."
+      },
+      "comments": {
+        "source": "Tech Hiring Digest",
+        "post": "Can you solve 80 maths questions in 8 minutes?",
+        "items": [
+          {
+            "user": "kabir.dev",
+            "text": "6 seconds per question to fix a button."
+          },
+          {
+            "user": "meera_93",
+            "text": "All that maths to update an Excel sheet."
+          },
+          {
+            "user": "siddharth_k",
+            "text": "And the manager still cannot unmute."
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 98,
+      "_judge": "Tight two-line execution, though the hard-aptitude-test-for-an-email-job joke is well-worn territory.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 2
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Can you solve 80 maths questions in 8 minutes? Try this IIT hiring challenge",
+      "context": "At 30, decision fatigue means you cannot pick dinner in 8 minutes, let alone solve 80 equations.",
+      "angle": "LinkedIn celebrates superhuman speed tests while most 30-year-olds need ten minutes just to choose dal or paneer.",
+      "landing_options": [
+        {
+          "line": "8 minute mein toh dinner bhi decide nahi hota.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "30 ke baad dimaag sirf OTP yaad rakhta hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Isse tez toh ghutne aawaz karte hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "8 minute baad toh sirf neend aati hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "LinkedIn test: 8 minute mein 80 maths ke sawal.",
+        "30 ke baad 6 second mein sirf OTP copy hota hai.",
+        "8 minute mein toh dinner bhi decide nahi hota."
+      ],
+      "caption": "Somebody on LinkedIn is proud of solving 80 equations in 8 minutes while you stared at a food app for twenty.",
+      "trigger": "decision_fatigue",
+      "target": "LinkedIn",
+      "structure": "list_collapse",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "decision fatigue thirty",
+        "linkedin hiring test",
+        "maths speed test"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFRSRWFZNGNmV2U2QkRXSHZDRXJyLXpwTjFsMWpOSmFkRk1IQS1oV2g2dWtGS2xMemRJclYtMDl4ckQxaVRLWUFrQjZwbExCWkNZeFdJR1NiUnB4Vzh1Q01rU05COVNOMXdYaXZpQ1N5UFVCVWdINTg3Vkx2UFVINGRrOEhJNlROTzJmS3ZLTlVUd0pQdEExdkxReEdETF9mMXVLOWN2b3ZXQkl5aElxZU9yMm1VR0F1Sk1oY0pCT1R0UDlqcHVsUEhLYlJzb3lJeGFhcy1zRHRzdUVRTHfSAd4BQVVfeXFMUFRUUkVhWTRjZldlNkJEV0h2Q0Vyci16cE4xbDFqTkphZEZNSEEtaFdoNnVrRktsTHpkSXJWLTA5eHJEMWlUS1lBa0I2cGxMQlpDWXhXSUdTYlJweFc4dUNNa1NOQjlTTjF3WGl2aUNTeVBVQlVnSDU4N1ZMdlBVSDRkazhISTZUTk8yZkt2S05VVHdKUHRBMXZMUXhHRExfZjF1Szljdm92V0JJeWhJcWVPcjJtVUdBdUpNaGNKQk9UdFA5anB1bFBIS2JSc295SXhhYXMtc0R0c3VFUUx3?oc=5",
+      "tweet": {
+        "setup": "Saw a hiring test asking for 80 maths questions in 8 minutes.",
+        "punch": "At 31 I cannot even pick what to order for dinner in 8 minutes."
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 98,
+      "_judge": "The 6-second OTP joke in slide 2 is the funniest line in the post, making the dinner-indecision ending feel like a step down.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Anand Mahindra says India’s first traffic-light-free city is Rajasthan’s underrated travel gem; why he wan",
+      "context": "While smaller towns celebrate traffic-light-free roads, 30-year-olds in metros sit in gridlock while parents complain about three scooters.",
+      "angle": "Your parents' idea of a terrible hometown traffic jam ends faster than one green light in your metro city.",
+      "landing_options": [
+        {
+          "line": "Unka traffic jam mere green light se chhota hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ghar pe log bina signal ke bhi time pe hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Yahan flyover pe ek web series khatam ho jati hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Teen scooter dekh ke unka BP badh jata hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Yahan 6 km mein 70 minute. Ghar pe 3 scooter dekh ke bheed lagti hai.",
+        "Unka traffic jam mere green light se chhota hai."
+      ],
+      "caption": "Somebody's father is currently calling a four-minute wait at a railway crossing a tragedy.",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "juxtaposition",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "bangalore traffic jam",
+        "hometown vs metro",
+        "indian city commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQWXJRN0FjM2dLR1VNN2JILUo1VEdBVF9WalFBTU50aEF3dnhrTFhsQnR5ODFXLURjOG5naVZFSm1uNVNtRDFhUFNNcHVSc1RMY1g4a1Q2NmVkQ3FXVjdoU21HajJIVWVXNjVjYy1ZX0gzbXNQaE5mRzljUUk2YjZvbmxZOXdHckZMUTh2MkFmN0lqa0NPT1lwTzM2bnJrVGE0UnNFem0zUlB0ZWZyWUZtLVRUMTIwYmxyQ3hQWUo3VEdoeVJGWXpfbVN4OW5DZnBac3c4ZHNNaU1EMGZsM1RhU2ZXb2FDenkwZnlSWktHbG1TTVV3aWZZM1lrd3VFTEs4YVdqWU5OdGlGSFNiM1cwczdVemFTVlVQQ2s3VGV4RmNKQ2xrSm05aGJ6SkMyVTBqSl9CZWoxNlpzd011X3lReXg3blJyQU5ZYUww0gHQAkFVX3lxTE1NWWZQWVRJc0pjWTNFR1RqTm1SelRSQjRxemtFWlhDY2F0NVZLZF9ub0tQZGhwWVZ2QjJsRXZVdXFJZ1UxUzNuXzF0cmluclRvWjFZWkNWdTFVN1VHNWttUEFHUlExRVVVczJ0SHZjekVwNnhQVG1VU1F0YUQ5V3ExcFZNaTNBRzdWRjg2QUpKRWpqR2ZvNVdHX1pxbFBEN3NHQ05TUWNrdkRjSVJFTjZscXNLMFFrQTRaVEpaeXU0VUE2eEViUmswUWgzVVFZZ1pUb3ZXUlhHSnNZTjJORUdyNWZWMmhuSVBKemF0S00wVFAtdkRjWEgtSk1LWW50M1hkZlBNRDN0eU1EaGd5TU5KQzNsU0xGLU5HV1pHaXg5SUxabHU0YkpLVVIwV2ZlUWcwZDJnNTRuMFBUSW5IYUVRQWFwU0NKdFY1NTc3aGNoZw?oc=5",
+      "tweet": {
+        "setup": "My city takes 70 minutes for 6 km.",
+        "punch": "Meanwhile my dad called 4 scooters at a roundabout a massive jam."
+      },
+      "chat": {
+        "title": "Mummy",
+        "messages": [
+          {
+            "from": "Mummy",
+            "text": "Beta aaj market mein bahut jam tha.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Kitni der lagi?",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Poora 4 minute khadi rahi.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mera signal isse lamba khulta hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 94,
+      "_judge": "Slide 1 states the full contrast up front, leaving slide 2 as a sharper restatement rather than a genuine surprise.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Zepto delivery partner earning Rs 15,000 a month rejects Rs 20,000 office job; says 'I love riding a bike,",
+      "context": "Late-night corporate workers order midnight snacks while still online and realise the rider gets to log off before they do.",
+      "angle": "At 11 PM both of you are working, except the delivery guy is actually done for the night and going home.",
+      "landing_options": [
+        {
+          "line": "Dono shift pe the, bas woh ghar ja raha tha.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Woh 11 baje free tha. Laptop abhi bhi garam.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Tip diya aur thodi si jalan bhi hui.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Raat 12 baje uski neend poori ho gayi hogi.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "11 PM. Zepto se chai mangwayi. Laptop khula tha.",
+        "Rider bola: Bhaiya aaj late tak kaam?",
+        "Dono shift pe the, bas woh ghar ja raha tha."
+      ],
+      "caption": "You know who you are if you have ever felt jealous of your own midnight delivery rider logging off before you.",
+      "trigger": "corporate",
+      "target": "self",
+      "structure": "dialogue",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "late night work",
+        "midnight grocery delivery",
+        "corporate work hours"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNeFliSzdMT0I3aXBuU0V2M25hU2pUTmVURmJrdGNqWUNVMkVpbG5OT2VDSFFaNkV4LW5YVkNNeUJibklmQ01FZjRrRDd2a1Z2TFNvc2NwOGxnU2pwMFRFM0xhUll3YWZHbjNQWmJ2MVMzM1F0d1BPRkpkbm5tdDRRS3Y0TXV4YU1yTEkxMVp6bk9jTWxBTVNLNGphX1VYT28xaUd6RXR0N2NfUHdwRy1kREdVUEs3U1hpeUFNR1RfdkFKUU44eWg0aEotQ1dMYXVmYTRMbnFRTlZ4cUc2VnFTdExpZnA1R3lJUjV1M3RFbEhSWERnZW1pbVA0cXpYMl9FQlU3SDZTT2NLQjhyS1ExOXZxcmxYWUNpVUI4aVhuZ9IBpAJBVV95cUxPeksycE1CUzFJQXMxVGpnb1B1OGdlRzVPWHpEaFpHZmZMNTNMbk9tQ21oTFhyMmkxZW9uWWZZTkh2OV9QMDIwSmJtS3VXby1LUmowYldmWHRPNWxNZ3A0aWR0WkRlRUE3bnI5RkwxZEhHa05ZZHRKUjlNTFcweWNGam9Da2tXVE9VZFd6LU1mZ19iOWVXTUVKREctbjBnSzVkTEQwaFNvbFVMMVlFRUhQc1ZXUnlsOTBOWEpFdmhVVTBySDhYN3poT1hwdkxDeGlvaUZhZVdaYUR4OXFFaXJ0N29xLWtueEdoWHdfNDJVcGZsWlNKMml3QVlDd1R5emVFWjlqV25OU0NxMlI3RXZ4T3FmVFoydnp1RWgxbDVsbWJoM01J?oc=5",
+      "tweet": {
+        "setup": "Ordered snacks at 11 PM while still finishing a deck.",
+        "punch": "The delivery guy wished me good night because his shift was actually over."
+      },
+      "chat": {
+        "title": "Delivery Partner",
+        "messages": [
+          {
+            "from": "Delivery Partner",
+            "text": "Sir gate pe hoon, order le lo.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "2 min bhai, ek office call pe hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Delivery Partner",
+            "text": "11:30 baje bhi meeting?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Haan bhai. Tum logoff kar rahe ho?",
+            "kind": "text"
+          },
+          {
+            "from": "Delivery Partner",
+            "text": "Haan sir, good night.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 89,
+      "_judge": "Great premise and reversal, held back only by third-person story framing instead of sharper second-person immediacy.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 13
+    },
+    {
+      "trend": "Tax on US Stocks in India (2026): Capital Gains, Dividends, TCS, Schedule FA",
+      "context": "Young urban Indians bought tiny fractional US shares on investing apps and now face complex Schedule FA tax compliance.",
+      "angle": "You bought pocket-change shares to feel like a global investor and ended up paying a CA more than your profit just to declare them.",
+      "landing_options": [
+        {
+          "line": "CA ki fees profit se zyada hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Desh se bahar sirf aapka headache gaya.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ab har July 12 page ka form bharo.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Profit kam aur paperwork zyada nikla.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "App ne bola ₹500 mein US market ke malik bano.",
+        "Ab dividend chillar mein aur Schedule FA 12 page ka.",
+        "CA ki fees profit se zyada hai."
+      ],
+      "caption": "Every friend group has one person who bought two fractional shares in 2022 and now cries every July.",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "us stocks tax",
+        "schedule fa india",
+        "retail investor tax"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWU9FQ25sUW1GUWhtdF8wcU9MWFhSdnVvOHVOVFl1QUNwaEhZMXN3VFJJRWdzVHpCN092bVd6dG0tZXNyRlBBVk5URTlJUXRlVGZubS1DMVVRNThpQ3dMbUZKVE9zUHBGZWxCTUhZcllMR2twZjUzX3hxYTY4WTY3V25oWk0xdVJhejJZbXR6R2sxYUhKNDJZWG5KSHA?oc=5",
+      "tweet": {
+        "setup": "An app told me I could own US stocks with pocket change.",
+        "punch": "My dividend was pennies and my accountant charges more than the profit."
+      },
+      "notify": {
+        "time": "10:14",
+        "date": "Sunday, 26 July",
+        "items": [
+          {
+            "app": "upi",
+            "title": "Global Trade",
+            "text": "Order filled: 0.02 shares bought.",
+            "time": "2 years ago"
+          },
+          {
+            "app": "mail",
+            "title": "Tax Notice",
+            "text": "Declare foreign assets in Schedule FA.",
+            "time": "Yesterday"
+          },
+          {
+            "app": "messages",
+            "title": "CA Verma",
+            "text": "Foreign asset filing extra lagega. Profit kitna tha?",
+            "time": "9:50 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 87,
+      "_judge": "Slide 2 gives away the paperwork punchline before the CA fee lands, and the heavy Indian tax jargon stops it from travelling.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 2,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Zepto delivery partner earning Rs 15,000 a month rejects Rs 20,000 office job; says 'I love riding a bike,",
+      "context": "Entry-level corporate job postings hide long hours, commute, and late pings behind buzzwords.",
+      "angle": "Writing out the honest job description of an entry-level office role makes the delivery bike look like early retirement.",
+      "landing_options": [
+        {
+          "line": "Perks: a swivel chair and a 9 PM message.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Dress code: formal. Hours: infinite.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Free tea and two hours of unpaid traffic.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Bike not included. Spine pain is free.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Job post: ₹20,000 office role. Fast-paced culture.",
+        "9 hours desk. 2 hours traffic. Formal shoes.",
+        "Perks: a swivel chair and a 9 PM message."
+      ],
+      "caption": "Every HR posting for an entry-level role forgets to list the 9 PM WhatsApp messages under benefits.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "job_description",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "entry level salary",
+        "job description reality",
+        "office perks india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNeFliSzdMT0I3aXBuU0V2M25hU2pUTmVURmJrdGNqWUNVMkVpbG5OT2VDSFFaNkV4LW5YVkNNeUJibklmQ01FZjRrRDd2a1Z2TFNvc2NwOGxnU2pwMFRFM0xhUll3YWZHbjNQWmJ2MVMzM1F0d1BPRkpkbm5tdDRRS3Y0TXV4YU1yTEkxMVp6bk9jTWxBTVNLNGphX1VYT28xaUd6RXR0N2NfUHdwRy1kREdVUEs3U1hpeUFNR1RfdkFKUU44eWg0aEotQ1dMYXVmYTRMbnFRTlZ4cUc2VnFTdExpZnA1R3lJUjV1M3RFbEhSWERnZW1pbVA0cXpYMl9FQlU3SDZTT2NLQjhyS1ExOXZxcmxYWUNpVUI4aVhuZ9IBpAJBVV95cUxPeksycE1CUzFJQXMxVGpnb1B1OGdlRzVPWHpEaFpHZmZMNTNMbk9tQ21oTFhyMmkxZW9uWWZZTkh2OV9QMDIwSmJtS3VXby1LUmowYldmWHRPNWxNZ3A0aWR0WkRlRUE3bnI5RkwxZEhHa05ZZHRKUjlNTFcweWNGam9Da2tXVE9VZFd6LU1mZ19iOWVXTUVKREctbjBnSzVkTEQwaFNvbFVMMVlFRUhQc1ZXUnlsOTBOWEpFdmhVVTBySDhYN3poT1hwdkxDeGlvaUZhZVdaYUR4OXFFaXJ0N29xLWtueEdoWHdfNDJVcGZsWlNKMml3QVlDd1R5emVFWjlqV25OU0NxMlI3RXZ4T3FmVFoydnp1RWgxbDVsbWJoM01J?oc=5",
+      "tweet": {
+        "setup": "Entry-level office job: 9 hours at a desk, 2 hours in traffic.",
+        "punch": "Company perks include a swivel chair and a message from your boss at 9 PM."
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 78,
+      "_judge": "Cleanly structured, but mocking corporate perks is a tired observation that earns a nod rather than a laugh.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Tax on US Stocks in India (2026): Capital Gains, Dividends, TCS, Schedule FA",
+      "context": "Friends who boasted about foreign stock investing go silent when Indian tax filing season hits.",
+      "angle": "The group chat's resident global stock expert switches back to safe bank deposits the moment someone mentions Schedule FA.",
+      "landing_options": [
+        {
+          "line": "Ab woh sirf fixed deposit ki baat karta hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Tab se group pe sirf Good Morning bhej raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Portfolio abhi bhi red chal raha hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Woh bhai ab PPF mein khush hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Dost 2 saal se US stocks ka gyaan de raha tha.",
+        "Kisi ne poocha: Schedule FA aur TCS khud bhara?",
+        "Ab woh sirf fixed deposit ki baat karta hai."
+      ],
+      "caption": "Send this to the friend who explained global investing at a wedding and vanished in July.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "indian tax filing",
+        "us stock dividends",
+        "finance bro friends"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWU9FQ25sUW1GUWhtdF8wcU9MWFhSdnVvOHVOVFl1QUNwaEhZMXN3VFJJRWdzVHpCN092bVd6dG0tZXNyRlBBVk5URTlJUXRlVGZubS1DMVVRNThpQ3dMbUZKVE9zUHBGZWxCTUhZcllMR2twZjUzX3hxYTY4WTY3V25oWk0xdVJhejJZbXR6R2sxYUhKNDJZWG5KSHA?oc=5",
+      "tweet": {
+        "setup": "My friend spent two years lecturing us on US tech stocks.",
+        "punch": "One July tax form later and he only talks about fixed deposits now."
+      },
+      "chat": {
+        "title": "BTech Boys 2016",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Bro, tech dip pe buy karna chahiye.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bhai tera Schedule FA aur TCS ka kya hua?",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "",
+            "kind": "deleted"
+          },
+          {
+            "from": "Rohan",
+            "text": "Waise FD rates achhe chal rahe hain aajkal.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 75,
+      "_judge": "Relies entirely on Indian tax acronyms for the turn, leaving zero laugh for anyone who has not filed Schedule FA.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 1,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "Tax on US Stocks in India (2026): Capital Gains, Dividends, TCS, Schedule FA",
+      "context": "Indian parents do not trust intangible digital assets and bring every tax setback back to land and gold.",
+      "angle": "Tell your father you got taxed on foreign shares and he treats it as proof that you should only buy things you can stand on.",
+      "landing_options": [
+        {
+          "line": "Papa bole: dikhne wali cheez liya karo.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa ne turant town ke plot ka brochure bheja.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ab har Sunday sone ka bhav sunna padta hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unka bharosa sirf eent aur patthar pe hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa ko US stock tax bataya. 4 minute ka voice note aaya.",
+        "Usmein plot, sona aur padosi ka ladka sab the.",
+        "Papa bole: dikhne wali cheez liya karo."
+      ],
+      "caption": "Whose father still compares every tech investment to a corner plot near the highway? 😂",
+      "trigger": "stock_market",
+      "target": "parents",
+      "structure": "voice_note",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "indian parents finance",
+        "gold vs stocks",
+        "stock market tax"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWU9FQ25sUW1GUWhtdF8wcU9MWFhSdnVvOHVOVFl1QUNwaEhZMXN3VFJJRWdzVHpCN092bVd6dG0tZXNyRlBBVk5URTlJUXRlVGZubS1DMVVRNThpQ3dMbUZKVE9zUHBGZWxCTUhZcllMR2twZjUzX3hxYTY4WTY3V25oWk0xdVJhejJZbXR6R2sxYUhKNDJZWG5KSHA?oc=5",
+      "tweet": {
+        "setup": "Told my dad I paid tax on US stocks and got a 4 minute voice note.",
+        "punch": "He listed three plots, two gold coins, and said buy things you can touch."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Papa US shares ke dividend pe tax kat gaya.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "4:12",
+            "kind": "voice"
+          },
+          {
+            "from": "Papa",
+            "text": "Sona aur plot mein yeh sab jhanjhat nahi hota.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Dikhne wali cheez liya karo beta.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 71,
+      "_judge": "Every beat from the four-minute voice note to the neighbour's kid and buying tangible assets is completely predictable from line one.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Anand Mahindra says India’s first traffic-light-free city is Rajasthan’s underrated travel gem; why he wan",
+      "context": "Return-to-office mandates trap 30-year-olds on the same flyover for hours while taking work calls from the car.",
+      "angle": "You tell your manager you are almost at the office while taking the actual meeting from the same flyover two hours later.",
+      "landing_options": [
+        {
+          "line": "Nahi sir, main call yahin se le raha hoon.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Meeting khatam hui, main abhi bhi flyover pe hoon.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Subah wali hi gaadi mere aage khadi hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Aaj ka office yahin backseat pe hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Haan sir, nikal gaya hoon. Bas flyover cross kar raha hoon.",
+        "Haan, subah wala hi flyover.",
+        "Nahi sir, main call yahin se le raha hoon."
+      ],
+      "caption": "Every office has one person who joins the 11 AM standup from the exact same signal every morning.",
+      "trigger": "traffic_and_home",
+      "target": "employer",
+      "structure": "phone_call",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "work from office",
+        "morning commute traffic",
+        "flyover traffic jam"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQWXJRN0FjM2dLR1VNN2JILUo1VEdBVF9WalFBTU50aEF3dnhrTFhsQnR5ODFXLURjOG5naVZFSm1uNVNtRDFhUFNNcHVSc1RMY1g4a1Q2NmVkQ3FXVjdoU21HajJIVWVXNjVjYy1ZX0gzbXNQaE5mRzljUUk2YjZvbmxZOXdHckZMUTh2MkFmN0lqa0NPT1lwTzM2bnJrVGE0UnNFem0zUlB0ZWZyWUZtLVRUMTIwYmxyQ3hQWUo3VEdoeVJGWXpfbVN4OW5DZnBac3c4ZHNNaU1EMGZsM1RhU2ZXb2FDenkwZnlSWktHbG1TTVV3aWZZM1lrd3VFTEs4YVdqWU5OdGlGSFNiM1cwczdVemFTVlVQQ2s3VGV4RmNKQ2xrSm05aGJ6SkMyVTBqSl9CZWoxNlpzd011X3lReXg3blJyQU5ZYUww0gHQAkFVX3lxTE1NWWZQWVRJc0pjWTNFR1RqTm1SelRSQjRxemtFWlhDY2F0NVZLZF9ub0tQZGhwWVZ2QjJsRXZVdXFJZ1UxUzNuXzF0cmluclRvWjFZWkNWdTFVN1VHNWttUEFHUlExRVVVczJ0SHZjekVwNnhQVG1VU1F0YUQ5V3ExcFZNaTNBRzdWRjg2QUpKRWpqR2ZvNVdHX1pxbFBEN3NHQ05TUWNrdkRjSVJFTjZscXNLMFFrQTRaVEpaeXU0VUE2eEViUmswUWgzVVFZZ1pUb3ZXUlhHSnNZTjJORUdyNWZWMmhuSVBKemF0S00wVFAtdkRjWEgtSk1LWW50M1hkZlBNRDN0eU1EaGd5TU5KQzNsU0xGLU5HV1pHaXg5SUxabHU0YkpLVVIwV2ZlUWcwZDJnNTRuMFBUSW5IYUVRQWFwU0NKdFY1NTc3aGNoZw?oc=5",
+      "tweet": {
+        "setup": "Manager asked me to come in early for an urgent sync.",
+        "punch": "Joined the call from the exact same flyover two hours later."
+      },
+      "chat": {
+        "title": "Rakesh Sir",
+        "messages": [
+          {
+            "from": "Rakesh Sir",
+            "text": "Office pahunch gaye? Urgent sync hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bas flyover pe hoon sir, 10 min.",
+            "kind": "text"
+          },
+          {
+            "from": "Rakesh Sir",
+            "text": "1 ghanta ho gaya.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Same flyover hai sir. Link bhej do.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 69,
+      "_judge": "The funniest line sits in the middle slide, leaving the final line as a weaker confirmation that you are still stuck.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 2,
+        "voice": 3,
+        "travels": 5,
+        "lands": 2,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4
+      },
+      "_penalty": 16
+    },
+    {
+      "trend": "Zepto delivery partner earning Rs 15,000 a month rejects Rs 20,000 office job; says 'I love riding a bike,",
+      "context": "Corporate workers see a delivery rider reject a desk job for bike freedom and immediately understand why.",
+      "angle": "An office job sounds like an upgrade until you realise the only extra perks are air conditioning and Sunday work.",
+      "landing_options": [
+        {
+          "line": "Office mein sirf AC aur Sunday ka kaam.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Kam se kam uska boss Saturday ko ping nahi karta.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Woh 7 baje free hai, hum 11 baje call pe.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Fresh air ke aage Excel haar gaya.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "HR: ₹20,000 ki office job hai. Join karoge?",
+        "Rider: Nahi sir, bike pe dhoop aur azaadi dono hai.",
+        "Office mein sirf AC aur Sunday ka kaam."
+      ],
+      "caption": "Send this to the friend currently writing a report in an air-conditioned room while regretting every choice.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "interview",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "zepto delivery job",
+        "indian office culture",
+        "desk job stress"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNeFliSzdMT0I3aXBuU0V2M25hU2pUTmVURmJrdGNqWUNVMkVpbG5OT2VDSFFaNkV4LW5YVkNNeUJibklmQ01FZjRrRDd2a1Z2TFNvc2NwOGxnU2pwMFRFM0xhUll3YWZHbjNQWmJ2MVMzM1F0d1BPRkpkbm5tdDRRS3Y0TXV4YU1yTEkxMVp6bk9jTWxBTVNLNGphX1VYT28xaUd6RXR0N2NfUHdwRy1kREdVUEs3U1hpeUFNR1RfdkFKUU44eWg0aEotQ1dMYXVmYTRMbnFRTlZ4cUc2VnFTdExpZnA1R3lJUjV1M3RFbEhSWERnZW1pbVA0cXpYMl9FQlU3SDZTT2NLQjhyS1ExOXZxcmxYWUNpVUI4aVhuZ9IBpAJBVV95cUxPeksycE1CUzFJQXMxVGpnb1B1OGdlRzVPWHpEaFpHZmZMNTNMbk9tQ21oTFhyMmkxZW9uWWZZTkh2OV9QMDIwSmJtS3VXby1LUmowYldmWHRPNWxNZ3A0aWR0WkRlRUE3bnI5RkwxZEhHa05ZZHRKUjlNTFcweWNGam9Da2tXVE9VZFd6LU1mZ19iOWVXTUVKREctbjBnSzVkTEQwaFNvbFVMMVlFRUhQc1ZXUnlsOTBOWEpFdmhVVTBySDhYN3poT1hwdkxDeGlvaUZhZVdaYUR4OXFFaXJ0N29xLWtueEdoWHdfNDJVcGZsWlNKMml3QVlDd1R5emVFWjlqV25OU0NxMlI3RXZ4T3FmVFoydnp1RWgxbDVsbWJoM01J?oc=5",
+      "tweet": {
+        "setup": "A delivery rider turned down a desk job paying more to keep riding.",
+        "punch": "Honestly, fresh air beats air conditioning and a Sunday evening call."
+      },
+      "comments": {
+        "source": "Work Life India",
+        "post": "Rider rejects Rs 20,000 office job to keep riding.",
+        "items": [
+          {
+            "user": "vikram_ops",
+            "text": "No PPT, no Monday standup."
+          },
+          {
+            "user": "ananya.hr",
+            "text": "Saved himself 4 interview rounds."
+          },
+          {
+            "user": "deepak_31",
+            "text": "Kam se kam Sunday ko chhutti toh hai."
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 62,
+      "_judge": "Feels like a recycled LinkedIn parable, and implying delivery riders have Sundays off breaks basic credibility.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "RBI rate hike to weigh on housing demand",
+      "context": "Relatives pressure 30-year-olds to buy flats to stop wasting rent, ignoring that home loan EMIs are three times the rent.",
+      "angle": "Banks hike interest rates on loans while relatives lecture you about wasting money on rent.",
+      "landing_options": [
+        {
+          "line": "Bank ne rate badha diya, dono ne taana.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "EMI bharne ke liye ab sirf 3 janam chahiye.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Rent aur EMI dono se darr lagta hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Unke hisaab se 95 hazar bhi sasta hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Mausi Bua se: Ladka rent pe reh raha hai, apna flat nahi liya.",
+        "Rent ₹32,000. Usi flat ki EMI teen guna.",
+        "Bank ne rate badha diya, dono ne taana."
+      ],
+      "caption": "Every family wedding has two aunts doing real estate math with zero knowledge of repo rates.",
+      "trigger": "arithmetic_that_does_not_work",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "home loan emi",
+        "rent vs buy",
+        "indian family pressure"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2E1Q3lUREtSTHAzWHFmRVpvWjROeFFkbElkNHd6S0pEUGJKTW5Zc3FkSG1SNWlWLXdMb2g1cG8xa3Y0dlRKRHZabHRmaWJKcEg2RzJHbFFxb0ZjY253NTMzTnJJTkNaVmdST3hoVThhWnpicXZHU05VQW5jNFBBMDJSRzdUYXAwRUUyT3lmR3QzNGtJeFJIdWx30gGnAUFVX3lxTFA3TDFuMmUyNFZhYnVyRU01amJWbVI4NWNDeXY2ZWlYU0c2OUowYWw5UkMxQlRCUDVpeERMcDJCVS16djY4ZkQ1eTZteF8zSENxbUNGb0RCX2hmOWZ3MmdOXzhiX3REVVhkQmdxdUgwZEpxbDU3U3hYTlZiUnpsRmNoeGp4MnZyVTB3V2x1anJjV0xFZndOb25Ya2pBV2xrcjltQnIwand3?oc=5",
+      "tweet": {
+        "setup": "My aunt says paying rent is throwing money away.",
+        "punch": "The bank wants three times the rent as EMI and just hiked rates again."
+      },
+      "chat": {
+        "title": "Sharma Parivaar",
+        "messages": [
+          {
+            "from": "Mausi",
+            "text": "Beta rent pe paisa kyun barbaad kar rahe ho?",
+            "kind": "text"
+          },
+          {
+            "from": "Bua",
+            "text": "Haan, apna 2BHK le lo ab.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Rent 32k hai, usi flat ki EMI 3x hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Thoda adjust kar lo, apna ghar apna hota hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 60,
+      "_judge": "Reads like a compressed complaint rather than a joke, and the final line lands with a dull thud instead of a twist.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 3,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 3
+      },
+      "_penalty": 8
+    },
+    {
+      "trend": "RBI rate hike to weigh on housing demand",
+      "context": "When interest rates rise, Indian banks politely keep your monthly EMI unchanged by quietly extending your loan by years.",
+      "angle": "Your bank frames a four-year extension of your debt as good news because your monthly bill stayed the same.",
+      "landing_options": [
+        {
+          "line": "They saved your month and took four years.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Your retirement will finish before your loan.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Your EMI stayed safe. Your grandchildren got added.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "You now owe a bank until 2054.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "You: Why did my loan jump by 4 years?",
+        "Bank: For your comfort, your EMI stayed the same.",
+        "They saved your month and took four years."
+      ],
+      "caption": "Forward this to anyone celebrating that their EMI did not go up after the rate announcement.",
+      "trigger": "arithmetic_that_does_not_work",
+      "target": "bank",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "home loan tenure",
+        "interest rate hike",
+        "bank loan mail"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2E1Q3lUREtSTHAzWHFmRVpvWjROeFFkbElkNHd6S0pEUGJKTW5Zc3FkSG1SNWlWLXdMb2g1cG8xa3Y0dlRKRHZabHRmaWJKcEg2RzJHbFFxb0ZjY253NTMzTnJJTkNaVmdST3hoVThhWnpicXZHU05VQW5jNFBBMDJSRzdUYXAwRUUyT3lmR3QzNGtJeFJIdWx30gGnAUFVX3lxTFA3TDFuMmUyNFZhYnVyRU01amJWbVI4NWNDeXY2ZWlYU0c2OUowYWw5UkMxQlRCUDVpeERMcDJCVS16djY4ZkQ1eTZteF8zSENxbUNGb0RCX2hmOWZ3MmdOXzhiX3REVVhkQmdxdUgwZEpxbDU3U3hYTlZiUnpsRmNoeGp4MnZyVTB3V2x1anJjV0xFZndOb25Ya2pBV2xrcjltQnIwand3?oc=5",
+      "tweet": {
+        "setup": "My bank sent a polite email saying my EMI stayed the same.",
+        "punch": "They just quietly added four extra years to the end of my loan."
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "notify dropped: 177 characters on screen (max 170) — people leave a reel at ~4s"
+      ],
+      "_score": 54,
+      "_judge": "Pure LinkedIn financial gloom with zero comic turn because the last line only restates slide 1 in tidier phrasing.",
+      "_detail": {
+        "laugh": 1,
+        "share_trigger": 2,
+        "surprise": 1,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 1
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 2
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "RBI rate hike to weigh on housing demand",
+      "context": "By 30, rising rates and delayed projects mean buying a home means paying real interest on an under-construction promise.",
+      "angle": "What ",
+      "landing_options": [
+        {
+          "line": "Flat abhi paper pe hai, par interest aaj se chalu.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Possession ki date aur retirement date ek hi hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "2031 tak rent bhi bharo aur EMI bhi.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Brochure mein swimming pool hai, zameen pe mitti.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "22 pe ghar matlab maa ka khana.",
+        "27 pe landlord. 31 pe 2031 ka builder promise.",
+        "Flat abhi paper pe hai, par interest aaj se chalu."
+      ],
+      "caption": "Somebody you know is currently paying full interest on an empty piece of mud that promises a pool in 2031.",
+      "trigger": "the_timeline",
+      "target": "marketing",
+      "structure": "definition_drift",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "under construction flat",
+        "home loan interest",
+        "indian real estate"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2E1Q3lUREtSTHAzWHFmRVpvWjROeFFkbElkNHd6S0pEUGJKTW5Zc3FkSG1SNWlWLXdMb2g1cG8xa3Y0dlRKRHZabHRmaWJKcEg2RzJHbFFxb0ZjY253NTMzTnJJTkNaVmdST3hoVThhWnpicXZHU05VQW5jNFBBMDJSRzdUYXAwRUUyT3lmR3QzNGtJeFJIdWx30gGnAUFVX3lxTFA3TDFuMmUyNFZhYnVyRU01amJWbVI4NWNDeXY2ZWlYU0c2OUowYWw5UkMxQlRCUDVpeERMcDJCVS16djY4ZkQ1eTZteF8zSENxbUNGb0RCX2hmOWZ3MmdOXzhiX3REVVhkQmdxdUgwZEpxbDU3U3hYTlZiUnpsRmNoeGp4MnZyVTB3V2x1anJjV0xFZndOb25Ya2pBV2xrcjltQnIwand3?oc=5",
+      "tweet": {
+        "setup": "At 22 home meant your parents' house. At 27 it meant a landlord.",
+        "punch": "At 31 it is an empty plot with a 2031 promise and interest starting today."
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 54,
+      "_judge": "An accurate timeline of housing despair with zero comedy that ends like a sigh rather than a punchline.",
+      "_detail": {
+        "laugh": 1,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 1
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 2
+      },
+      "_penalty": 6
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "Anand Mahindra says India’s first traffic-light-free city is Rajasthan’s underrated travel gem; why he wan",
+      "context": "Urban 30-year-olds read travel articles about a traffic-light-free city and get excited purely by the thought of moving smoothly.",
+      "angle": "Travel marketing sells heritage and forts, but metro workers only want to visit a signal-free city to remember how third gear feels.",
+      "landing_options": [
+        {
+          "line": "People are booking flights there just to feel third gear.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The real tourist attraction is reaching dinner on time.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Nobody cares about forts when left turns are free.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "My weekend still depends on one broken flyover.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Travel pages call a city with zero traffic lights an underrated gem.",
+        "People are booking flights there just to feel third gear."
+      ],
+      "caption": "Send this to the friend who measures every vacation by how fast the cab moves from the airport.",
+      "trigger": "traffic_and_home",
+      "target": "marketing",
+      "structure": "juxtaposition",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "kota traffic lights",
+        "indian road trip",
+        "metro traffic stress"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQWXJRN0FjM2dLR1VNN2JILUo1VEdBVF9WalFBTU50aEF3dnhrTFhsQnR5ODFXLURjOG5naVZFSm1uNVNtRDFhUFNNcHVSc1RMY1g4a1Q2NmVkQ3FXVjdoU21HajJIVWVXNjVjYy1ZX0gzbXNQaE5mRzljUUk2YjZvbmxZOXdHckZMUTh2MkFmN0lqa0NPT1lwTzM2bnJrVGE0UnNFem0zUlB0ZWZyWUZtLVRUMTIwYmxyQ3hQWUo3VEdoeVJGWXpfbVN4OW5DZnBac3c4ZHNNaU1EMGZsM1RhU2ZXb2FDenkwZnlSWktHbG1TTVV3aWZZM1lrd3VFTEs4YVdqWU5OdGlGSFNiM1cwczdVemFTVlVQQ2s3VGV4RmNKQ2xrSm05aGJ6SkMyVTBqSl9CZWoxNlpzd011X3lReXg3blJyQU5ZYUww0gHQAkFVX3lxTE1NWWZQWVRJc0pjWTNFR1RqTm1SelRSQjRxemtFWlhDY2F0NVZLZF9ub0tQZGhwWVZ2QjJsRXZVdXFJZ1UxUzNuXzF0cmluclRvWjFZWkNWdTFVN1VHNWttUEFHUlExRVVVczJ0SHZjekVwNnhQVG1VU1F0YUQ5V3ExcFZNaTNBRzdWRjg2QUpKRWpqR2ZvNVdHX1pxbFBEN3NHQ05TUWNrdkRjSVJFTjZscXNLMFFrQTRaVEpaeXU0VUE2eEViUmswUWgzVVFZZ1pUb3ZXUlhHSnNZTjJORUdyNWZWMmhuSVBKemF0S00wVFAtdkRjWEgtSk1LWW50M1hkZlBNRDN0eU1EaGd5TU5KQzNsU0xGLU5HV1pHaXg5SUxabHU0YkpLVVIwV2ZlUWcwZDJnNTRuMFBUSW5IYUVRQWFwU0NKdFY1NTc3aGNoZw?oc=5",
+      "tweet": {
+        "setup": "Travel blogs call a city with zero traffic lights a hidden gem.",
+        "punch": "People are only going there to remember what third gear feels like."
+      },
+      "comments": {
+        "source": "City Travel Guide",
+        "post": "India's first traffic-light-free city is a hidden travel gem.",
+        "items": [
+          {
+            "user": "rohan_blr",
+            "text": "Wait, no 90-second red lights?"
+          },
+          {
+            "user": "neha.drives",
+            "text": "Forgot my car has a fourth gear."
+          },
+          {
+            "user": "amit_32",
+            "text": "Going there just to feel third gear."
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Can you solve 80 maths questions in 8 minutes? Try this IIT hiring challenge",
+      "context": "Indian tech and corporate hiring uses absurd speed-maths filters for mundane jobs.",
+      "angle": "They test you on 80 equations in 8 minutes only to hire you to send polite follow-up emails.",
+      "landing_options": [
+        {
+          "line": "Actual job: Typing 'gentle reminder' twice a day.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "All that algebra to update one colour.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Daily maths is splitting the team lunch bill.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your manager still takes 4 minutes to unmute.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Hiring test: Solve 80 maths questions in 8 minutes.",
+        "Actual job: Typing 'gentle reminder' twice a day."
+      ],
+      "caption": "Send this to the friend who spent three weekends preparing for an aptitude test just to update a tracker.",
+      "trigger": "competence_theatre",
+      "target": "HR",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "hiring test india",
+        "corporate job reality",
+        "aptitude test memes"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFRSRWFZNGNmV2U2QkRXSHZDRXJyLXpwTjFsMWpOSmFkRk1IQS1oV2g2dWtGS2xMemRJclYtMDl4ckQxaVRLWUFrQjZwbExCWkNZeFdJR1NiUnB4Vzh1Q01rU05COVNOMXdYaXZpQ1N5UFVCVWdINTg3Vkx2UFVINGRrOEhJNlROTzJmS3ZLTlVUd0pQdEExdkxReEdETF9mMXVLOWN2b3ZXQkl5aElxZU9yMm1VR0F1Sk1oY0pCT1R0UDlqcHVsUEhLYlJzb3lJeGFhcy1zRHRzdUVRTHfSAd4BQVVfeXFMUFRUUkVhWTRjZldlNkJEV0h2Q0Vyci16cE4xbDFqTkphZEZNSEEtaFdoNnVrRktsTHpkSXJWLTA5eHJEMWlUS1lBa0I2cGxMQlpDWXhXSUdTYlJweFc4dUNNa1NOQjlTTjF3WGl2aUNTeVBVQlVnSDU4N1ZMdlBVSDRkazhISTZUTk8yZkt2S05VVHdKUHRBMXZMUXhHRExfZjF1Szljdm92V0JJeWhJcWVPcjJtVUdBdUpNaGNKQk9UdFA5anB1bFBIS2JSc295SXhhYXMtc0R0c3VFUUx3?oc=5",
+      "tweet": {
+        "setup": "The hiring test gave me 8 minutes to solve 80 maths questions.",
+        "punch": "My actual job is typing 'gentle reminder' in two different fonts."
+      },
+      "comments": {
+        "source": "Tech Hiring Digest",
+        "post": "Can you solve 80 maths questions in 8 minutes?",
+        "items": [
+          {
+            "user": "kabir.dev",
+            "text": "6 seconds per question to fix a button."
+          },
+          {
+            "user": "meera_93",
+            "text": "All that maths to update an Excel sheet."
+          },
+          {
+            "user": "siddharth_k",
+            "text": "And the manager still cannot unmute."
+          }
+        ]
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g139",
+      "rank_score": 98,
+      "rank_verdict": "Tight two-line execution, though the hard-aptitude-test-for-an-email-job joke is well-worn territory.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 2
+      },
+      "style": "tweet",
+      "style_why": "fit 3, 5 of last 25; over card 2.5"
+    }
+  ]
+}

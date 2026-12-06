@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Can you solve 80 maths questions in 8 minutes? Try this IIT hiring challenge",
+      "context": "At 30, decision fatigue means you cannot pick dinner in 8 minutes, let alone solve 80 equations.",
+      "angle": "LinkedIn celebrates superhuman speed tests while most 30-year-olds need ten minutes just to choose dal or paneer.",
+      "landing_options": [
+        {
+          "line": "8 minute mein toh dinner bhi decide nahi hota.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "30 ke baad dimaag sirf OTP yaad rakhta hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Isse tez toh ghutne aawaz karte hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "8 minute baad toh sirf neend aati hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "LinkedIn test: 8 minute mein 80 maths ke sawal.",
+        "30 ke baad 6 second mein sirf OTP copy hota hai.",
+        "8 minute mein toh dinner bhi decide nahi hota."
+      ],
+      "caption": "Somebody on LinkedIn is proud of solving 80 equations in 8 minutes while you stared at a food app for twenty.",
+      "trigger": "decision_fatigue",
+      "target": "LinkedIn",
+      "structure": "list_collapse",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "decision fatigue thirty",
+        "linkedin hiring test",
+        "maths speed test"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFRSRWFZNGNmV2U2QkRXSHZDRXJyLXpwTjFsMWpOSmFkRk1IQS1oV2g2dWtGS2xMemRJclYtMDl4ckQxaVRLWUFrQjZwbExCWkNZeFdJR1NiUnB4Vzh1Q01rU05COVNOMXdYaXZpQ1N5UFVCVWdINTg3Vkx2UFVINGRrOEhJNlROTzJmS3ZLTlVUd0pQdEExdkxReEdETF9mMXVLOWN2b3ZXQkl5aElxZU9yMm1VR0F1Sk1oY0pCT1R0UDlqcHVsUEhLYlJzb3lJeGFhcy1zRHRzdUVRTHfSAd4BQVVfeXFMUFRUUkVhWTRjZldlNkJEV0h2Q0Vyci16cE4xbDFqTkphZEZNSEEtaFdoNnVrRktsTHpkSXJWLTA5eHJEMWlUS1lBa0I2cGxMQlpDWXhXSUdTYlJweFc4dUNNa1NOQjlTTjF3WGl2aUNTeVBVQlVnSDU4N1ZMdlBVSDRkazhISTZUTk8yZkt2S05VVHdKUHRBMXZMUXhHRExfZjF1Szljdm92V0JJeWhJcWVPcjJtVUdBdUpNaGNKQk9UdFA5anB1bFBIS2JSc295SXhhYXMtc0R0c3VFUUx3?oc=5",
+      "tweet": {
+        "setup": "Saw a hiring test asking for 80 maths questions in 8 minutes.",
+        "punch": "At 31 I cannot even pick what to order for dinner in 8 minutes."
+      },
+      "created_at": "2026-12-06",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g140",
+      "rank_score": 98,
+      "rank_verdict": "The 6-second OTP joke in slide 2 is the funniest line in the post, making the dinner-indecision ending feel like a step down.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "style": "card",
+      "style_why": "fit 3, 6 of last 26; only option"
+    }
+  ]
+}
