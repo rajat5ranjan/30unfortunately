@@ -1,0 +1,81 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Spotify layoffs: 400 jobs cut globally; is India affected?",
+      "context": "Corporate restructuring slogans sound upbeat externally while simply dumping extra work on whoever stays.",
+      "angle": "Global management calls 400 job cuts 'becoming leaner', which translates at your desk to two extra shared folders and zero raise.",
+      "landing_options": [
+        {
+          "line": "Same pay. Two extra folders on your drive.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Salary remains unchanged since 2023.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your new title is Lean Team Champion.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "One person doing three jobs with one mug.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Spotify cut 400 jobs to stay \"lean and focused.\"",
+        "New role: Your work, plus two empty desks.",
+        "Same pay. Two extra folders on your drive."
+      ],
+      "caption": "You know who inherited two empty folders this month.",
+      "trigger": "big_company_drama",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "tech layoffs",
+        "extra workload",
+        "corporate culture"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDJTbmtfZGg1c1BmVjJDX0U5V3AwYUxGeGFtbWhpTHludWZ2cldhT0RLVm0wOHZ4cGFpZFJocjRkZi1JYlRYQWJDRDUzVUdPbHE5WGlvTk9XNHdibUJvX1RvbU9QUVZmQmE2cEZpNUZKQWdUdFgwUjhRYncwbXpvTXk2OG5Jb1laa2h0c01R?oc=5",
+      "tweet": {
+        "setup": "Every company calls cutting 400 jobs becoming leaner.",
+        "punch": "It just means the same salary and two extra folders on your drive."
+      },
+      "comments": {
+        "source": "Corporate HR Digest",
+        "post": "Streamlining 400 roles globally to stay agile.",
+        "items": [
+          {
+            "user": "deepak.pm",
+            "text": "1 person doing 3 jobs, same chai"
+          },
+          {
+            "user": "sana_writes",
+            "text": "Agle hafte HR pizza party rakhegi"
+          },
+          {
+            "user": "kunal.dev",
+            "text": "Boss just shared two empty folders with me"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g144",
+      "rank_score": 106,
+      "rank_verdict": "Solid execution, though the middle slide visual is stronger than the quiet landing.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 4
+      },
+      "style": "comments",
+      "style_why": "fit 4, 2 of last 30; over card 2.5, tweet 4.1"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Spotify layoffs: 400 jobs cut globally; is India affected?",
+      "context": "Parents treat every international tech headline as an immediate threat to their child's job regardless of industry.",
+      "angle": "Mummy calls at 10 PM terrified about Spotify layoffs even though you work in a completely unrelated bank.",
+      "landing_options": [
+        {
+          "line": "\"Mummy, main bank mein kaam karta hoon.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Mummy, main gaane wali company mein nahi hoon.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Kal subah 6 baje uth ke resume bhejna.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Salary aa gayi hai, aap so jao.\"",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Raat 10 baje Mummy ka call: \"Beta, Spotify mein 400 log nikal diye.\"",
+        "\"Tumhara laptop toh chalu hai na?\"",
+        "\"Mummy, main bank mein kaam karta hoon.\""
+      ],
+      "caption": "Whose mother thinks every global layoff is at their kid's office?",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "parents calling",
+        "tech layoffs",
+        "indian mothers"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDJTbmtfZGg1c1BmVjJDX0U5V3AwYUxGeGFtbWhpTHludWZ2cldhT0RLVm0wOHZ4cGFpZFJocjRkZi1JYlRYQWJDRDUzVUdPbHE5WGlvTk9XNHdibUJvX1RvbU9QUVZmQmE2cEZpNUZKQWdUdFgwUjhRYncwbXpvTXk2OG5Jb1laa2h0c01R?oc=5",
+      "tweet": {
+        "setup": "Mom called at 10 PM worried about global tech layoffs.",
+        "punch": "I had to remind her I work in an accounting department."
+      },
+      "notify": {
+        "time": "10:14",
+        "date": "Tuesday, 17 November",
+        "items": [
+          {
+            "app": "news",
+            "title": "News Alert",
+            "text": "Music app cuts 400 jobs globally.",
+            "time": "9:50 PM"
+          },
+          {
+            "app": "family",
+            "title": "Mummy",
+            "text": "Missed call (4)"
+          },
+          {
+            "app": "messages",
+            "title": "Mummy",
+            "text": "Tum bank mein ho phir bhi ek baar HR se puch lo.",
+            "time": "10:12 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g142",
+      "rank_score": 111,
+      "rank_verdict": "Outstanding joke, though the notification rendition captures the dynamic even better than the card.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 5
+      },
+      "style": "notify",
+      "style_why": "fit 5, 0 of last 28; over card 2.5, tweet 4.0"
+    }
+  ]
+}

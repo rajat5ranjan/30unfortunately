@@ -1,0 +1,83 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
+      "context": "Parents forward big-ticket tech salary headlines to their 30-year-old kids assuming every laptop job is eligible.",
+      "angle": "To your father, building frontier AI and merging PDFs at work fall under the same computer department.",
+      "landing_options": [
+        {
+          "line": "Papa, main office mein sirf PDF merge karta hoon.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa, \"Indians can apply\" mein har koi nahi aata.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Maine aaj subah sirf teen Excel cell colour kiye hain.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unhone likha: \"Try karne mein kya jaata hai.\"",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa ne AI job bheji: ₹7.6 crore, Indians can apply.",
+        "Likha: \"Aaj shaam ko CV bhej dena.\"",
+        "Papa, main office mein sirf PDF merge karta hoon."
+      ],
+      "caption": "Every family group has one parent forwarding tech salaries at 7 AM.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "ai salary",
+        "indian parents",
+        "whatsapp forward"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlFDYlYyTjVia2h0eGNWbi1iMGVQY2VoWkllWThsUHI5U2haWVZPR1BaNkpmdFM4Y3otMHRwb0gtS1FTZkJWOG41Sk5fUmFsakJ0SHIyc3J2VnJDaktKZXhLNm9EWkh3V09Ga3VCTXRZSGljZmFqTTJFREVsdTlsenZUNEJZSlNZQVlfWS1hT196ZndXTWlBQmZsdGlKb2JyeE53b3FTTm5UMnd0MW5JRjdPelZlMEnSAb8BQVVfeXFMUHFQNGZpUjc0MEpRSzJmdnFKUEdvWmhDTDV4aEl5dVpsenV3SXJ2dUZyeDhEM2VsVEh5cTFQRWg4MWNEUTB5Q3hQeFFMbml4WVlqUDczenhoV2IwU2VjWkNkX2VRamwzUmk3TllrZEFUd0JsVk9LT0Z0dUJreWpKN3hXQUJva3diZ280emhjQWtiZnljSGFMOVpRYi14NUhlOWpsSHBmLUFzb2plbXA0ZDZFd3ZjVkVnTnpBeFo1aTA?oc=5",
+      "tweet": {
+        "setup": "Dad forwarded a Rs 7.6 crore AI job because Indians can apply.",
+        "punch": "I spent four hours today figuring out why a PDF would not rotate."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "US AI company hiring at Rs 7.6 Cr. Indians can apply.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Aaj shaam tak apply kar dena.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa main sirf Excel mein colour bharta hoon.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g143",
+      "rank_score": 106,
+      "rank_verdict": "Extremely shareable post, though relying on chat screenshot format suits it even better than text card.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 13 of last 29; over card 2.5, tweet 4.1"
+    }
+  ]
+}

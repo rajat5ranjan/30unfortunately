@@ -1,0 +1,1249 @@
+{
+  "generated_at": "20261209-113231",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "Spotify layoffs: 400 jobs cut globally; is India affected?",
+      "context": "Parents treat every international tech headline as an immediate threat to their child's job regardless of industry.",
+      "angle": "Mummy calls at 10 PM terrified about Spotify layoffs even though you work in a completely unrelated bank.",
+      "landing_options": [
+        {
+          "line": "\"Mummy, main bank mein kaam karta hoon.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Mummy, main gaane wali company mein nahi hoon.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Kal subah 6 baje uth ke resume bhejna.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Salary aa gayi hai, aap so jao.\"",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Raat 10 baje Mummy ka call: \"Beta, Spotify mein 400 log nikal diye.\"",
+        "\"Tumhara laptop toh chalu hai na?\"",
+        "\"Mummy, main bank mein kaam karta hoon.\""
+      ],
+      "caption": "Whose mother thinks every global layoff is at their kid's office?",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "parents calling",
+        "tech layoffs",
+        "indian mothers"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDJTbmtfZGg1c1BmVjJDX0U5V3AwYUxGeGFtbWhpTHludWZ2cldhT0RLVm0wOHZ4cGFpZFJocjRkZi1JYlRYQWJDRDUzVUdPbHE5WGlvTk9XNHdibUJvX1RvbU9QUVZmQmE2cEZpNUZKQWdUdFgwUjhRYncwbXpvTXk2OG5Jb1laa2h0c01R?oc=5",
+      "tweet": {
+        "setup": "Mom called at 10 PM worried about global tech layoffs.",
+        "punch": "I had to remind her I work in an accounting department."
+      },
+      "notify": {
+        "time": "10:14",
+        "date": "Tuesday, 17 November",
+        "items": [
+          {
+            "app": "news",
+            "title": "News Alert",
+            "text": "Music app cuts 400 jobs globally.",
+            "time": "9:50 PM"
+          },
+          {
+            "app": "family",
+            "title": "Mummy",
+            "text": "Missed call (4)"
+          },
+          {
+            "app": "messages",
+            "title": "Mummy",
+            "text": "Tum bank mein ho phir bhi ek baar HR se puch lo.",
+            "time": "10:12 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 111,
+      "_judge": "Outstanding joke, though the notification rendition captures the dynamic even better than the card.",
+      "_detail": {
+        "laugh": 5,
+        "share_trigger": 5,
+        "surprise": 5,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 5
+      },
+      "_penalty": 13
+    },
+    {
+      "trend": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
+      "context": "Parents forward big-ticket tech salary headlines to their 30-year-old kids assuming every laptop job is eligible.",
+      "angle": "To your father, building frontier AI and merging PDFs at work fall under the same computer department.",
+      "landing_options": [
+        {
+          "line": "Papa, main office mein sirf PDF merge karta hoon.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa, \"Indians can apply\" mein har koi nahi aata.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Maine aaj subah sirf teen Excel cell colour kiye hain.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unhone likha: \"Try karne mein kya jaata hai.\"",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa ne AI job bheji: ₹7.6 crore, Indians can apply.",
+        "Likha: \"Aaj shaam ko CV bhej dena.\"",
+        "Papa, main office mein sirf PDF merge karta hoon."
+      ],
+      "caption": "Every family group has one parent forwarding tech salaries at 7 AM.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "ai salary",
+        "indian parents",
+        "whatsapp forward"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlFDYlYyTjVia2h0eGNWbi1iMGVQY2VoWkllWThsUHI5U2haWVZPR1BaNkpmdFM4Y3otMHRwb0gtS1FTZkJWOG41Sk5fUmFsakJ0SHIyc3J2VnJDaktKZXhLNm9EWkh3V09Ga3VCTXRZSGljZmFqTTJFREVsdTlsenZUNEJZSlNZQVlfWS1hT196ZndXTWlBQmZsdGlKb2JyeE53b3FTTm5UMnd0MW5JRjdPelZlMEnSAb8BQVVfeXFMUHFQNGZpUjc0MEpRSzJmdnFKUEdvWmhDTDV4aEl5dVpsenV3SXJ2dUZyeDhEM2VsVEh5cTFQRWg4MWNEUTB5Q3hQeFFMbml4WVlqUDczenhoV2IwU2VjWkNkX2VRamwzUmk3TllrZEFUd0JsVk9LT0Z0dUJreWpKN3hXQUJva3diZ280emhjQWtiZnljSGFMOVpRYi14NUhlOWpsSHBmLUFzb2plbXA0ZDZFd3ZjVkVnTnpBeFo1aTA?oc=5",
+      "tweet": {
+        "setup": "Dad forwarded a Rs 7.6 crore AI job because Indians can apply.",
+        "punch": "I spent four hours today figuring out why a PDF would not rotate."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "US AI company hiring at Rs 7.6 Cr. Indians can apply.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Aaj shaam tak apply kar dena.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa main sirf Excel mein colour bharta hoon.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 106,
+      "_judge": "Extremely shareable post, though relying on chat screenshot format suits it even better than text card.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 4,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 5
+      },
+      "_penalty": 13
+    },
+    {
+      "trend": "Spotify layoffs: 400 jobs cut globally; is India affected?",
+      "context": "Corporate restructuring slogans sound upbeat externally while simply dumping extra work on whoever stays.",
+      "angle": "Global management calls 400 job cuts 'becoming leaner', which translates at your desk to two extra shared folders and zero raise.",
+      "landing_options": [
+        {
+          "line": "Same pay. Two extra folders on your drive.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Salary remains unchanged since 2023.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your new title is Lean Team Champion.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "One person doing three jobs with one mug.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Spotify cut 400 jobs to stay \"lean and focused.\"",
+        "New role: Your work, plus two empty desks.",
+        "Same pay. Two extra folders on your drive."
+      ],
+      "caption": "You know who inherited two empty folders this month.",
+      "trigger": "big_company_drama",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "tech layoffs",
+        "extra workload",
+        "corporate culture"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDJTbmtfZGg1c1BmVjJDX0U5V3AwYUxGeGFtbWhpTHludWZ2cldhT0RLVm0wOHZ4cGFpZFJocjRkZi1JYlRYQWJDRDUzVUdPbHE5WGlvTk9XNHdibUJvX1RvbU9QUVZmQmE2cEZpNUZKQWdUdFgwUjhRYncwbXpvTXk2OG5Jb1laa2h0c01R?oc=5",
+      "tweet": {
+        "setup": "Every company calls cutting 400 jobs becoming leaner.",
+        "punch": "It just means the same salary and two extra folders on your drive."
+      },
+      "comments": {
+        "source": "Corporate HR Digest",
+        "post": "Streamlining 400 roles globally to stay agile.",
+        "items": [
+          {
+            "user": "deepak.pm",
+            "text": "1 person doing 3 jobs, same chai"
+          },
+          {
+            "user": "sana_writes",
+            "text": "Agle hafte HR pizza party rakhegi"
+          },
+          {
+            "user": "kunal.dev",
+            "text": "Boss just shared two empty folders with me"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 106,
+      "_judge": "Solid execution, though the middle slide visual is stronger than the quiet landing.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Co-Founder Suggests New Blinkit Feature To Make Office Purchases Easier; CEO Albinder Dhindsa Responds",
+      "context": "As quick-commerce opens corporate accounts, HR immediately polices anyone who sneaks coffee onto the stationery budget.",
+      "angle": "One day after 10-minute office ordering goes live, HR sends a panicked voice note asking who put ₹400 iced coffee under markers.",
+      "landing_options": [
+        {
+          "line": "\"Monday se har biscuit pe manager CC hoga.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Company account se personal dahi mat mangwao.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Samosa bill pe client meeting mat likho.\"",
+          "mechanism": "callback"
+        },
+        {
+          "line": "\"Biscuit bhi ab approval mail ke baad aayega.\"",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "Office Blinkit aate hi HR ka voice note aaya.",
+        "\"Marker bol ke ₹400 ki iced coffee kisne li?\"",
+        "\"Monday se har biscuit pe manager CC hoga.\""
+      ],
+      "caption": "Somebody in your office already tried putting iced coffee on the company card.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "voice_note",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "hr rules",
+        "office coffee",
+        "company expenses"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVVoMUZDZUczanhPQ3NKclk5M2YxTlN5OExSN09mc1RpN3J1MGhTYXRTWDBjQVJseFA5cVRXVFVqMi1fblpwWDNfMEM5RTlKWEdYUWJnMVBxSFB2TXM3dFQtZXdIMXNZQi1FLWJHRkRabnJkMFdHWTk1OGZaQWwtV214TVZvZ0NaSHFPRDN1dGdpR0JzeUNnUnpNLVRjQ2lRZ3JRSHRuby1veWZsM2NlQlpCNEhIU0NwQjNScFJtNkVVVXg2VDVLTmk3cWNqT240VHVIU2doU1IyYjZpOThZTFNNY9IB6AFBVV95cUxQZG9IOExXbGNGcWxfS0NwbjNvSE5FazUzaVcxdmc0QlhXQVlhS21wYlhjZXMzaVRtbWZ3T0xMUElaWVdqekFueUZqaVliYW1lU190WE55OUN4dUI5Q3R1UE1wM3Vhaldmdm0yV0ZUdVVxMDAtUjdHR0dyWDhQRXJWY0tuUV9NMzhteWkxWUFYN3ZnbGZSa1NsNkQ2a1pfSEtuMExmaE15aTdoWFZmU3pRa0w5bUxWUWNoQm9UVWhJR0tuamdUdXByMWkzbDJaWnczMS1zXzk4aDIzZkc1WTNSaTNaU1NlaUtl?oc=5",
+      "tweet": {
+        "setup": "My office enabled 10-minute grocery delivery for stationery.",
+        "punch": "HR sent a voice note within an hour asking who ordered iced coffee."
+      },
+      "chat": {
+        "title": "Team Operations - Official",
+        "messages": [
+          {
+            "from": "HR - Priya",
+            "text": "0:48",
+            "kind": "voice"
+          },
+          {
+            "from": "HR - Priya",
+            "text": "Office delivery account is ONLY for markers and pens.",
+            "kind": "text"
+          },
+          {
+            "from": "HR - Priya",
+            "text": "Whoever ordered Rs 400 iced coffee, please refund.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "It was for team morale.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 102,
+      "_judge": "Relies heavily on quoted dialogue from HR instead of maintaining the deadpan second-person narrative voice.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Spotify layoffs: 400 jobs cut globally; is India affected?",
+      "context": "Salaried 30-year-olds read global layoff headlines with constant low-grade anxiety even while interviewing for new jobs.",
+      "angle": "In an interview right after reading layoff news, you give HR the rehearsed 'growth' answer when all you really want is no surprise townhalls.",
+      "landing_options": [
+        {
+          "line": "Asli jawab: \"Bas achanak townhall mat rakhna.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Asli jawab: \"Bas India office band na ho.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"EMI time pe nikal jaaye, yahi passion hai.\"",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Dil mein bas ek sawaal tha: India safe hai na.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Spotify layoff news padh ke interview diya.",
+        "HR: \"Why join us?\" Maine bola: \"Growth.\"",
+        "Asli jawab: \"Bas achanak townhall mat rakhna.\""
+      ],
+      "caption": "Send this to whoever has three job tabs open right now.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "interview",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "job interview",
+        "spotify layoffs",
+        "tech hiring"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDJTbmtfZGg1c1BmVjJDX0U5V3AwYUxGeGFtbWhpTHludWZ2cldhT0RLVm0wOHZ4cGFpZFJocjRkZi1JYlRYQWJDRDUzVUdPbHE5WGlvTk9XNHdibUJvX1RvbU9QUVZmQmE2cEZpNUZKQWdUdFgwUjhRYncwbXpvTXk2OG5Jb1laa2h0c01R?oc=5",
+      "tweet": {
+        "setup": "Read about global tech layoffs right before my interview.",
+        "punch": "HR asked why I want the job. I said growth. I meant no surprise townhalls."
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 98,
+      "_judge": "Breaks the non-negotiable voice rule by switching to first-person narrative ('Maine bola').",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Tax on US Stocks in India (2027): Capital Gains, Dividends, TCS, Schedule FA",
+      "context": "Easy investing apps let 30-year-olds buy small slices of US stocks without warning them about complex foreign asset tax filings.",
+      "angle": "Buying ₹5,000 of a US stock takes two clicks on an app, and then your CA tells you his filing fee exceeds your profit.",
+      "landing_options": [
+        {
+          "line": "\"Profit se zyada mera filing fee hoga.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Agle saal se sirf FD kar lena.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Abhi bech do, main kuch nahi dekhna chahta.\"",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "\"Sir, yeh tax do guna mehenga padega.\"",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "2 click mein ₹5,000 ka US stock liya. CA ka call aaya.",
+        "\"Dividend, TCS aur Schedule FA bharna hai.\"",
+        "\"Profit se zyada mera filing fee hoga.\""
+      ],
+      "caption": "Send this to the friend who bought one US share to feel global.",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "phone_call",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "us stocks",
+        "schedule fa",
+        "tax filing"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWU9FQ25sUW1GUWhtdF8wcU9MWFhSdnVvOHVOVFl1QUNwaEhZMXN3VFJJRWdzVHpCN092bVd6dG0tZXNyRlBBVk5URTlJUXRlVGZubS1DMVVRNThpQ3dMbUZKVE9zUHBGZWxCTUhZcllMR2twZjUzX3hxYTY4WTY3V25oWk0xdVJhejJZbXR6R2sxYUhKNDJZWG5KSHA?oc=5",
+      "tweet": {
+        "setup": "Bought 0.2 shares of a US tech stock so I could feel global.",
+        "punch": "My CA looked at Schedule FA and said his fee is double my profit."
+      },
+      "chat": {
+        "title": "CA Sharma Ji",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Sir 5000 ka US stock liya tha, ITR easy hai na?",
+            "kind": "text"
+          },
+          {
+            "from": "CA Sharma Ji",
+            "text": "Capital gains, dividend, TCS, Schedule FA lagega.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Profit toh 400 rupaye hai.",
+            "kind": "text"
+          },
+          {
+            "from": "CA Sharma Ji",
+            "text": "Mera filing fee usse zyada hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 97,
+      "_judge": "Heavy on local tax jargon (Schedule FA, TCS) which limits universal travel outside India.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 4
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Zepto’s pivot to premium before IPO push",
+      "context": "Platforms rebrand routine surcharges as premium convenience for time-poor salaried buyers.",
+      "angle": "Complaining to app support about four extra fees only gets you congratulated on being a premium customer.",
+      "landing_options": [
+        {
+          "line": "Congratulations, you are now a Premium user.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Please rate this chat five stars.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "The convenience fee is for our convenience.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Your feedback has been noted with zero refund.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "You asked support why the app added four fees.",
+        "Bot: \"Cart fee. Rain fee. Speed fee. Care fee.\"",
+        "Congratulations, you are now a Premium user."
+      ],
+      "caption": "Send this to the friend who actually pays for priority delivery.",
+      "trigger": "money",
+      "target": "platform",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "customer support",
+        "platform fee",
+        "delivery app"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmpQVWY1UnhqcU1xT0VyQlNjZkttSnB6WUV3a3VKRGVHRjY2b0pPZms2aWptY09iNFZJMFJLNl9UMnIxalMwQVpsbG1pMl9iTHN0Q2ZnTWtkU2dQc1NDai1tckd0cDFyUG5adHBXejQtOG84SkUyWkplcjZPamhiMGVPaUo?oc=5",
+      "tweet": {
+        "setup": "Asked delivery app support why my order has four new fees.",
+        "punch": "They apologized and upgraded me to Premium."
+      },
+      "chat": {
+        "title": "QuickCart Support",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Why are there 4 extra fees on milk?",
+            "kind": "text"
+          },
+          {
+            "from": "Support Bot",
+            "text": "Care fee, speed fee, weather fee, cart fee.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Where is the normal price?",
+            "kind": "text"
+          },
+          {
+            "from": "Support Bot",
+            "text": "Upgraded you to Premium! Rate us 5 stars.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 96,
+      "_judge": "The chatbot escalation is funny, but the final punchline lands slightly soft compared to the bot's fee listing.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Zepto’s pivot to premium before IPO push",
+      "context": "30-somethings living with flatmates still order late-night junk food while apps chase luxury branding.",
+      "angle": "Calling a 10-minute delivery app premium just means the same chips packet arrives in a darker colour theme.",
+      "landing_options": [
+        {
+          "line": "Premium matlab wahi chips, bas app ka colour kala.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Raat ke 11 baje ice cream ab VIP ban gayi hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Bhai main toh sirf namkeen mangwa raha tha.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ab late fee bhi luxury category mein aayegi.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Group pe news aayi: delivery app ab premium hoga.",
+        "Rahul: \"Matlab ab fresh sabzi aayegi?\"",
+        "Premium matlab wahi chips, bas app ka colour kala."
+      ],
+      "caption": "Who is still ordering one chocolate bar at 11:30 PM?",
+      "trigger": "friends",
+      "target": "app",
+      "structure": "group_chat",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "late night",
+        "delivery app",
+        "flatmates india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmpQVWY1UnhqcU1xT0VyQlNjZkttSnB6WUV3a3VKRGVHRjY2b0pPZms2aWptY09iNFZJMFJLNl9UMnIxalMwQVpsbG1pMl9iTHN0Q2ZnTWtkU2dQc1NDai1tckd0cDFyUG5adHBXejQtOG84SkUyWkplcjZPamhiMGVPaUo?oc=5",
+      "tweet": {
+        "setup": "Every Indian app eventually announces a pivot to premium.",
+        "punch": "It is the same chips packet, just with a black background."
+      },
+      "chat": {
+        "title": "Flat 402 Boys",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Bhai delivery app ab premium hone wala hai",
+            "kind": "text"
+          },
+          {
+            "from": "Aman",
+            "text": "Sahi hai, ab imported cheese aayega?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Wahi chips aayenge, bas app ka theme kala hoga",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 96,
+      "_judge": "Framed as a story about Rahul rather than directly targeting the reader in second person.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
+      "context": "Any viral salary figure quickly becomes ammunition in Indian family comparison conversations.",
+      "angle": "Before the evening tea cools down, an aunty has already claimed her son turned down a similar crore-rupee offer.",
+      "landing_options": [
+        {
+          "line": "Chai khatam hone tak Rohan ne mana kar diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Rohan abhi balcony mein EMI calculate kar raha hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Aunty ke hisaab se America thoda door tha.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Agli shaadi tak yeh package double ho jayega.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Shukla Aunty ne ₹7.6 crore AI job padh li.",
+        "Boli: \"Humaare Rohan ko bhi aaya tha call.\"",
+        "Chai khatam hone tak Rohan ne mana kar diya."
+      ],
+      "caption": "Whose aunty is this?",
+      "trigger": "money",
+      "target": "aunty",
+      "structure": "two_aunties",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "indian aunties",
+        "family comparison",
+        "ai jobs"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlFDYlYyTjVia2h0eGNWbi1iMGVQY2VoWkllWThsUHI5U2haWVZPR1BaNkpmdFM4Y3otMHRwb0gtS1FTZkJWOG41Sk5fUmFsakJ0SHIyc3J2VnJDaktKZXhLNm9EWkh3V09Ga3VCTXRZSGljZmFqTTJFREVsdTlsenZUNEJZSlNZQVlfWS1hT196ZndXTWlBQmZsdGlKb2JyeE53b3FTTm5UMnd0MW5JRjdPelZlMEnSAb8BQVVfeXFMUHFQNGZpUjc0MEpRSzJmdnFKUEdvWmhDTDV4aEl5dVpsenV3SXJ2dUZyeDhEM2VsVEh5cTFQRWg4MWNEUTB5Q3hQeFFMbml4WVlqUDczenhoV2IwU2VjWkNkX2VRamwzUmk3TllrZEFUd0JsVk9LT0Z0dUJreWpKN3hXQUJva3diZ280emhjQWtiZnljSGFMOVpRYi14NUhlOWpsSHBmLUFzb2plbXA0ZDZFd3ZjVkVnTnpBeFo1aTA?oc=5",
+      "tweet": {
+        "setup": "Aunty read about a Rs 7.6 crore AI salary in the paper this morning.",
+        "punch": "By evening her son had apparently turned down two of them."
+      },
+      "comments": {
+        "source": "Tech Career India",
+        "post": "US AI lab paying Rs 7.6 Cr. Indians can apply.",
+        "items": [
+          {
+            "user": "ankit_dev",
+            "text": "HTML aur Excel experience chalega?"
+          },
+          {
+            "user": "neha.qa",
+            "text": "Papa ne subah hi family group mein bheja"
+          },
+          {
+            "user": "rohan_29",
+            "text": "90 days notice period accept karoge?"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 93,
+      "_judge": "Written entirely in third person about external characters, ignoring the required 'you' perspective.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 4,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Zepto’s pivot to premium before IPO push",
+      "context": "Urban 30-year-olds got hooked on 10-minute free delivery and now face layered fees on everyday groceries.",
+      "angle": "What started as free cash for late-night snacks is now five separate charges on a bunch of coriander.",
+      "landing_options": [
+        {
+          "line": "Sabzi sasti hai. Baaki IPO ki tayyari hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Delivery free thi, bas aane ka kiraya laga hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ab aadat lag chuki hai, ab bill aayega.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Dhaniya ke saath company ka dream bhi pack hua hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Zepto pe 2022 mein sab free tha. Ab aadat lag chuki hai.",
+        "Dhaniya ₹30. Handling, rain, surge alag.",
+        "Sabzi sasti hai. Baaki IPO ki tayyari hai."
+      ],
+      "caption": "Somebody you know pays double in app fees for a single packet of chips.",
+      "trigger": "upi",
+      "target": "app",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "grocery delivery",
+        "handling fee",
+        "zepto charges"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmpQVWY1UnhqcU1xT0VyQlNjZkttSnB6WUV3a3VKRGVHRjY2b0pPZms2aWptY09iNFZJMFJLNl9UMnIxalMwQVpsbG1pMl9iTHN0Q2ZnTWtkU2dQc1NDai1tckd0cDFyUG5adHBXejQtOG84SkUyWkplcjZPamhiMGVPaUo?oc=5",
+      "tweet": {
+        "setup": "Delivery apps gave free cash in 2022 so we would forget how to walk.",
+        "punch": "Now the coriander is cheap and the rest of the bill is their IPO."
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 89,
+      "_judge": "Fails second-person perspective rule by making a general observation rather than addressing the reader directly.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
+      "context": "Most urban 30-year-olds interact with billion-dollar AI labs only to survive mundane corporate tasks.",
+      "angle": "Global labs pay crores to invent artificial intelligence while local offices pay a fraction to ask that same bot for Friday leave.",
+      "landing_options": [
+        {
+          "line": "Both of you use it to write leave mails.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Your manager still asks why the font changed.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Both teams sit in the same Friday townhall.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Same laptop. Very different folders.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Anthropic pays ₹7.6 crore to invent new AI.",
+        "Your office pays for \"quick Friday updates.\"",
+        "Both of you use it to write leave mails."
+      ],
+      "caption": "You know the exact colleague using AI for their Friday excuse.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "anthropic salary",
+        "corporate job",
+        "ai tools"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlFDYlYyTjVia2h0eGNWbi1iMGVQY2VoWkllWThsUHI5U2haWVZPR1BaNkpmdFM4Y3otMHRwb0gtS1FTZkJWOG41Sk5fUmFsakJ0SHIyc3J2VnJDaktKZXhLNm9EWkh3V09Ga3VCTXRZSGljZmFqTTJFREVsdTlsenZUNEJZSlNZQVlfWS1hT196ZndXTWlBQmZsdGlKb2JyeE53b3FTTm5UMnd0MW5JRjdPelZlMEnSAb8BQVVfeXFMUHFQNGZpUjc0MEpRSzJmdnFKUEdvWmhDTDV4aEl5dVpsenV3SXJ2dUZyeDhEM2VsVEh5cTFQRWg4MWNEUTB5Q3hQeFFMbml4WVlqUDczenhoV2IwU2VjWkNkX2VRamwzUmk3TllrZEFUd0JsVk9LT0Z0dUJreWpKN3hXQUJva3diZ280emhjQWtiZnljSGFMOVpRYi14NUhlOWpsSHBmLUFzb2plbXA0ZDZFd3ZjVkVnTnpBeFo1aTA?oc=5",
+      "tweet": {
+        "setup": "Some engineers are getting Rs 7.6 crore to build superintelligence.",
+        "punch": "I am using their chatbot to sound polite on a Friday evening."
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 85,
+      "_judge": "The observation is accurate and relatable, but the punchline is predictable from the setup.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 11
+    },
+    {
+      "trend": "Tax on US Stocks in India (2027): Capital Gains, Dividends, TCS, Schedule FA",
+      "context": "Trading platforms market frictionless global investing while hiding compliance paperwork in the fine print.",
+      "angle": "Investing apps advertise owning US stocks in two taps and omit the twelve pages of tax forms waiting in July.",
+      "landing_options": [
+        {
+          "line": "Enjoy 12 tax pages for half a share.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Press accept to meet an accountant in July.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "We only show the green button.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your dad's fixed deposit sends its regards.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "The app said: \"Buy US stocks in two taps.\"",
+        "Fine print: Dividend tax. TCS. Schedule FA.",
+        "Enjoy 12 tax pages for half a share."
+      ],
+      "caption": "Half a tech stock and twelve pages of paperwork.",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "terms_and_conditions",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "capital gains",
+        "investing app",
+        "dividend tax"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWU9FQ25sUW1GUWhtdF8wcU9MWFhSdnVvOHVOVFl1QUNwaEhZMXN3VFJJRWdzVHpCN092bVd6dG0tZXNyRlBBVk5URTlJUXRlVGZubS1DMVVRNThpQ3dMbUZKVE9zUHBGZWxCTUhZcllMR2twZjUzX3hxYTY4WTY3V25oWk0xdVJhejJZbXR6R2sxYUhKNDJZWG5KSHA?oc=5",
+      "tweet": {
+        "setup": "The investing app promised US stocks in two taps.",
+        "punch": "It forgot the 12-page tax return for owning half a share."
+      },
+      "comments": {
+        "source": "Desi Wealth App",
+        "post": "Buy US stocks from India in 2 taps! Start with Rs 500.",
+        "items": [
+          {
+            "user": "varun_93",
+            "text": "2 taps to buy, 2 weeks with CA in July"
+          },
+          {
+            "user": "megha.invests",
+            "text": "Schedule FA kaun bharega bhai"
+          },
+          {
+            "user": "arjun_b",
+            "text": "Rs 500 ke share pe Rs 2000 ki CA fees"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 85,
+      "_judge": "Relies heavily on Indian tax compliance knowledge to land the central premise.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Co-Founder Suggests New Blinkit Feature To Make Office Purchases Easier; CEO Albinder Dhindsa Responds",
+      "context": "Startups optimise 10-minute office procurement while corporate finance portals still take six weeks to clear a small cab claim.",
+      "angle": "A company can summon samosas and markers in 10 minutes, yet your own ₹600 travel bill waits 45 days for three signatures.",
+      "landing_options": [
+        {
+          "line": "Snacks 10 minute mein. Reimbursement agle mahine.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Delivery ladka finance team se tez nikla.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Pen 10 minute mein desk pe. Leave approval agle saal.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Accounts team abhi bhi toll parchi maang rahi hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Blinkit office ka saaman 10 minute mein layega.",
+        "₹600 ka cab bill abhi bhi 3 sign ke liye ruka hai.",
+        "Snacks 10 minute mein. Reimbursement agle mahine."
+      ],
+      "caption": "Forward this to whoever still has a cab bill pending from March.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "office snacks",
+        "cab reimbursement",
+        "blinkit delivery"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVVoMUZDZUczanhPQ3NKclk5M2YxTlN5OExSN09mc1RpN3J1MGhTYXRTWDBjQVJseFA5cVRXVFVqMi1fblpwWDNfMEM5RTlKWEdYUWJnMVBxSFB2TXM3dFQtZXdIMXNZQi1FLWJHRkRabnJkMFdHWTk1OGZaQWwtV214TVZvZ0NaSHFPRDN1dGdpR0JzeUNnUnpNLVRjQ2lRZ3JRSHRuby1veWZsM2NlQlpCNEhIU0NwQjNScFJtNkVVVXg2VDVLTmk3cWNqT240VHVIU2doU1IyYjZpOThZTFNNY9IB6AFBVV95cUxQZG9IOExXbGNGcWxfS0NwbjNvSE5FazUzaVcxdmc0QlhXQVlhS21wYlhjZXMzaVRtbWZ3T0xMUElaWVdqekFueUZqaVliYW1lU190WE55OUN4dUI5Q3R1UE1wM3Vhaldmdm0yV0ZUdVVxMDAtUjdHR0dyWDhQRXJWY0tuUV9NMzhteWkxWUFYN3ZnbGZSa1NsNkQ2a1pfSEtuMExmaE15aTdoWFZmU3pRa0w5bUxWUWNoQm9UVWhJR0tuamdUdXByMWkzbDJaWnczMS1zXzk4aDIzZkc1WTNSaTNaU1NlaUtl?oc=5",
+      "tweet": {
+        "setup": "Offices can now get stationery and snacks delivered in 10 minutes.",
+        "punch": "My Rs 600 cab reimbursement still needs 45 days and three approvals."
+      },
+      "notify": {
+        "time": "4:15",
+        "date": "Thursday, 12 November",
+        "items": [
+          {
+            "app": "delivery",
+            "title": "Office Order",
+            "text": "Markers delivered in 9 minutes.",
+            "time": "2:10 PM"
+          },
+          {
+            "app": "work",
+            "title": "Expense App",
+            "text": "Cab claim pending Manager approval.",
+            "time": "Day 21"
+          },
+          {
+            "app": "mail",
+            "title": "Finance Desk",
+            "text": "Attach hard copy bill for Rs 600 claim.",
+            "time": "Day 44"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 83,
+      "_judge": "The landing simply summarizes the setup comparison rather than delivering a surprising final turn.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 5
+      },
+      "_penalty": 11
+    },
+    {
+      "trend": "Co-Founder Suggests New Blinkit Feature To Make Office Purchases Easier; CEO Albinder Dhindsa Responds",
+      "context": "Startups celebrate rapid supply delivery while ignoring everyday workplace irritations nobody fixes for months.",
+      "angle": "Tech founders can deliver office pens in 10 minutes, yet nobody can fix the squeaky chair, the jammed printer, or the AC stuck at 26.",
+      "landing_options": [
+        {
+          "line": "We just wanted the AC below 26.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "The fridge still holds a tiffin from May.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Nobody has built an app for the office chair.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Still waiting six months for a working mouse.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Blinkit built 10-minute delivery for office supplies.",
+        "Chairs squeak. Coffee is water. Printer eats paper.",
+        "We just wanted the AC below 26."
+      ],
+      "caption": "You and your entire floor are freezing or sweating at 26 degrees.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "list_collapse",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "office printer",
+        "workplace life",
+        "blinkit office"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVVoMUZDZUczanhPQ3NKclk5M2YxTlN5OExSN09mc1RpN3J1MGhTYXRTWDBjQVJseFA5cVRXVFVqMi1fblpwWDNfMEM5RTlKWEdYUWJnMVBxSFB2TXM3dFQtZXdIMXNZQi1FLWJHRkRabnJkMFdHWTk1OGZaQWwtV214TVZvZ0NaSHFPRDN1dGdpR0JzeUNnUnpNLVRjQ2lRZ3JRSHRuby1veWZsM2NlQlpCNEhIU0NwQjNScFJtNkVVVXg2VDVLTmk3cWNqT240VHVIU2doU1IyYjZpOThZTFNNY9IB6AFBVV95cUxQZG9IOExXbGNGcWxfS0NwbjNvSE5FazUzaVcxdmc0QlhXQVlhS21wYlhjZXMzaVRtbWZ3T0xMUElaWVdqekFueUZqaVliYW1lU190WE55OUN4dUI5Q3R1UE1wM3Vhaldmdm0yV0ZUdVVxMDAtUjdHR0dyWDhQRXJWY0tuUV9NMzhteWkxWUFYN3ZnbGZSa1NsNkQ2a1pfSEtuMExmaE15aTdoWFZmU3pRa0w5bUxWUWNoQm9UVWhJR0tuamdUdXByMWkzbDJaWnczMS1zXzk4aDIzZkc1WTNSaTNaU1NlaUtl?oc=5",
+      "tweet": {
+        "setup": "Startups are building 10-minute delivery for office supplies.",
+        "punch": "Our printer has been jammed since March and the AC sits at 26."
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 78,
+      "_judge": "Violates the core voice rule by using 'we' in the final landing line.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 5,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "Tax on US Stocks in India (2027): Capital Gains, Dividends, TCS, Schedule FA",
+      "context": "Retail investors in their 30s treat tiny international portfolios like hedge funds until tax season hits.",
+      "angle": "Your friend put ₹10,000 into US tech stocks to feel like an investor and ended up spending his Sunday reading tax circulars.",
+      "landing_options": [
+        {
+          "line": "Investor nikle the, tax clerk ban gaye.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Profit chillar mein. Sunday barbaad.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ab dost ko TCS samjha raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Aaj bhi red dekh ke app 14 baar khola.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Dost ne ₹10,000 ke US stocks liye. Sunday gayab hai.",
+        "Group pe bola: \"Schedule FA aur TCS padh raha hoon.\"",
+        "Investor nikle the, tax clerk ban gaye."
+      ],
+      "caption": "Every friend group has one guy reading tax circulars on Sunday.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "fractional shares",
+        "indian investors",
+        "tax rules"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWU9FQ25sUW1GUWhtdF8wcU9MWFhSdnVvOHVOVFl1QUNwaEhZMXN3VFJJRWdzVHpCN092bVd6dG0tZXNyRlBBVk5URTlJUXRlVGZubS1DMVVRNThpQ3dMbUZKVE9zUHBGZWxCTUhZcllMR2twZjUzX3hxYTY4WTY3V25oWk0xdVJhejJZbXR6R2sxYUhKNDJZWG5KSHA?oc=5",
+      "tweet": {
+        "setup": "My friend bought US stocks to look like a serious global investor.",
+        "punch": "He spent all Sunday reading Schedule FA tax rules for a tiny dividend."
+      },
+      "chat": {
+        "title": "College Boys 2016",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Match dekhne aa raha hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Nahi bhai, US dividend aur Schedule FA samajh raha hoon",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Kitna lagaya hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "10 hazaar. Par global portfolio hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 71,
+      "_judge": "The landing acts as an explanatory commentary on the joke rather than a punchline with a surprising twist.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 6
+    }
+  ],
+  "rejected": []
+}

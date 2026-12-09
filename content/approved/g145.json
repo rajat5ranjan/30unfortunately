@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Co-Founder Suggests New Blinkit Feature To Make Office Purchases Easier; CEO Albinder Dhindsa Responds",
+      "context": "As quick-commerce opens corporate accounts, HR immediately polices anyone who sneaks coffee onto the stationery budget.",
+      "angle": "One day after 10-minute office ordering goes live, HR sends a panicked voice note asking who put ₹400 iced coffee under markers.",
+      "landing_options": [
+        {
+          "line": "\"Monday se har biscuit pe manager CC hoga.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Company account se personal dahi mat mangwao.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Samosa bill pe client meeting mat likho.\"",
+          "mechanism": "callback"
+        },
+        {
+          "line": "\"Biscuit bhi ab approval mail ke baad aayega.\"",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "Office Blinkit aate hi HR ka voice note aaya.",
+        "\"Marker bol ke ₹400 ki iced coffee kisne li?\"",
+        "\"Monday se har biscuit pe manager CC hoga.\""
+      ],
+      "caption": "Somebody in your office already tried putting iced coffee on the company card.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "voice_note",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "hr rules",
+        "office coffee",
+        "company expenses"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVVoMUZDZUczanhPQ3NKclk5M2YxTlN5OExSN09mc1RpN3J1MGhTYXRTWDBjQVJseFA5cVRXVFVqMi1fblpwWDNfMEM5RTlKWEdYUWJnMVBxSFB2TXM3dFQtZXdIMXNZQi1FLWJHRkRabnJkMFdHWTk1OGZaQWwtV214TVZvZ0NaSHFPRDN1dGdpR0JzeUNnUnpNLVRjQ2lRZ3JRSHRuby1veWZsM2NlQlpCNEhIU0NwQjNScFJtNkVVVXg2VDVLTmk3cWNqT240VHVIU2doU1IyYjZpOThZTFNNY9IB6AFBVV95cUxQZG9IOExXbGNGcWxfS0NwbjNvSE5FazUzaVcxdmc0QlhXQVlhS21wYlhjZXMzaVRtbWZ3T0xMUElaWVdqekFueUZqaVliYW1lU190WE55OUN4dUI5Q3R1UE1wM3Vhaldmdm0yV0ZUdVVxMDAtUjdHR0dyWDhQRXJWY0tuUV9NMzhteWkxWUFYN3ZnbGZSa1NsNkQ2a1pfSEtuMExmaE15aTdoWFZmU3pRa0w5bUxWUWNoQm9UVWhJR0tuamdUdXByMWkzbDJaWnczMS1zXzk4aDIzZkc1WTNSaTNaU1NlaUtl?oc=5",
+      "tweet": {
+        "setup": "My office enabled 10-minute grocery delivery for stationery.",
+        "punch": "HR sent a voice note within an hour asking who ordered iced coffee."
+      },
+      "chat": {
+        "title": "Team Operations - Official",
+        "messages": [
+          {
+            "from": "HR - Priya",
+            "text": "0:48",
+            "kind": "voice"
+          },
+          {
+            "from": "HR - Priya",
+            "text": "Office delivery account is ONLY for markers and pens.",
+            "kind": "text"
+          },
+          {
+            "from": "HR - Priya",
+            "text": "Whoever ordered Rs 400 iced coffee, please refund.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "It was for team morale.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-09",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g145",
+      "rank_score": 102,
+      "rank_verdict": "Relies heavily on quoted dialogue from HR instead of maintaining the deadpan second-person narrative voice.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "tweet",
+      "style_why": "fit 3, 5 of last 30; over card 2.5, chat 3.1"
+    }
+  ]
+}
