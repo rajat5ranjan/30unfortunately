@@ -452,6 +452,29 @@ def alt_text_for(row, text: str, n: int, total: int) -> str:
     return alt[:990]
 
 
+def recent_feed(token: str, ig_id: str) -> Dict[str, Dict[str, Any]]:
+    """The account's latest posts, keyed by caption — a caption is unique per
+    post, which makes it the join. Raises rather than answer "absent" when the
+    API returns an empty page for an account that has posts: an empty reply is
+    the API failing, and "absent" is the answer that double-posts."""
+    data = get("%s/media" % ig_id, token, fields="id,caption,permalink",
+               limit=25).get("data") or []
+    if not data:
+        me = get(ig_id, token, fields="media_count")
+        if int(me.get("media_count") or 0) > 0:
+            raise GraphError(
+                "the feed came back empty for an account with %s posts, so "
+                "what is already live cannot be determined" % me.get("media_count"))
+    return dict(((m.get("caption") or "").strip(), m) for m in data)
+
+
+def on_feed(feed: Dict[str, Dict[str, Any]], row) -> Optional[Dict[str, Any]]:
+    # either shape: a row parked just before the fixed tag shipped was sent
+    # without it
+    return (feed.get(full_caption(row).strip())
+            or feed.get(full_caption(row, brand=False).strip()))
+
+
 def reconcile(conn, token: str, ig_id: str) -> None:
     """Settle posts left mid-publish, before anything new goes out.
 
@@ -467,27 +490,16 @@ def reconcile(conn, token: str, ig_id: str) -> None:
     stuck = store.in_flight(conn)
     if not stuck:
         return
-    recent = get("%s/media" % ig_id, token, fields="id,caption,permalink", limit=25)
-    data = recent.get("data") or []
-
     # The docstring has always promised three outcomes and the code only had
-    # two. An empty page is the missing one: the account has posts, so an empty
-    # reply is the API failing to answer, not the feed being empty — and
+    # two. An empty page is the missing one, and recent_feed raises on it:
     # treating it as "never published" requeues a post that is already live.
-    if not data:
-        me = get(ig_id, token, fields="media_count")
-        if int(me.get("media_count") or 0) > 0:
-            raise GraphError(
-                "the feed came back empty for an account with %s posts, so "
-                "whether %s published cannot be determined. Leaving it parked."
-                % (me.get("media_count"), ", ".join(r["id"] for r in stuck)))
-
-    feed = dict(((m.get("caption") or "").strip(), m) for m in data)
+    try:
+        feed = recent_feed(token, ig_id)
+    except GraphError as e:
+        raise GraphError("%s — leaving %s parked"
+                         % (e, ", ".join(r["id"] for r in stuck)))
     for row in stuck:
-        # either shape: a row parked just before the fixed tag shipped was
-        # sent without it
-        hit = (feed.get(full_caption(row).strip())
-               or feed.get(full_caption(row, brand=False).strip()))
+        hit = on_feed(feed, row)
         if hit:
             store.mark_published(conn, row["id"], hit["id"], hit.get("permalink"))
             print("reconciled: %s did publish -> %s"
@@ -708,6 +720,21 @@ def cmd_next(args: argparse.Namespace) -> int:
                "Not publishing; it stays queued for the next poll." % row["id"])
         sys.exit("reel asset is not on the release yet — not publishing")
     store.set_format(conn, row["id"], fmt)
+
+    # The last word on "is this already out?" is the feed, not posts.db.
+    # From 1 to 10 Dec 2026 nine reels went out twice: a run published, its
+    # state commit failed, and the next run read a posts.db that never heard
+    # of it. posts.db travels by git and git can fail; the feed cannot lie.
+    # Cannot tell -> stop, the same rule reconcile follows.
+    try:
+        live = on_feed(recent_feed(token, ig_id), row)
+    except GraphError as e:
+        sys.exit("not publishing %s: %s" % (row["id"], e))
+    if live:
+        store.mark_published(conn, row["id"], live["id"], live.get("permalink"))
+        print("%s is already on the feed (%s) — recorded it, posted nothing"
+              % (row["id"], live.get("permalink") or live["id"]))
+        return 0
 
     try:
         if fmt == "reel":

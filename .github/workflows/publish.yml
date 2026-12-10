@@ -15,7 +15,8 @@ name: publish
 #   wait     takes any run that arrives up to 5.5h before an unused window and
 #            sleeps until it opens. It holds no lock and writes nothing, so a
 #            sleeping waiter never blocks generate, approve or Post now.
-#   publish  checks out afresh after the wait and asks `due` again under the
+#   publish  checks out main afresh after the wait (ref: main — the default is
+#            the commit the run was triggered at) and asks `due` again under the
 #            shared state lock, so two waiters that wake together publish once.
 #
 # And more wake-ups than the cron alone gives: publish also starts whenever
@@ -51,7 +52,14 @@ jobs:
     outputs:
       go: ${{ steps.wait.outputs.go }}
     steps:
+      # ref: main on both checkouts. Without it checkout takes the commit the
+      # run was TRIGGERED at, and a run can sit queued and asleep for hours:
+      # from 1 to 10 Dec 2026 publish jobs read a posts.db up to 3.5h old,
+      # their state push conflicted and failed, and the next waiter posted the
+      # same reel again. Nine reels went out twice.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -80,6 +88,8 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:

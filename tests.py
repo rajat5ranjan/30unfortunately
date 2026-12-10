@@ -329,6 +329,73 @@ class Reconcile(unittest.TestCase):
         self.assertEqual(c["requeued"], ["g001"])
 
 
+class NoDoublePost(unittest.TestCase):
+    """1-10 Dec 2026: nine reels went out twice. A run published, its state
+    push failed, and the next run read a posts.db that had never heard of the
+    post. The feed is checked right before posting, whatever posts.db says."""
+
+    ROW = {"id": "g140", "caption": "cap-g140", "keywords": None,
+           "slides": json.dumps(["a", "b"])}
+
+    def run_next(self, feed_data, media_count=9):
+        calls = {"posted": [], "published": []}
+        stubs = {
+            (store, "connect"): lambda write=False: object(),
+            (store, "next_queued"): lambda conn, pid=None: self.ROW,
+            (store, "in_flight"): lambda conn: [],
+            (store, "format_for"): lambda conn, now: "reel",
+            (store, "set_format"): lambda conn, pid, fmt: None,
+            (store, "mark_published"): lambda c, i, m, p: calls["published"].append((i, m)),
+            (store, "mark_publishing"): lambda c, i, m: None,
+            (publish.notify, "fetch_commands"): lambda: [],
+            (publish.notify, "mark_done"): lambda done: None,
+            (publish, "need"): lambda name: "tok",
+            (publish, "ig_user"): lambda: "me",
+            (publish, "url_is_live"): lambda u: True,
+            (publish, "post"): lambda path, token, **kw: calls["posted"].append(path) or {"id": "c1"},
+            (publish, "wait_for_container"): lambda *a, **kw: None,
+            (publish, "get"): lambda path, token, **kw: (
+                {"media_count": media_count} if "media_count" in kw.get("fields", "")
+                else {"data": feed_data}),
+        }
+        real = {k: getattr(*k) for k in stubs}
+        for (mod, name), fn in stubs.items():
+            setattr(mod, name, fn)
+        args = publish.argparse.Namespace(now=True, dry_run=False, id=None, format=None)
+        try:
+            rc = publish.cmd_next(args)
+        except SystemExit as e:
+            rc = e
+        finally:
+            for (mod, name), fn in real.items():
+                setattr(mod, name, fn)
+        return rc, calls
+
+    def test_a_post_already_on_the_feed_is_recorded_not_posted_again(self):
+        live = publish.full_caption(self.ROW)
+        rc, calls = self.run_next([{"id": "999", "caption": live, "permalink": "http://x"}])
+        self.assertEqual(rc, 0)
+        self.assertEqual(calls["posted"], [])
+        self.assertEqual(calls["published"], [("g140", "999")])
+
+    def test_a_post_not_on_the_feed_goes_out(self):
+        rc, calls = self.run_next([{"id": "998", "caption": "some other post"}])
+        self.assertEqual(rc, 0)
+        self.assertIn("me/media_publish", calls["posted"])
+
+    def test_an_unreadable_feed_posts_nothing(self):
+        rc, calls = self.run_next([], media_count=120)
+        self.assertIsInstance(rc, SystemExit)
+        self.assertEqual(calls["posted"], [])
+
+    def test_the_publish_jobs_check_out_main_not_the_trigger_commit(self):
+        here = os.path.dirname(os.path.abspath(__file__))
+        with open(os.path.join(here, ".github", "workflows", "publish.yml")) as f:
+            wf = f.read()
+        self.assertEqual(wf.count("uses: actions/checkout@v4"),
+                         wf.count("uses: actions/checkout@v4\n        with:\n          ref: main"))
+
+
 
 class Discoverability(unittest.TestCase):
     def _row(self, caption, keywords):
