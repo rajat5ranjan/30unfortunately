@@ -1,0 +1,87 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Bengaluru or Delhi? Viral post compares rent, weather, traffic and lifestyle on Rs 50 lakh salary",
+      "context": "Thirty-year-olds who moved cities aggressively defend their metro's weather while spending two hours stuck at a single junction.",
+      "angle": "A friend records a three-minute voice note defending Bengaluru weather from the middle of a gridlock where nobody moves.",
+      "landing_options": [
+        {
+          "line": "Agli red light pe part two aayega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Weather acha hai kyunki gaadi band hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "3 minute mein wo ek signal bhi nahi paar hua.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Peechhe auto wala bhi usse agree nahi kar raha.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Voice note khatam hua, junction wahi tha.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Dost ne Bengaluru weather pe 3 min ka voice note bheja.",
+        "\"Bas thoda traffic hai.\" Peechhe 14 horn.",
+        "Agli red light pe part two aayega."
+      ],
+      "caption": "Every Bengaluru friend records their weather speech from the exact same traffic jam.",
+      "trigger": "traffic_and_home",
+      "target": "self",
+      "structure": "voice_note",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru traffic",
+        "bengaluru weather",
+        "city life india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYzJZWEh0SXFvVk1xZnBsRDlZNDNvTGlERmJfb1VyTWo2UDhWV3R3emlBcjU4akRJMHhEMGpBNkR5T3g0a0ZqelVjMHM1Y2p0Qjk4cWdFTmlrNDVxYjJWZ203UGw5Z2dPTC1IdkZtVzgtNElxbERTc2hya3JoRHZhS0FZTW43MXVKT2FWTGtUcEl5QUlLODdzZmp6Y3lGRWFTSWZzeXd4bmVlbG85ejNGbG1TTmk1a0x5YlcxcmtxQ0RoZ1ZJdm1lTFdUeEx0a08xM19jSEdwdERWWDBlNmYzUFppd9IB6AFBVV95cUxQZ2NBbHJodWEtSHR1NXNkdUNJM3lmeXlrZFRSeHNqRE5NQ2N0ajFCSkEwdmtTWGUzMnhlbEpudUVfdFZZT0V3aGpMZzFQWlhXNExjdW01QWxrbjg4MEFSZ2ctN00zS0JERXpqNVZVVi1LZWktbmtSOHBJZWhtQmt3dTllX3VJd1RMV2hZbVdlTjFCX1ZwazZ6VVJleXhfbFMyeWxOWEE1LXo0MFp6ZGtPWVFudmpnMFdKd0Q2Tm5nWEd1WUhjVFBfM2J5bVpGWXNSRUhzR1V2SDRheWctVFBYc1BRWXBCc0lV?oc=5",
+      "tweet": {
+        "setup": "My friend sent a 3-minute voice note defending city traffic.",
+        "punch": "I could hear the same signal beeping the entire time."
+      },
+      "chat": {
+        "title": "Kabir (Moved 2022) ",
+        "messages": [
+          {
+            "from": "Kabir",
+            "text": "4:12",
+            "kind": "voice"
+          },
+          {
+            "from": "Kabir",
+            "text": "Weather mast hai bhai aaj",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "4 minute se ek hi auto horn baj raha hai peechhe",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g148",
+      "rank_score": 102,
+      "rank_verdict": "Bengaluru traffic is well-worn territory, even though the part-two punchline lands cleanly.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 12 of last 30; over card 2.4, tweet 3.1"
+    }
+  ]
+}

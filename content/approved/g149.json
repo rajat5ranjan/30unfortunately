@@ -1,0 +1,92 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth",
+      "context": "Extended family treats any city-level job report as a personal relocation order for whoever is still unmarried or renting.",
+      "angle": "Your aunts read that Hyderabad has top job growth and immediately start hunting for PGs on your behalf without checking where your office is.",
+      "landing_options": [
+        {
+          "line": "Subah tak do PG ke number aa gaye.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Bas laptop uthana hai, kal nikal jao.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unke hisaab se har office ek hi building mein hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Wahan ki biryani bhi ghar ke paas hai.\"",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Ek news padh ke tumhara transfer fix ho gaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Bua ne padha Hyderabad mein sabse zyada jobs hain.",
+        "Mausi: \"Wahan rent bhi kam hai, shift ho jaye.\"",
+        "Subah tak do PG ke number aa gaye."
+      ],
+      "caption": "Send this to the person whose relatives pick their next city straight out of the morning paper.",
+      "trigger": "traffic_and_home",
+      "target": "aunty",
+      "structure": "two_aunties",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "hyderabad jobs",
+        "indian relatives",
+        "job relocation"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1RRN2ZLUlZrSDN2RDluUDlaLTQ0UzN6YTJ6V3B0RElVeVdOSXJocFV4a3U3WTZKUGFBWGozNXc0NW1obTRzRkF5Q052TUVsNkc1XzR4dGhNTVZsVU53R05zRjRraFNldmtRQ19Dd0RwSzBIaXNtZUQ0U19uZFFkcUdubW9vXzNWdk92aUpMWXY3WHZIVHlIdVVwdzdITndXWnpLMmNEemNMeXPSAbgBQVVfeXFMUFNPdWcxNk1QX0t5N2dOVHFiUVJNQjczN1NFdHpWaF9fdGlMdkJUU0VvX3NfOHBBRjJoZ1dQWVFjRGtqaHQ4cDBrMGRHcmg5QzMwZ1hTYktqWDdHZGdjdW5OTzJtNHVsNnZVQ0NrZnZkYWgwZTB5TVVtX1F5YUMxMDZ6NVR1cGlRcDlFQzJVNkRicUprT08zWlNXTFBoVGdBZkRLd1JLbDR4TkRIRTVfbTh6M05XVjlNaA?oc=5",
+      "tweet": {
+        "setup": "My aunt read that Hyderabad has the highest job growth right now.",
+        "punch": "She already sent me two PG numbers near a tech park."
+      },
+      "chat": {
+        "title": "Parivaar Express",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "Hyderabad mein jobs badh rahi hain, dekho.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Haan, wahan rent bhi kam hai. Shift ho jao beta.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mausi meri team Mumbai mein hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Bua",
+            "text": "Toh Mumbai wali team ko bhi le jao.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g149",
+      "rank_score": 92,
+      "rank_verdict": "Uses the same news-to-unsolicited-link formula as stronger parent posts with a softer landing.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 13 of last 30; over card 2.5, tweet 3.1"
+    }
+  ]
+}

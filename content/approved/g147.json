@@ -1,0 +1,87 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Year-Ender 2026: Indian real estate holds steady as gold and stocks swing; home prices rise 7–8%",
+      "context": "Landlords track real estate headlines closely and use every property-price statistic as immediate justification to raise rent.",
+      "angle": "Your landlord forwards a headline about home prices rising 8% and uses your polite reply as the green light for a 10% rent hike.",
+      "landing_options": [
+        {
+          "line": "\"Market dekho, next month se 10% badhega.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Paint toh aapko hi karana padega.\"",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Ek news link bhej ke rent badhane ki tayyari ho gayi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Agreement agle hafte renew hai, yaad rakhna.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Nice\" likhna mahine ka sabse mehnga word tha.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Subah Landlord Ji ne news bheji: \"Real estate up 8% in 2026.\"",
+        "Tumne sirf \"Nice\" likha.",
+        "\"Market dekho, next month se 10% badhega.\""
+      ],
+      "caption": "Every tenant feels a cold chill when their landlord sends a news link instead of a Good Morning.",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "whatsapp_forward",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "rent hike india",
+        "landlord tenant",
+        "house rent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTJSY3prdkNDdFIyTE1TOHFacTE1VmpqREtTcnZPOEdmcDlGQlpjYjhONThzLXB3MGNVazVLellISGVjbnlsT0JZWVUySk4tYTJ0UWJtM184aGxXSVd4S21Hb3ItakZjWWw5WW9TRnBSVThnVjZfdE10Ty1UbjY3S08tX2o1R2FDRlg2RG9tSkZmcTJNejFrdWtXd08xNFFRMng0dHVhRWJ5Rm9hNHNGNmxqdVNiRDZlQWg1dEE1Q3pVTEZiVUVMSXpUZXQ4NksyRGRNYkowNA?oc=5",
+      "tweet": {
+        "setup": "My landlord forwarded me a news article about rising home prices.",
+        "punch": "I replied nice and he raised my rent by 10% in the next message."
+      },
+      "chat": {
+        "title": "Landlord Ji",
+        "messages": [
+          {
+            "from": "Landlord Ji",
+            "text": "Real estate prices rise 8% in 2026.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "You",
+            "text": "Great news sir",
+            "kind": "text"
+          },
+          {
+            "from": "Landlord Ji",
+            "text": "Market badh gaya hai. Next month se 10% extra.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g147",
+      "rank_score": 104,
+      "rank_verdict": "Strong turn from casual link to rent hike, though the landlord's wording could be even sharper.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "card",
+      "style_why": "fit 4, 7 of last 30; over tweet 3.1, chat 3.2"
+    }
+  ]
+}

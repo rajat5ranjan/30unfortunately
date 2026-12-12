@@ -1,0 +1,87 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "OpenAI’s 2026 in ChatGPT: Indians turn to AI for learning, fitness, food and shopping",
+      "context": "Trying to save a ₹1,500 physiotherapy visit by following free chatbot fitness instructions on a living room mat is peak 31-year-old optimism.",
+      "angle": "Skipping a ₹1,500 physiotherapist to let a chatbot guide your back stretches ends with you stuck horizontally on the floor.",
+      "landing_options": [
+        {
+          "line": "You are currently stuck on the floor.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Your knee just made a sound it never knew before.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Please consult a qualified medical professional.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your mother still blames the ceiling fan.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "The free stretch just booked you two clinic visits.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "At 31, you skipped the ₹1,500 physio and asked ChatGPT.",
+        "Bot: \"Try a gentle spinal twist for 30 seconds.\"",
+        "You are currently stuck on the floor."
+      ],
+      "caption": "Everybody over 30 has asked an AI bot to diagnose a mysterious shoulder click.",
+      "trigger": "the_body_learning_new_words",
+      "target": "the wellness industry",
+      "structure": "customer_support",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "lower back pain",
+        "physiotherapy cost",
+        "ai health advice"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWRuS252bW11UVJkOUdPaXJLOENsNmpJYkdPWWR3YlpDN1JIdU9oVmtvaVQ3VVF0a2ppdG5sMVltRmVLd3Z0N09pZ1c0X09yUlNBbnFVbm1HbjFRSms0bGVSdEhkWThXdUY1RW5uWWtHWmEyNTV2TjBUcEpuMTVpeTBDa1BvcGxqbU1LQlk3Mzl4TU1xY1FScFJEekNZdUdWQTIyTzYzeF9kNm9YNFU2YmRwTmt2ZzhPWnFmamQ0d2Mybkxfd2hSTk01ajZRWmtGSFUyNmlQWdIB3AFBVV95cUxOY1d0eGFLV3BrZFB3akNDeVZxUEp6Z1A5UzRIWlQtV1o4LWRmbjlGcm9FNjRNa1FubTdwajZjakcxVVJGOUk3aGxFVF9HQUxfcWtjdUxldnhxNlRBQWJOakpaUXB3TS1xc25PMWQ2NDVSOWtxR3JVUkdzeVBVZkttMUFTbi12M2duUHFjVmVfTFB0bk9EUFloWWdtbTRpZDdKYndveGhzc2IyZ29mbHZPTE42YlN1dldSSkhaeHRQemFuYVdkSWRiYmtxbURaNkViTmlsWnJENHl3SXhP?oc=5",
+      "tweet": {
+        "setup": "Skipped the 1,500 rupee physio and asked an AI bot to fix my back.",
+        "punch": "It suggested a gentle twist and now I am typing this from the floor."
+      },
+      "chat": {
+        "title": "AI Health Assistant",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Lower back hurts since I sneezed.",
+            "kind": "text"
+          },
+          {
+            "from": "AI Bot",
+            "text": "Try a gentle spinal twist for 30 seconds.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Now both knees hurt and I am on the carpet.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g146",
+      "rank_score": 121,
+      "rank_verdict": "Sharpest second-person card voice in the batch, though the 30-second twist feels slightly neat.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "card",
+      "style_why": "fit 4, 7 of last 30; over tweet 3.1, chat 3.2"
+    }
+  ]
+}

@@ -1,0 +1,1403 @@
+{
+  "generated_at": "20261212-055617",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "OpenAI’s 2026 in ChatGPT: Indians turn to AI for learning, fitness, food and shopping",
+      "context": "Trying to save a ₹1,500 physiotherapy visit by following free chatbot fitness instructions on a living room mat is peak 31-year-old optimism.",
+      "angle": "Skipping a ₹1,500 physiotherapist to let a chatbot guide your back stretches ends with you stuck horizontally on the floor.",
+      "landing_options": [
+        {
+          "line": "You are currently stuck on the floor.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Your knee just made a sound it never knew before.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Please consult a qualified medical professional.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your mother still blames the ceiling fan.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "The free stretch just booked you two clinic visits.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "At 31, you skipped the ₹1,500 physio and asked ChatGPT.",
+        "Bot: \"Try a gentle spinal twist for 30 seconds.\"",
+        "You are currently stuck on the floor."
+      ],
+      "caption": "Everybody over 30 has asked an AI bot to diagnose a mysterious shoulder click.",
+      "trigger": "the_body_learning_new_words",
+      "target": "the wellness industry",
+      "structure": "customer_support",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "lower back pain",
+        "physiotherapy cost",
+        "ai health advice"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWRuS252bW11UVJkOUdPaXJLOENsNmpJYkdPWWR3YlpDN1JIdU9oVmtvaVQ3VVF0a2ppdG5sMVltRmVLd3Z0N09pZ1c0X09yUlNBbnFVbm1HbjFRSms0bGVSdEhkWThXdUY1RW5uWWtHWmEyNTV2TjBUcEpuMTVpeTBDa1BvcGxqbU1LQlk3Mzl4TU1xY1FScFJEekNZdUdWQTIyTzYzeF9kNm9YNFU2YmRwTmt2ZzhPWnFmamQ0d2Mybkxfd2hSTk01ajZRWmtGSFUyNmlQWdIB3AFBVV95cUxOY1d0eGFLV3BrZFB3akNDeVZxUEp6Z1A5UzRIWlQtV1o4LWRmbjlGcm9FNjRNa1FubTdwajZjakcxVVJGOUk3aGxFVF9HQUxfcWtjdUxldnhxNlRBQWJOakpaUXB3TS1xc25PMWQ2NDVSOWtxR3JVUkdzeVBVZkttMUFTbi12M2duUHFjVmVfTFB0bk9EUFloWWdtbTRpZDdKYndveGhzc2IyZ29mbHZPTE42YlN1dldSSkhaeHRQemFuYVdkSWRiYmtxbURaNkViTmlsWnJENHl3SXhP?oc=5",
+      "tweet": {
+        "setup": "Skipped the 1,500 rupee physio and asked an AI bot to fix my back.",
+        "punch": "It suggested a gentle twist and now I am typing this from the floor."
+      },
+      "chat": {
+        "title": "AI Health Assistant",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Lower back hurts since I sneezed.",
+            "kind": "text"
+          },
+          {
+            "from": "AI Bot",
+            "text": "Try a gentle spinal twist for 30 seconds.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Now both knees hurt and I am on the carpet.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 121,
+      "_judge": "Sharpest second-person card voice in the batch, though the 30-second twist feels slightly neat.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 5,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Year-Ender 2026: Indian real estate holds steady as gold and stocks swing; home prices rise 7–8%",
+      "context": "Landlords track real estate headlines closely and use every property-price statistic as immediate justification to raise rent.",
+      "angle": "Your landlord forwards a headline about home prices rising 8% and uses your polite reply as the green light for a 10% rent hike.",
+      "landing_options": [
+        {
+          "line": "\"Market dekho, next month se 10% badhega.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Paint toh aapko hi karana padega.\"",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Ek news link bhej ke rent badhane ki tayyari ho gayi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Agreement agle hafte renew hai, yaad rakhna.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Nice\" likhna mahine ka sabse mehnga word tha.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Subah Landlord Ji ne news bheji: \"Real estate up 8% in 2026.\"",
+        "Tumne sirf \"Nice\" likha.",
+        "\"Market dekho, next month se 10% badhega.\""
+      ],
+      "caption": "Every tenant feels a cold chill when their landlord sends a news link instead of a Good Morning.",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "whatsapp_forward",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "rent hike india",
+        "landlord tenant",
+        "house rent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTJSY3prdkNDdFIyTE1TOHFacTE1VmpqREtTcnZPOEdmcDlGQlpjYjhONThzLXB3MGNVazVLellISGVjbnlsT0JZWVUySk4tYTJ0UWJtM184aGxXSVd4S21Hb3ItakZjWWw5WW9TRnBSVThnVjZfdE10Ty1UbjY3S08tX2o1R2FDRlg2RG9tSkZmcTJNejFrdWtXd08xNFFRMng0dHVhRWJ5Rm9hNHNGNmxqdVNiRDZlQWg1dEE1Q3pVTEZiVUVMSXpUZXQ4NksyRGRNYkowNA?oc=5",
+      "tweet": {
+        "setup": "My landlord forwarded me a news article about rising home prices.",
+        "punch": "I replied nice and he raised my rent by 10% in the next message."
+      },
+      "chat": {
+        "title": "Landlord Ji",
+        "messages": [
+          {
+            "from": "Landlord Ji",
+            "text": "Real estate prices rise 8% in 2026.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "You",
+            "text": "Great news sir",
+            "kind": "text"
+          },
+          {
+            "from": "Landlord Ji",
+            "text": "Market badh gaya hai. Next month se 10% extra.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 104,
+      "_judge": "Strong turn from casual link to rent hike, though the landlord's wording could be even sharper.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 5,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Bengaluru or Delhi? Viral post compares rent, weather, traffic and lifestyle on Rs 50 lakh salary",
+      "context": "Thirty-year-olds who moved cities aggressively defend their metro's weather while spending two hours stuck at a single junction.",
+      "angle": "A friend records a three-minute voice note defending Bengaluru weather from the middle of a gridlock where nobody moves.",
+      "landing_options": [
+        {
+          "line": "Agli red light pe part two aayega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Weather acha hai kyunki gaadi band hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "3 minute mein wo ek signal bhi nahi paar hua.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Peechhe auto wala bhi usse agree nahi kar raha.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Voice note khatam hua, junction wahi tha.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Dost ne Bengaluru weather pe 3 min ka voice note bheja.",
+        "\"Bas thoda traffic hai.\" Peechhe 14 horn.",
+        "Agli red light pe part two aayega."
+      ],
+      "caption": "Every Bengaluru friend records their weather speech from the exact same traffic jam.",
+      "trigger": "traffic_and_home",
+      "target": "self",
+      "structure": "voice_note",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru traffic",
+        "bengaluru weather",
+        "city life india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYzJZWEh0SXFvVk1xZnBsRDlZNDNvTGlERmJfb1VyTWo2UDhWV3R3emlBcjU4akRJMHhEMGpBNkR5T3g0a0ZqelVjMHM1Y2p0Qjk4cWdFTmlrNDVxYjJWZ203UGw5Z2dPTC1IdkZtVzgtNElxbERTc2hya3JoRHZhS0FZTW43MXVKT2FWTGtUcEl5QUlLODdzZmp6Y3lGRWFTSWZzeXd4bmVlbG85ejNGbG1TTmk1a0x5YlcxcmtxQ0RoZ1ZJdm1lTFdUeEx0a08xM19jSEdwdERWWDBlNmYzUFppd9IB6AFBVV95cUxQZ2NBbHJodWEtSHR1NXNkdUNJM3lmeXlrZFRSeHNqRE5NQ2N0ajFCSkEwdmtTWGUzMnhlbEpudUVfdFZZT0V3aGpMZzFQWlhXNExjdW01QWxrbjg4MEFSZ2ctN00zS0JERXpqNVZVVi1LZWktbmtSOHBJZWhtQmt3dTllX3VJd1RMV2hZbVdlTjFCX1ZwazZ6VVJleXhfbFMyeWxOWEE1LXo0MFp6ZGtPWVFudmpnMFdKd0Q2Tm5nWEd1WUhjVFBfM2J5bVpGWXNSRUhzR1V2SDRheWctVFBYc1BRWXBCc0lV?oc=5",
+      "tweet": {
+        "setup": "My friend sent a 3-minute voice note defending city traffic.",
+        "punch": "I could hear the same signal beeping the entire time."
+      },
+      "chat": {
+        "title": "Kabir (Moved 2022) ",
+        "messages": [
+          {
+            "from": "Kabir",
+            "text": "4:12",
+            "kind": "voice"
+          },
+          {
+            "from": "Kabir",
+            "text": "Weather mast hai bhai aaj",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "4 minute se ek hi auto horn baj raha hai peechhe",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 102,
+      "_judge": "Bengaluru traffic is well-worn territory, even though the part-two punchline lands cleanly.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth",
+      "context": "Extended family treats any city-level job report as a personal relocation order for whoever is still unmarried or renting.",
+      "angle": "Your aunts read that Hyderabad has top job growth and immediately start hunting for PGs on your behalf without checking where your office is.",
+      "landing_options": [
+        {
+          "line": "Subah tak do PG ke number aa gaye.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Bas laptop uthana hai, kal nikal jao.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unke hisaab se har office ek hi building mein hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Wahan ki biryani bhi ghar ke paas hai.\"",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Ek news padh ke tumhara transfer fix ho gaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Bua ne padha Hyderabad mein sabse zyada jobs hain.",
+        "Mausi: \"Wahan rent bhi kam hai, shift ho jaye.\"",
+        "Subah tak do PG ke number aa gaye."
+      ],
+      "caption": "Send this to the person whose relatives pick their next city straight out of the morning paper.",
+      "trigger": "traffic_and_home",
+      "target": "aunty",
+      "structure": "two_aunties",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "hyderabad jobs",
+        "indian relatives",
+        "job relocation"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1RRN2ZLUlZrSDN2RDluUDlaLTQ0UzN6YTJ6V3B0RElVeVdOSXJocFV4a3U3WTZKUGFBWGozNXc0NW1obTRzRkF5Q052TUVsNkc1XzR4dGhNTVZsVU53R05zRjRraFNldmtRQ19Dd0RwSzBIaXNtZUQ0U19uZFFkcUdubW9vXzNWdk92aUpMWXY3WHZIVHlIdVVwdzdITndXWnpLMmNEemNMeXPSAbgBQVVfeXFMUFNPdWcxNk1QX0t5N2dOVHFiUVJNQjczN1NFdHpWaF9fdGlMdkJUU0VvX3NfOHBBRjJoZ1dQWVFjRGtqaHQ4cDBrMGRHcmg5QzMwZ1hTYktqWDdHZGdjdW5OTzJtNHVsNnZVQ0NrZnZkYWgwZTB5TVVtX1F5YUMxMDZ6NVR1cGlRcDlFQzJVNkRicUprT08zWlNXTFBoVGdBZkRLd1JLbDR4TkRIRTVfbTh6M05XVjlNaA?oc=5",
+      "tweet": {
+        "setup": "My aunt read that Hyderabad has the highest job growth right now.",
+        "punch": "She already sent me two PG numbers near a tech park."
+      },
+      "chat": {
+        "title": "Parivaar Express",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "Hyderabad mein jobs badh rahi hain, dekho.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Haan, wahan rent bhi kam hai. Shift ho jao beta.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mausi meri team Mumbai mein hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Bua",
+            "text": "Toh Mumbai wali team ko bhi le jao.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 92,
+      "_judge": "Uses the same news-to-unsolicited-link formula as stronger parent posts with a softer landing.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Nvidia CEO Jensen Huang's salary reduced to $1, $189 million in stocks forfeited after Chinese spy scandal",
+      "context": "Indian parents read any headline about a private-sector pay cut and treat it as proof that only government jobs are safe.",
+      "angle": "Your father reads that a global tech CEO's salary dropped to $1 and immediately sends you a government exam link.",
+      "landing_options": [
+        {
+          "line": "Subah phone pe sarkari form aa gaya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Papa ko lagta hai meri company bhi kal band hogi.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Unke liye har private job ek hi company hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Agle hafte se mock test shuru ho rahe hain.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Private ki yahi problem hai, beta.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa ne padha Nvidia CEO ki salary $1 ho gayi.",
+        "\"Private mein koi bharosa nahi, beta.\"",
+        "Subah phone pe sarkari form aa gaya."
+      ],
+      "caption": "Send this to the friend whose parents treat every corporate headline as their personal warning.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "sarkari naukri",
+        "indian parents",
+        "private job"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQmI2RlhLeDh6Q2k5WlNtWEU1QVhVcmtzV1pzNkpUcUlXc0VuWVBOV3hBRGl1N3lWaC1PTDNlQ2trSTNEd1puak5hUDZjZjhDSTdtMi1pSHJMR0hjcE1zdWFJa1ZwY1I4NWZsa2tlUEdIMWNZUFNWZC0tMnM0Z3c1dVFoNHVETlZYV1U4SFRPWjF4aTU2aDYyZFhIVEVDVURIYUVwTW1VbXRwM2VzRS11b1ViWktRU0hndEJ3a3NDU1QtdWYyeERzSFZTUkdsZ1ZVaXppZWxWX1IxZ1VmT1NUbzl1ejh4T1dQRmJvcVJNZVFVRzBNYXfSAfYBQVVfeXFMT0JiNkZYS3g4ekNpOVpTbVhFNUFYVXJrc1daczZKVHFJV3NFbllQTld4QURpdTd5VmgtT0wzZUNra0kzRHdabmpOYVA2Y2Y4Q0k3bTItaUhyTEdIY3BNc3VhSWtWcGNSODVmbGtrZVBHSDFjWVBTVmQtLTJzNGd3NXVRaDR1RE5WWFdVOEhUT1oxeGk1Nmg2MmRYSFRFQ1VESGFFcE1tVW10cDNlc0UtdW9VYlpLUVNIZ3RCd2tzQ1NULXVmMnhEc0hWU1JHbGdWVWl6aWVsVl9SMWdVZk9TVG85dXo4eE9XUEZib3FSTWVRVUcwTWF3?oc=5",
+      "tweet": {
+        "setup": "My dad read that a global tech CEO's salary was cut to $1.",
+        "punch": "He forwarded me a government clerk exam link at 7 AM."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Beta, dekha? Bade CEO ki salary $1 kar di.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa wo US ki chip company hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Private sab ek jaise hote hain. Form bharo.",
+            "kind": "text"
+          }
+        ]
+      },
+      "notify": {
+        "time": "8:15",
+        "date": "Tuesday, 16 December",
+        "items": [
+          {
+            "app": "news",
+            "title": "Tech Chief Salary Cut",
+            "text": "Global chip giant CEO salary reduced to $1.",
+            "time": "7:02 AM"
+          },
+          {
+            "app": "family",
+            "title": "Papa",
+            "text": "Beta, private ka bharosa nahi.",
+            "time": "7:18 AM"
+          },
+          {
+            "app": "messages",
+            "title": "Papa",
+            "text": "Govt Clerk Exam 2026 Notification.pdf",
+            "time": "7:20 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 89,
+      "_judge": "Drops the second-person voice in the narration, which slightly softens the directness.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4,
+        "notify": 4
+      },
+      "_penalty": 16
+    },
+    {
+      "trend": "Bengaluru or Delhi? Viral post compares rent, weather, traffic and lifestyle on Rs 50 lakh salary",
+      "context": "Most salaried Indians in their thirties earn far below ₹50 lakh and still share bathrooms while reading metro lifestyle debates.",
+      "angle": "The internet debates whether ₹50 lakh goes further in Delhi or Bengaluru while four flatmates fight over one geyser.",
+      "landing_options": [
+        {
+          "line": "Flat mein chaar log ek geyser share kar rahe hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Hamare flat mein toh balcony bhi common hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Dono shehar mehenge hain, par geyser ka bill split hota hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Agli subah nahaane ke liye token lena padega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Group mein sabse pehle WiFi ka bill pending hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Group pe ₹50 lakh wala Bengaluru vs Delhi post aaya.",
+        "Sid: Delhi AQI. Dev: Bengaluru deposit.",
+        "Flat mein chaar log ek geyser share kar rahe hain."
+      ],
+      "caption": "Send this to the friend reading ₹50 lakh lifestyle threads from a 3BHK shared with four people.",
+      "trigger": "arithmetic_that_does_not_work",
+      "target": "LinkedIn",
+      "structure": "group_chat",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru vs delhi",
+        "50 lakh salary",
+        "shared flat"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYzJZWEh0SXFvVk1xZnBsRDlZNDNvTGlERmJfb1VyTWo2UDhWV3R3emlBcjU4akRJMHhEMGpBNkR5T3g0a0ZqelVjMHM1Y2p0Qjk4cWdFTmlrNDVxYjJWZ203UGw5Z2dPTC1IdkZtVzgtNElxbERTc2hya3JoRHZhS0FZTW43MXVKT2FWTGtUcEl5QUlLODdzZmp6Y3lGRWFTSWZzeXd4bmVlbG85ejNGbG1TTmk1a0x5YlcxcmtxQ0RoZ1ZJdm1lTFdUeEx0a08xM19jSEdwdERWWDBlNmYzUFppd9IB6AFBVV95cUxQZ2NBbHJodWEtSHR1NXNkdUNJM3lmeXlrZFRSeHNqRE5NQ2N0ajFCSkEwdmtTWGUzMnhlbEpudUVfdFZZT0V3aGpMZzFQWlhXNExjdW01QWxrbjg4MEFSZ2ctN00zS0JERXpqNVZVVi1LZWktbmtSOHBJZWhtQmt3dTllX3VJd1RMV2hZbVdlTjFCX1ZwazZ6VVJleXhfbFMyeWxOWEE1LXo0MFp6ZGtPWVFudmpnMFdKd0Q2Tm5nWEd1WUhjVFBfM2J5bVpGWXNSRUhzR1V2SDRheWctVFBYc1BRWXBCc0lV?oc=5",
+      "chat": {
+        "title": "Flat 402 Boys",
+        "messages": [
+          {
+            "from": "Sid",
+            "text": "50 lakh mein Delhi better hai ya Bengaluru?",
+            "kind": "text"
+          },
+          {
+            "from": "Dev",
+            "text": "Delhi mein AQI, Bengaluru mein traffic.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bhai apna geyser phir band ho gaya.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "tweet dropped: setup 71 chars (max 70)"
+      ],
+      "_score": 89,
+      "_judge": "Lacks second-person framing and feels like an observation until the flatmate reveal.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "chat": 4
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "OpenAI’s 2026 in ChatGPT: Indians turn to AI for learning, fitness, food and shopping",
+      "context": "Even when adult Indians run deep AI product comparisons before buying anything, household authority still defaults to a local shopkeeper.",
+      "angle": "You spend forty minutes comparing appliances with ChatGPT, and your father dismisses the top pick in three seconds flat.",
+      "landing_options": [
+        {
+          "line": "\"Online sab nakli hai, dukaan se le lo.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "40 minute ki research 3 second mein khatam ho gayi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Agli subah Papa ne dukaan wale ka bill bhej diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Sharma ji ne bhi wahi wala liya tha.\"",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "AI jeet gaya par Papa maan nahi rahe.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "ChatGPT se 40 min research karke ek mixer select kiya.",
+        "Papa ko link bheja. 3 second mein reject.",
+        "\"Online sab nakli hai, dukaan se le lo.\""
+      ],
+      "caption": "Every household has a dad who trusts a random shopkeeper more than forty reviews and an AI breakdown.",
+      "trigger": "decision_fatigue",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "online shopping india",
+        "indian parents",
+        "product research"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWRuS252bW11UVJkOUdPaXJLOENsNmpJYkdPWWR3YlpDN1JIdU9oVmtvaVQ3VVF0a2ppdG5sMVltRmVLd3Z0N09pZ1c0X09yUlNBbnFVbm1HbjFRSms0bGVSdEhkWThXdUY1RW5uWWtHWmEyNTV2TjBUcEpuMTVpeTBDa1BvcGxqbU1LQlk3Mzl4TU1xY1FScFJEekNZdUdWQTIyTzYzeF9kNm9YNFU2YmRwTmt2ZzhPWnFmamQ0d2Mybkxfd2hSTk01ajZRWmtGSFUyNmlQWdIB3AFBVV95cUxOY1d0eGFLV3BrZFB3akNDeVZxUEp6Z1A5UzRIWlQtV1o4LWRmbjlGcm9FNjRNa1FubTdwajZjakcxVVJGOUk3aGxFVF9HQUxfcWtjdUxldnhxNlRBQWJOakpaUXB3TS1xc25PMWQ2NDVSOWtxR3JVUkdzeVBVZkttMUFTbi12M2duUHFjVmVfTFB0bk9EUFloWWdtbTRpZDdKYndveGhzc2IyZ29mbHZPTE42YlN1dldSSkhaeHRQemFuYVdkSWRiYmtxbURaNkViTmlsWnJENHl3SXhP?oc=5",
+      "tweet": {
+        "setup": "Spent 40 minutes asking AI to compare specs before buying a toaster.",
+        "punch": "My dad rejected it in 3 seconds and said local shopkeepers know better."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Yeh wala mixer top rated hai, order kar doon?",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Kisne bataya?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Reviews aur AI comparison dekha.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Online sab nakli hai. Dukaan se le lo.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 81,
+      "_judge": "Relatable dad dismissal, but the 40-minute research versus local shop dynamic lacks a genuine twist.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 3
+      },
+      "_penalty": 13
+    },
+    {
+      "trend": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth",
+      "context": "Moving cities in your thirties for a new job feels completely different from your twenties—socialising is replaced by utilities and fixtures.",
+      "angle": "Relocating to a booming metro at 32 means your entire weekend calendar is booked by Wi-Fi technicians, plumbers, and curtain rods.",
+      "landing_options": [
+        {
+          "line": "Saturday night plan: curtain lagwana.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Sabse bada achievement: plumber ka number save karna.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ek mahine tak khali mattress hi sofa hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Naye shehar mein sabse pehle hardware bhaiya close friend bana.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Nightlife ab 9 baje paani ke tank ke saath khatam.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "32 pe naya shehar shift hote hi nightlife badal jaati hai.",
+        "Monday: WiFi. Tuesday: RO. Friday: plumber.",
+        "Saturday night plan: curtain lagwana."
+      ],
+      "caption": "Anyone who moved cities after 30 knows the curtain rod guy takes priority over every friend.",
+      "trigger": "the_timeline",
+      "target": "self",
+      "structure": "escalating_list",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "moving cities india",
+        "hyderabad relocation",
+        "thirties life"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1RRN2ZLUlZrSDN2RDluUDlaLTQ0UzN6YTJ6V3B0RElVeVdOSXJocFV4a3U3WTZKUGFBWGozNXc0NW1obTRzRkF5Q052TUVsNkc1XzR4dGhNTVZsVU53R05zRjRraFNldmtRQ19Dd0RwSzBIaXNtZUQ0U19uZFFkcUdubW9vXzNWdk92aUpMWXY3WHZIVHlIdVVwdzdITndXWnpLMmNEemNMeXPSAbgBQVVfeXFMUFNPdWcxNk1QX0t5N2dOVHFiUVJNQjczN1NFdHpWaF9fdGlMdkJUU0VvX3NfOHBBRjJoZ1dQWVFjRGtqaHQ4cDBrMGRHcmg5QzMwZ1hTYktqWDdHZGdjdW5OTzJtNHVsNnZVQ0NrZnZkYWgwZTB5TVVtX1F5YUMxMDZ6NVR1cGlRcDlFQzJVNkRicUprT08zWlNXTFBoVGdBZkRLd1JLbDR4TkRIRTVfbTh6M05XVjlNaA?oc=5",
+      "tweet": {
+        "setup": "Moved to a new city for work at 32 and my social calendar is packed.",
+        "punch": "Monday is Wi-Fi, Wednesday is plumber, Saturday is curtain rods."
+      },
+      "notify": {
+        "time": "10:12",
+        "date": "Friday, 18 December",
+        "items": [
+          {
+            "app": "reminder",
+            "title": "Internet Setup",
+            "text": "Technician arriving between 10 AM and 6 PM.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "messages",
+            "title": "Broker Ji",
+            "text": "Water purifier wale ko kal bhej dunga.",
+            "time": "2:14 PM"
+          },
+          {
+            "app": "calendar",
+            "title": "Saturday 8:00 PM",
+            "text": "Curtain rod drilling with hardware bhaiya.",
+            "time": "Tomorrow"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 75,
+      "_judge": "Announcing in line one that nightlife changed spoils the reveal of the mundane chores.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 3
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "OpenAI’s 2026 in ChatGPT: Indians turn to AI for learning, fitness, food and shopping",
+      "context": "Thirty-somethings enthusiastically ask AI bots for clean dinner plans late at night and abandon the advice before the delivery app finishes loading.",
+      "angle": "Asking ChatGPT for a healthy high-protein Indian dinner gets you quinoa and avocado, which lasts thirty seconds before you order a paneer roll.",
+      "landing_options": [
+        {
+          "line": "30 second baad paneer roll order ho raha tha.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ek katori dahi aur bhujia se kaam chal gaya.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "App band karke dal chawal mangwa liya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Subah phir se detox smoothie poochni hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Quinoa ka naam padh ke hi bhookh mar gayi.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Raat 10 baje ChatGPT se \"high protein dinner\" pooch liya.",
+        "Bot ne quinoa aur avocado bowl bataya.",
+        "30 second baad paneer roll order ho raha tha."
+      ],
+      "caption": "Somebody you know has 47 saved diet prompts and still orders street food every Friday.",
+      "trigger": "decision_fatigue",
+      "target": "self",
+      "structure": "list_collapse",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "ai diet plan",
+        "indian dinner",
+        "fitness routine"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWRuS252bW11UVJkOUdPaXJLOENsNmpJYkdPWWR3YlpDN1JIdU9oVmtvaVQ3VVF0a2ppdG5sMVltRmVLd3Z0N09pZ1c0X09yUlNBbnFVbm1HbjFRSms0bGVSdEhkWThXdUY1RW5uWWtHWmEyNTV2TjBUcEpuMTVpeTBDa1BvcGxqbU1LQlk3Mzl4TU1xY1FScFJEekNZdUdWQTIyTzYzeF9kNm9YNFU2YmRwTmt2ZzhPWnFmamQ0d2Mybkxfd2hSTk01ajZRWmtGSFUyNmlQWdIB3AFBVV95cUxOY1d0eGFLV3BrZFB3akNDeVZxUEp6Z1A5UzRIWlQtV1o4LWRmbjlGcm9FNjRNa1FubTdwajZjakcxVVJGOUk3aGxFVF9HQUxfcWtjdUxldnhxNlRBQWJOakpaUXB3TS1xc25PMWQ2NDVSOWtxR3JVUkdzeVBVZkttMUFTbi12M2duUHFjVmVfTFB0bk9EUFloWWdtbTRpZDdKYndveGhzc2IyZ29mbHZPTE42YlN1dldSSkhaeHRQemFuYVdkSWRiYmtxbURaNkViTmlsWnJENHl3SXhP?oc=5",
+      "tweet": {
+        "setup": "Asked an AI app for a clean, high-protein Indian dinner at 10 PM.",
+        "punch": "It said boiled quinoa, so I closed the app and ordered a paneer roll."
+      },
+      "comments": {
+        "source": "Healthy India Feed",
+        "post": "Indians are turning to AI for diet and fitness plans.",
+        "items": [
+          {
+            "user": "ankit.fit",
+            "text": "Asked for high-protein, got quinoa",
+            "reply": false
+          },
+          {
+            "user": "meera_94",
+            "text": "Closed the app and ordered momos",
+            "reply": false
+          },
+          {
+            "user": "rohan.k",
+            "text": "AI never judges my 11 PM paneer roll",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 74,
+      "_judge": "Asking for healthy food and ordering takeout is a tired setup with an obvious ending.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 2
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "Bengaluru or Delhi? Viral post compares rent, weather, traffic and lifestyle on Rs 50 lakh salary",
+      "context": "Even on a high salary, India's top two metros force a trade-off between basic clean air and exorbitant landlord deposits.",
+      "angle": "Online comparisons list cafes and brunch spots while the real choice between Delhi and Bengaluru is lungs versus security deposit.",
+      "landing_options": [
+        {
+          "line": "One takes your lungs. The other takes your security deposit.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Both cities charge luxury rates for basic oxygen and water.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Either way, your savings stay in someone else's account.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "At least the cafes look nice on your phone.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Your father still asks why you can't work from home.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "People compare Bengaluru and Delhi for cafes and weather on ₹50 lakh.",
+        "One takes your lungs. The other takes your security deposit."
+      ],
+      "caption": "Send this to the friend currently building a spreadsheet to pick between two metros.",
+      "trigger": "home",
+      "target": "landlord",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "delhi vs bengaluru",
+        "security deposit",
+        "air quality"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYzJZWEh0SXFvVk1xZnBsRDlZNDNvTGlERmJfb1VyTWo2UDhWV3R3emlBcjU4akRJMHhEMGpBNkR5T3g0a0ZqelVjMHM1Y2p0Qjk4cWdFTmlrNDVxYjJWZ203UGw5Z2dPTC1IdkZtVzgtNElxbERTc2hya3JoRHZhS0FZTW43MXVKT2FWTGtUcEl5QUlLODdzZmp6Y3lGRWFTSWZzeXd4bmVlbG85ejNGbG1TTmk1a0x5YlcxcmtxQ0RoZ1ZJdm1lTFdUeEx0a08xM19jSEdwdERWWDBlNmYzUFppd9IB6AFBVV95cUxQZ2NBbHJodWEtSHR1NXNkdUNJM3lmeXlrZFRSeHNqRE5NQ2N0ajFCSkEwdmtTWGUzMnhlbEpudUVfdFZZT0V3aGpMZzFQWlhXNExjdW01QWxrbjg4MEFSZ2ctN00zS0JERXpqNVZVVi1LZWktbmtSOHBJZWhtQmt3dTllX3VJd1RMV2hZbVdlTjFCX1ZwazZ6VVJleXhfbFMyeWxOWEE1LXo0MFp6ZGtPWVFudmpnMFdKd0Q2Tm5nWEd1WUhjVFBfM2J5bVpGWXNSRUhzR1V2SDRheWctVFBYc1BRWXBCc0lV?oc=5",
+      "tweet": {
+        "setup": "Online debates compare cafes and weather on a 50 lakh salary.",
+        "punch": "In reality, one city takes your lungs and the other keeps your deposit."
+      },
+      "comments": {
+        "source": "Metro Lifestyle Weekly",
+        "post": "Delhi vs Bengaluru on 50 lakh: which city wins?",
+        "items": [
+          {
+            "user": "rohan_blr",
+            "text": "Bengaluru weather wins every time",
+            "reply": false
+          },
+          {
+            "user": "amit_del",
+            "text": "Enjoy paying 10 months deposit for a borewell",
+            "reply": false
+          },
+          {
+            "user": "priya_30",
+            "text": "Both cities charge luxury rent for traffic",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 69,
+      "_judge": "Reads like a sharp epigram rather than a joke, leaning bleak without earning a real laugh.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 2
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth",
+      "context": "Mid-career professionals apply to dozens of glamorous AI job postings only to find the daily reality is unchanged spreadsheet chores.",
+      "angle": "Job descriptions advertise futuristic AI transformation when the real vacancy is fixing a broken spreadsheet for your vice president.",
+      "landing_options": [
+        {
+          "line": "The actual job is fixing a spreadsheet for your VP.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Salary is still stuck in 2019.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Line eight: must stay back till 9 PM.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Requirement six: copy-paste quietly before lunch.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "The NASA title was just for the portal.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Every \"AI hiring\" job post sounds like NASA.",
+        "\"Lead AI transformation.\" \"Own prompt workflows.\"",
+        "The actual job is fixing a spreadsheet for your VP."
+      ],
+      "caption": "Somebody on your team has \"AI Strategist\" in their bio and spends four hours aligning columns.",
+      "trigger": "competence_theatre",
+      "target": "HR",
+      "structure": "job_description",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "ai hiring india",
+        "job description",
+        "corporate jargon"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1RRN2ZLUlZrSDN2RDluUDlaLTQ0UzN6YTJ6V3B0RElVeVdOSXJocFV4a3U3WTZKUGFBWGozNXc0NW1obTRzRkF5Q052TUVsNkc1XzR4dGhNTVZsVU53R05zRjRraFNldmtRQ19Dd0RwSzBIaXNtZUQ0U19uZFFkcUdubW9vXzNWdk92aUpMWXY3WHZIVHlIdVVwdzdITndXWnpLMmNEemNMeXPSAbgBQVVfeXFMUFNPdWcxNk1QX0t5N2dOVHFiUVJNQjczN1NFdHpWaF9fdGlMdkJUU0VvX3NfOHBBRjJoZ1dQWVFjRGtqaHQ4cDBrMGRHcmg5QzMwZ1hTYktqWDdHZGdjdW5OTzJtNHVsNnZVQ0NrZnZkYWgwZTB5TVVtX1F5YUMxMDZ6NVR1cGlRcDlFQzJVNkRicUprT08zWlNXTFBoVGdBZkRLd1JLbDR4TkRIRTVfbTh6M05XVjlNaA?oc=5",
+      "tweet": {
+        "setup": "Companies are calling it \"AI hiring\" on every job portal now.",
+        "punch": "The actual job is still fixing a spreadsheet for a VP at 8 PM."
+      },
+      "comments": {
+        "source": "Career Portal India",
+        "post": "Hiring: AI Workflow Specialist. 8+ years experience.",
+        "items": [
+          {
+            "user": "dev_hyderabad",
+            "text": "Salary: same as 2018",
+            "reply": false
+          },
+          {
+            "user": "sneha.hr",
+            "text": "Must know how to turn PDF into Word",
+            "reply": false
+          },
+          {
+            "user": "karan_31",
+            "text": "Main skill: replying Noted on Slack",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 69,
+      "_judge": "Every reader sees the 'fancy title equals Excel spreadsheet' punchline coming from slide one.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 5,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 2
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Nvidia CEO Jensen Huang's salary reduced to $1, $189 million in stocks forfeited after Chinese spy scandal",
+      "context": "Young Indian professionals are routinely sold paper ESOPs with four-year cliffs as part of their total compensation.",
+      "angle": "While a tech billionaire forfeits $189 million in stock, your startup ESOPs vest in 2029 and barely buy an appliance.",
+      "landing_options": [
+        {
+          "line": "Your ESOPs vest in 2029 and are currently worth a mid-range microwave.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Finance still needs three approvals for your airport coffee.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your Diwali gift was a water bottle with the logo peeling off.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Meanwhile your reimbursement is still under review from March.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Your vesting cliff has already outlived two landlords.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Nvidia's CEO forfeited $189 million in company stock.",
+        "Your ESOPs vest in 2029 and are currently worth a mid-range microwave."
+      ],
+      "caption": "Somebody in your team still calculates their unvested paper equity in crores.",
+      "trigger": "big_company_drama",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "esop vesting india",
+        "startup salary",
+        "stock compensation"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQmI2RlhLeDh6Q2k5WlNtWEU1QVhVcmtzV1pzNkpUcUlXc0VuWVBOV3hBRGl1N3lWaC1PTDNlQ2trSTNEd1puak5hUDZjZjhDSTdtMi1pSHJMR0hjcE1zdWFJa1ZwY1I4NWZsa2tlUEdIMWNZUFNWZC0tMnM0Z3c1dVFoNHVETlZYV1U4SFRPWjF4aTU2aDYyZFhIVEVDVURIYUVwTW1VbXRwM2VzRS11b1ViWktRU0hndEJ3a3NDU1QtdWYyeERzSFZTUkdsZ1ZVaXppZWxWX1IxZ1VmT1NUbzl1ejh4T1dQRmJvcVJNZVFVRzBNYXfSAfYBQVVfeXFMT0JiNkZYS3g4ekNpOVpTbVhFNUFYVXJrc1daczZKVHFJV3NFbllQTld4QURpdTd5VmgtT0wzZUNra0kzRHdabmpOYVA2Y2Y4Q0k3bTItaUhyTEdIY3BNc3VhSWtWcGNSODVmbGtrZVBHSDFjWVBTVmQtLTJzNGd3NXVRaDR1RE5WWFdVOEhUT1oxeGk1Nmg2MmRYSFRFQ1VESGFFcE1tVW10cDNlc0UtdW9VYlpLUVNIZ3RCd2tzQ1NULXVmMnhEc0hWU1JHbGdWVWl6aWVsVl9SMWdVZk9TVG85dXo4eE9XUEZib3FSTWVRVUcwTWF3?oc=5",
+      "tweet": {
+        "setup": "A tech CEO forfeited $189 million in company stock this week.",
+        "punch": "My ESOPs vest in 2029 and currently cover one mid-range microwave."
+      },
+      "comments": {
+        "source": "Tech Startup Digest",
+        "post": "Tech CEO forfeits millions in stock.",
+        "items": [
+          {
+            "user": "rohit_ops",
+            "text": "My ESOPs vest after I retire",
+            "reply": false
+          },
+          {
+            "user": "neha.pm",
+            "text": "My startup gave me 400 paper clips",
+            "reply": false
+          },
+          {
+            "user": "arjun_dev",
+            "text": "My vesting cliff outlived two landlords",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 67,
+      "_judge": "The billionaire-CEO-versus-worthless-ESOP contrast is predictable from the first line.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 2
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "Nvidia CEO Jensen Huang's salary reduced to $1, $189 million in stocks forfeited after Chinese spy scandal",
+      "context": "Salaried 30-year-olds in India hear corporate austerity sermons during appraisal season while executives hold massive equity.",
+      "angle": "HR cites a billionaire CEO taking a $1 salary as inspiration for why your single-digit appraisal is generous.",
+      "landing_options": [
+        {
+          "line": "Uska ek rupaya bhi lakhon ke barabar hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mera toh TDS mein hi kat jaata.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Tumhare paas bhi learning hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Appraisal 4% hai, celebrate kijiye.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Sir ke paas pehle se teen ghar hain.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "HR ne Nvidia CEO ka example diya: \"Unki salary $1 ho gayi.\"",
+        "\"Ma'am, unke paas stocks bhi toh the.\"",
+        "\"Tumhare paas bhi learning hai.\""
+      ],
+      "caption": "Every office has one HR who quotes billionaire pay cuts during appraisal week.",
+      "trigger": "salary",
+      "target": "HR",
+      "structure": "interview",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "appraisal hike india",
+        "corporate hr",
+        "salary negotiation"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQmI2RlhLeDh6Q2k5WlNtWEU1QVhVcmtzV1pzNkpUcUlXc0VuWVBOV3hBRGl1N3lWaC1PTDNlQ2trSTNEd1puak5hUDZjZjhDSTdtMi1pSHJMR0hjcE1zdWFJa1ZwY1I4NWZsa2tlUEdIMWNZUFNWZC0tMnM0Z3c1dVFoNHVETlZYV1U4SFRPWjF4aTU2aDYyZFhIVEVDVURIYUVwTW1VbXRwM2VzRS11b1ViWktRU0hndEJ3a3NDU1QtdWYyeERzSFZTUkdsZ1ZVaXppZWxWX1IxZ1VmT1NUbzl1ejh4T1dQRmJvcVJNZVFVRzBNYXfSAfYBQVVfeXFMT0JiNkZYS3g4ekNpOVpTbVhFNUFYVXJrc1daczZKVHFJV3NFbllQTld4QURpdTd5VmgtT0wzZUNra0kzRHdabmpOYVA2Y2Y4Q0k3bTItaUhyTEdIY3BNc3VhSWtWcGNSODVmbGtrZVBHSDFjWVBTVmQtLTJzNGd3NXVRaDR1RE5WWFdVOEhUT1oxeGk1Nmg2MmRYSFRFQ1VESGFFcE1tVW10cDNlc0UtdW9VYlpLUVNIZ3RCd2tzQ1NULXVmMnhEc0hWU1JHbGdWVWl6aWVsVl9SMWdVZk9TVG85dXo4eE9XUEZib3FSTWVRVUcwTWF3?oc=5",
+      "tweet": {
+        "setup": "HR quoted a billionaire CEO taking a $1 salary during my appraisal.",
+        "punch": "She said my real compensation is also learning."
+      },
+      "chat": {
+        "title": "HR - Shalini",
+        "messages": [
+          {
+            "from": "HR - Shalini",
+            "text": "Saw our CEO took a $1 salary? Pure passion.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "He owns half the company, ma'am.",
+            "kind": "text"
+          },
+          {
+            "from": "HR - Shalini",
+            "text": "You also own your learning curve.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 66,
+      "_judge": "The HR 'paid in learning' comeback is too familiar to surprise anyone.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Year-Ender 2026: Indian real estate holds steady as gold and stocks swing; home prices rise 7–8%",
+      "context": "Annual salary hikes in India sit around 5% while metro property prices climb 8%, turning home ownership into reverse arithmetic.",
+      "angle": "Home prices rose 8% this year while your appraisal was 5%, meaning twelve months of hard work pushed a flat 3% further away.",
+      "landing_options": [
+        {
+          "line": "Har saal mehnat karke ghar 3% aur door ho jaata hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "2026 mein ghar mehnga hua. Salary bas polite hui.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Agle saal sirf balcony ka corner afford hoga.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ghar kharidne ke liye pichhle janam ka paisa chahiye.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "5% increment mein toh broker ki chai bhi nahi aati.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Is saal ghar ke daam 8% badhe. Tumhara appraisal 5% tha.",
+        "Har saal mehnat karke ghar 3% aur door ho jaata hai."
+      ],
+      "caption": "Send this to the friend who scrolls property listings every Sunday night like it's entertainment.",
+      "trigger": "arithmetic_that_does_not_work",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "home prices india",
+        "salary appraisal",
+        "real estate 2026"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTJSY3prdkNDdFIyTE1TOHFacTE1VmpqREtTcnZPOEdmcDlGQlpjYjhONThzLXB3MGNVazVLellISGVjbnlsT0JZWVUySk4tYTJ0UWJtM184aGxXSVd4S21Hb3ItakZjWWw5WW9TRnBSVThnVjZfdE10Ty1UbjY3S08tX2o1R2FDRlg2RG9tSkZmcTJNejFrdWtXd08xNFFRMng0dHVhRWJ5Rm9hNHNGNmxqdVNiRDZlQWg1dEE1Q3pVTEZiVUVMSXpUZXQ4NksyRGRNYkowNA?oc=5",
+      "tweet": {
+        "setup": "Home prices went up 8% this year while my annual appraisal was 5%.",
+        "punch": "I worked twelve months to afford 3% less of a living room."
+      },
+      "notify": {
+        "time": "9:41",
+        "date": "Monday, 21 December",
+        "items": [
+          {
+            "app": "mail",
+            "title": "HR Team",
+            "text": "Annual hike: 5% effective April.",
+            "time": "10:05 AM"
+          },
+          {
+            "app": "news",
+            "title": "Market Alert",
+            "text": "Metro home prices rise 8% in 2026.",
+            "time": "1:30 PM"
+          },
+          {
+            "app": "landlord",
+            "title": "Landlord Ji",
+            "text": "Rent renewal: 10% increase next month.",
+            "time": "6:45 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 54,
+      "_judge": "Pure depressing arithmetic with no turn, no surprise, and nothing to laugh at.",
+      "_detail": {
+        "laugh": 1,
+        "share_trigger": 2,
+        "surprise": 1,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 1,
+        "plain": 4,
+        "playful": 1
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 2,
+        "notify": 4
+      },
+      "_penalty": 4
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "Year-Ender 2026: Indian real estate holds steady as gold and stocks swing; home prices rise 7–8%",
+      "context": "Family gatherings revolve around gold, stocks, and property investments while young urban renters have their entire savings locked in deposits.",
+      "angle": "Your uncle asks whether you invested in gold or real estate this year, and your only asset is a ₹2 lakh deposit stuck with a landlord.",
+      "landing_options": [
+        {
+          "line": "\"Uspe return nahi, painting charge lagta hai.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Chachu, saara paisa flat ke bharose hai.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Dinner khatam hua, Chachu ne broker bhej diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Deposit toh pankha saaf karne mein hi kat gaya.\"",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "\"Real estate mein hi hoon, bas kiraye pe.\"",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Chachu: \"Gold mein invest kiya ya real estate?\"",
+        "Tum: \"₹2 lakh ka security deposit chal raha hai.\"",
+        "\"Uspe return nahi, painting charge lagta hai.\""
+      ],
+      "caption": "Send this to the friend whose entire net worth is sitting in a landlord's savings account.",
+      "trigger": "money",
+      "target": "relatives",
+      "structure": "dialogue",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "security deposit",
+        "indian wedding",
+        "real estate"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTJSY3prdkNDdFIyTE1TOHFacTE1VmpqREtTcnZPOEdmcDlGQlpjYjhONThzLXB3MGNVazVLellISGVjbnlsT0JZWVUySk4tYTJ0UWJtM184aGxXSVd4S21Hb3ItakZjWWw5WW9TRnBSVThnVjZfdE10Ty1UbjY3S08tX2o1R2FDRlg2RG9tSkZmcTJNejFrdWtXd08xNFFRMng0dHVhRWJ5Rm9hNHNGNmxqdVNiRDZlQWg1dEE1Q3pVTEZiVUVMSXpUZXQ4NksyRGRNYkowNA?oc=5",
+      "tweet": {
+        "setup": "My uncle asked if I invest in gold, stocks, or real estate.",
+        "punch": "I told him 90% of my net worth is locked in a flat security deposit."
+      },
+      "chat": {
+        "title": "Family Group",
+        "messages": [
+          {
+            "from": "Chachu",
+            "text": "2026 mein gold aur property dono upar gaye. Kya liya?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "2 lakh ka security deposit liya hai, Chachu.",
+            "kind": "text"
+          },
+          {
+            "from": "Chachu",
+            "text": "Kitna return milta hai?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Painting charge kat ke wapas aata hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-12",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "keywords are banned head terms, too broad to reach anybody from: 'real estate'"
+      ]
+    }
+  ]
+}
