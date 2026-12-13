@@ -1,0 +1,84 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "7,000 buses, 400 km of Metro, 3 digital tickets in 100: How AI is filling Delhi’s transit data gap",
+      "context": "City transit stories slap an AI label on the fact that 97% of commuters still hand cash to a bus conductor.",
+      "angle": "Only 3 out of 100 bus riders buy a digital ticket, so AI is brought in to guess what the conductor already wrote on paper.",
+      "landing_options": [
+        {
+          "line": "The conductor already had that data on paper.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "97 people still prefer folding a paper ticket.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "AI is guessing what cash already knows.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Nobody asked why the app took four steps.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "7,000 buses. Only 3 digital tickets per 100 riders.",
+        "Now AI models guess where the other 97 went.",
+        "The conductor already had that data on paper."
+      ],
+      "caption": "Every daily commuter has stood in a moving bus waiting for one QR code to load.",
+      "trigger": "commute",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "delhi bus",
+        "digital ticket",
+        "metro commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2dEbmFtbDVWcHRGT2JsLWNaU09yS2xpMU15bWJKU1ZPNkZ5OFRqb2lMZzNsSjB1Qk1WakxTT1lzaUNHbDdLTUpSaWZrUWRBRm85ZmZJOFJSMGFMZ1RnaHVvTkhiMjF0dl85aHJURUxHVHZvd1Vxa3JQbkN0NkpWRlZuUnNjQjFoMTNYU1cxaXVPbFQ1bXRzb3ZGR0xGUFJ5Y29JMl9ISTlpTjRIUUdSeVhncXVzOXVs0gG_AUFVX3lxTE5laExLOVlmd0dSRmJabFVZZl9jakZhZXRkN1l1Y1BCWGY4MTl5TlZ0SHpZNFFobEU5NzFMdy16MUE5ejQtN3d6NkE1dnRoaWp5ZGYzSk51cUFaZkdtZGZUS3VGT2FLUkU1TVIyYVNWeGFTUHlQS2puT1hlQm5tYThWZUJTN3R3NlVwSjNNODNTSjV0MXQwV1NSYlRrcUVfTS1uazNVRmJieFo3b0UwR19KVFk4eWdwS0g5WlR3b0lF?oc=5",
+      "tweet": {
+        "setup": "Only 3 out of 100 bus riders use the digital ticket app.",
+        "punch": "So the city hired AI to guess what the conductor wrote on paper."
+      },
+      "comments": {
+        "source": "Metro Transit News",
+        "post": "Only 3 digital tickets in 100: AI fills Delhi bus data gap.",
+        "items": [
+          {
+            "user": "aman_delhi",
+            "text": "Because the QR never scans in a moving bus",
+            "reply": false
+          },
+          {
+            "user": "rhea_31",
+            "text": "Conductor uncle is a neural net",
+            "reply": true
+          },
+          {
+            "user": "kunal.m",
+            "text": "97 people just had Rs 10 change",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g151",
+      "rank_score": 110,
+      "rank_verdict": "Sharp satire on civic tech over-engineering that lands cleanly on a grounded fact.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 4,
+        "comments": 4
+      },
+      "style": "comments",
+      "style_why": "fit 4, 2 of last 30; over card 3.7, tweet 4.1"
+    }
+  ]
+}

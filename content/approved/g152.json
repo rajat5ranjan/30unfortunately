@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Kroger lands in trouble over US layoffs and Bengaluru hiring: What happened?",
+      "context": "Big companies fire in one office, hire in another the same week, and expect everyone on LinkedIn to applaud the same HR post.",
+      "angle": "The same HR account posts Tuesday layoffs and Thursday hiring updates with a rocket emoji.",
+      "landing_options": [
+        {
+          "line": "Dono post ek hi HR ne daali hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "LinkedIn pe sabko \"thrilled\" likhna padta hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Kal layoff tha, aaj \"we are hiring\" post hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Naya team join karne pe bhi dar lagta hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Company ne ek country mein layoff kiya, doosri mein hiring.",
+        "Same week HR ne post daala: Exciting growth ahead.",
+        "Dono post ek hi HR ne daali hai."
+      ],
+      "caption": "Drop this in the chat for the colleague who reads every company press release twice.",
+      "trigger": "corporate",
+      "target": "LinkedIn",
+      "structure": "dialogue",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "company layoffs",
+        "hr post",
+        "office chat"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNai1RZ01YT2dmQWR5Wnc1cWQxRDhLMTJtNHU3OVR5MlNHUEFwZWlGSVkwSm5mZGtkenhRdDhkUGVzemRubEV2eEdzcjRRM2dMMjNIUU16YS16RTNTVUNVR0lBQjBiLU85SzV3UnpjVExJbW9nMVMzWTN3Wl9IWDc3UHhRUWR2OTRlMXA3RFdSSkdJcUVJdDlyb05tLU1aVGNmeWNQMVpsdktHVGhma1dr0gG0AUFVX3lxTE5wNFJFOWV4bzItY1FrWTJ3ZkdfME44WFNWbU1UQnNxVW9EWEF1RDliYXdHa0s1NFlTOGRIYXYyUWRqTHFDTHVXdXVOWHRsSnpJM01neHRCSFlXMWNWbEVZOHB1UEttN1Y4MmdEd1VDdWxLRU92VWtWbndLeTh4Q1RFUjdPSGluZzFUVUpRckZZSE9FN0VVZ2QwN1dTTlRVX053SkIwbGdEVkg4SWtqdFlPUVpuTg?oc=5",
+      "tweet": {
+        "setup": "Same company announced layoffs on Tuesday and hiring on Thursday.",
+        "punch": "Same HR account posted both with a rocket emoji."
+      },
+      "chat": {
+        "title": "Office Friends",
+        "messages": [
+          {
+            "from": "Arjun",
+            "text": "US team ka layoff news dekha?",
+            "kind": "text"
+          },
+          {
+            "from": "Neha",
+            "text": "Haan, aur abhi naya job post bhi aaya.",
+            "kind": "text"
+          },
+          {
+            "from": "Arjun",
+            "text": "Like karna hai kya post ko?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Chup chaap kaam kar, next number apna hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g152",
+      "rank_score": 104,
+      "rank_verdict": "Deadpan workplace hypocrisy captured cleanly in the final detail.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 4
+      },
+      "style": "tweet",
+      "style_why": "fit 4, 5 of last 30; over card 2.7, chat 3.0"
+    }
+  ]
+}

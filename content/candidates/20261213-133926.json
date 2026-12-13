@@ -1,0 +1,1876 @@
+{
+  "generated_at": "20261213-133926",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "Swiggy rebounds from 52 week low; brokerage maintains 'Buy', cites two steps to cut QC burn rate",
+      "context": "When quick commerce hikes minimum order limits to improve profitability, you spend three times as much on junk snacks to save a small fee.",
+      "angle": "Adding cookies and chips to a ₹20 lemon order just to dodge a delivery fee is peak thirty-year-old household economics.",
+      "landing_options": [
+        {
+          "line": "Bachaya kuch nahi, bas chips aa gaye.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Free delivery ke chakkar mein fridge bhar gaya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ek dhaniya mangwana tha, ration aa gaya.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Burn rate app ka kam hua, bill aapka badha.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Delivery app ne free cart limit badha di.",
+        "Chahiye ₹20 ka nimbu tha. Saath mein cookies aur chips.",
+        "Bachaya kuch nahi, bas chips aa gaye."
+      ],
+      "caption": "Somebody in your flat always adds ice cream just to hit free delivery.",
+      "trigger": "money",
+      "target": "app",
+      "structure": "dialogue",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "free delivery",
+        "cart minimum",
+        "grocery app"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakxkWkN6ZDVqZXVocUt1cGRvUXFOdnh3dWNXbG9WemlzSkU1bHZPRzBYaUw4a1hqUTJGZ1RpWkJVd2Q4SmR4NVFLY3pQUjhGUmVJS0pGTk5ZSEtIZnZuMnY0VEtWcWNNbkZrZGN2TFdxMm9rcHNiYjYzUEgtRUtXWlEzcjliLTJDV0EwZk0xTlRJTFFFLUl6XzFpUjVucFU3eHNSNE9Rby1Ud1dYYnBDVHhBcG9SbkdwTmIzZS05dkNFOEw5czFR?oc=5",
+      "tweet": {
+        "setup": "Needed one lemon worth Rs 20 for dinner tonight.",
+        "punch": "Added cookies and chips to save Rs 25 on delivery."
+      },
+      "chat": {
+        "title": "Flat 402",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Nimbu mangwa raha hoon, kuch chahiye?",
+            "kind": "text"
+          },
+          {
+            "from": "Kabir",
+            "text": "Nahi, bas nimbu le le.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Free delivery ke liye ice cream daal di.",
+            "kind": "text"
+          },
+          {
+            "from": "Kabir",
+            "text": "150 extra diya 25 bachane ke liye.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 113,
+      "_judge": "Highly relatable quick-commerce trap with a punchy, flat finish.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 4,
+        "chat": 5
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "7,000 buses, 400 km of Metro, 3 digital tickets in 100: How AI is filling Delhi’s transit data gap",
+      "context": "City transit stories slap an AI label on the fact that 97% of commuters still hand cash to a bus conductor.",
+      "angle": "Only 3 out of 100 bus riders buy a digital ticket, so AI is brought in to guess what the conductor already wrote on paper.",
+      "landing_options": [
+        {
+          "line": "The conductor already had that data on paper.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "97 people still prefer folding a paper ticket.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "AI is guessing what cash already knows.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Nobody asked why the app took four steps.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "7,000 buses. Only 3 digital tickets per 100 riders.",
+        "Now AI models guess where the other 97 went.",
+        "The conductor already had that data on paper."
+      ],
+      "caption": "Every daily commuter has stood in a moving bus waiting for one QR code to load.",
+      "trigger": "commute",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "delhi bus",
+        "digital ticket",
+        "metro commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2dEbmFtbDVWcHRGT2JsLWNaU09yS2xpMU15bWJKU1ZPNkZ5OFRqb2lMZzNsSjB1Qk1WakxTT1lzaUNHbDdLTUpSaWZrUWRBRm85ZmZJOFJSMGFMZ1RnaHVvTkhiMjF0dl85aHJURUxHVHZvd1Vxa3JQbkN0NkpWRlZuUnNjQjFoMTNYU1cxaXVPbFQ1bXRzb3ZGR0xGUFJ5Y29JMl9ISTlpTjRIUUdSeVhncXVzOXVs0gG_AUFVX3lxTE5laExLOVlmd0dSRmJabFVZZl9jakZhZXRkN1l1Y1BCWGY4MTl5TlZ0SHpZNFFobEU5NzFMdy16MUE5ejQtN3d6NkE1dnRoaWp5ZGYzSk51cUFaZkdtZGZUS3VGT2FLUkU1TVIyYVNWeGFTUHlQS2puT1hlQm5tYThWZUJTN3R3NlVwSjNNODNTSjV0MXQwV1NSYlRrcUVfTS1uazNVRmJieFo3b0UwR19KVFk4eWdwS0g5WlR3b0lF?oc=5",
+      "tweet": {
+        "setup": "Only 3 out of 100 bus riders use the digital ticket app.",
+        "punch": "So the city hired AI to guess what the conductor wrote on paper."
+      },
+      "comments": {
+        "source": "Metro Transit News",
+        "post": "Only 3 digital tickets in 100: AI fills Delhi bus data gap.",
+        "items": [
+          {
+            "user": "aman_delhi",
+            "text": "Because the QR never scans in a moving bus",
+            "reply": false
+          },
+          {
+            "user": "rhea_31",
+            "text": "Conductor uncle is a neural net",
+            "reply": true
+          },
+          {
+            "user": "kunal.m",
+            "text": "97 people just had Rs 10 change",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 110,
+      "_judge": "Sharp satire on civic tech over-engineering that lands cleanly on a grounded fact.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 4,
+        "comments": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Kroger lands in trouble over US layoffs and Bengaluru hiring: What happened?",
+      "context": "Big companies fire in one office, hire in another the same week, and expect everyone on LinkedIn to applaud the same HR post.",
+      "angle": "The same HR account posts Tuesday layoffs and Thursday hiring updates with a rocket emoji.",
+      "landing_options": [
+        {
+          "line": "Dono post ek hi HR ne daali hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "LinkedIn pe sabko \"thrilled\" likhna padta hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Kal layoff tha, aaj \"we are hiring\" post hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Naya team join karne pe bhi dar lagta hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Company ne ek country mein layoff kiya, doosri mein hiring.",
+        "Same week HR ne post daala: Exciting growth ahead.",
+        "Dono post ek hi HR ne daali hai."
+      ],
+      "caption": "Drop this in the chat for the colleague who reads every company press release twice.",
+      "trigger": "corporate",
+      "target": "LinkedIn",
+      "structure": "dialogue",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "company layoffs",
+        "hr post",
+        "office chat"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNai1RZ01YT2dmQWR5Wnc1cWQxRDhLMTJtNHU3OVR5MlNHUEFwZWlGSVkwSm5mZGtkenhRdDhkUGVzemRubEV2eEdzcjRRM2dMMjNIUU16YS16RTNTVUNVR0lBQjBiLU85SzV3UnpjVExJbW9nMVMzWTN3Wl9IWDc3UHhRUWR2OTRlMXA3RFdSSkdJcUVJdDlyb05tLU1aVGNmeWNQMVpsdktHVGhma1dr0gG0AUFVX3lxTE5wNFJFOWV4bzItY1FrWTJ3ZkdfME44WFNWbU1UQnNxVW9EWEF1RDliYXdHa0s1NFlTOGRIYXYyUWRqTHFDTHVXdXVOWHRsSnpJM01neHRCSFlXMWNWbEVZOHB1UEttN1Y4MmdEd1VDdWxLRU92VWtWbndLeTh4Q1RFUjdPSGluZzFUVUpRckZZSE9FN0VVZ2QwN1dTTlRVX053SkIwbGdEVkg4SWtqdFlPUVpuTg?oc=5",
+      "tweet": {
+        "setup": "Same company announced layoffs on Tuesday and hiring on Thursday.",
+        "punch": "Same HR account posted both with a rocket emoji."
+      },
+      "chat": {
+        "title": "Office Friends",
+        "messages": [
+          {
+            "from": "Arjun",
+            "text": "US team ka layoff news dekha?",
+            "kind": "text"
+          },
+          {
+            "from": "Neha",
+            "text": "Haan, aur abhi naya job post bhi aaya.",
+            "kind": "text"
+          },
+          {
+            "from": "Arjun",
+            "text": "Like karna hai kya post ko?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Chup chaap kaam kar, next number apna hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 104,
+      "_judge": "Deadpan workplace hypocrisy captured cleanly in the final detail.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "How a groom with Type 1 diabetes managed insulin during his Indian wedding",
+      "context": "Indian mothers acknowledge modern medicine right up until they blame your lab results on using your phone past midnight.",
+      "angle": "Even when a groom meticulously manages insulin through his wedding, Mummy blames every health issue on late-night phone scrolling.",
+      "landing_options": [
+        {
+          "line": "Unke hisaab se har bimari phone se hoti hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Shaadi ke baad sab theek ho jayega, beta.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Subah 5 baje utho, insulin band ho jayega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Doctor se zyada bharosa methi paani pe hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Dulhe ne mandap se pehle insulin check kiya.",
+        "Mummy boli: raat ko phone kam chalaya karo aur methi piyo.",
+        "Subah 5 baje utho, insulin band ho jayega."
+      ],
+      "caption": "Whose mother blames every lab report on staying awake past 11 PM.",
+      "trigger": "health",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "mummy advice",
+        "blood sugar",
+        "family remedies"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbkZWRFFoRnlqMmdUWVZ4TmN1Vk5aTk5FOTNES18xMEctem1yUzNxWk51RWNObXZ0NjRoUnl3ZHFmWG5QMENoSnluUUdLTHhKRS1tVDFRNDlIN1pUSGQyYm04dWZRNjY1WENzRFRrbFNLUnJyaG1ROGNKTkItbDRWdUVEM2t3MklPZzlSQkpFSldKQnN6RkxQN2dQYk5ydHM5QlIwcVdROTAtQ2ZHTW5PSy1MLTZhT3QxT2NYLWlkUUJvaHlYQW45emdid29OS0ZW0gHXAUFVX3lxTE1naUxNb3gtd0FaNUEwNjUydjdiR21RdVpTeER3T2lDYjhmSjdwRm5Uc1pEdjB2Y0xPOE5oMWpsZnRNOF9LLWF1R1BadjROUk16c0F4Z1RFMFpsaTJaNk5zdVNJTHBleVNQeTdQSmdDb1R0S29QQVRKcEh2bWpEd21mdmNfLURMRk9uVWFwWGxWaXRRZG5uUkc3bmotd1NISGM2SWJZSkhDRzd5VG5XbVpYSXZvcmtrdlp0b2JuRlZiZ0l3T1BBbTdRdWF5RDFlUTRoM1FuSTVV?oc=5",
+      "tweet": {
+        "setup": "My friend checked his blood sugar right before his wedding.",
+        "punch": "His mom still blamed his late-night phone screen time."
+      },
+      "comments": {
+        "source": "Indian Family Health",
+        "post": "Groom manages blood sugar smoothly through his 3-day wedding.",
+        "items": [
+          {
+            "user": "pooja.d",
+            "text": "My mom would offer methi water at pheras",
+            "reply": false
+          },
+          {
+            "user": "arjun_34",
+            "text": "And blame the 1 AM screen time",
+            "reply": true
+          },
+          {
+            "user": "neeraj.s",
+            "text": "Subah utho, sab sugar gayab",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Unke hisaab se har bimari phone se hoti hai.",
+      "_score": 104,
+      "_judge": "Classic Indian parenting trope, though option (a) explains the joke instead of executing it.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "7,000 buses, 400 km of Metro, 3 digital tickets in 100: How AI is filling Delhi’s transit data gap",
+      "context": "Commuting on a packed 9 AM Metro feels identical regardless of how many algorithms map the crowd.",
+      "angle": "AI transit analytics across 400 km of Metro only confirms what you already know at 9:15 AM: there is no room to stand.",
+      "landing_options": [
+        {
+          "line": "AI ko bhi pata hai 9 baje jagah nahi hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Seat fir bhi kisi ko nahi milti.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "400 km track pe khade hone ka data free hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Agli report mein khade rehne ka bhi graph hoga.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "400 km Metro aur AI transit data se aapko kya mila?",
+        "Subah 9:15 pe teen train chhod ke chauthi mein dhakka.",
+        "AI ko bhi pata hai 9 baje jagah nahi hai."
+      ],
+      "caption": "Somebody you know waits for four trains every morning just to breathe near the door.",
+      "trigger": "commute",
+      "target": "marketing",
+      "structure": "dialogue",
+      "move": "the_question_with_one_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "delhi metro",
+        "morning rush",
+        "office commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2dEbmFtbDVWcHRGT2JsLWNaU09yS2xpMU15bWJKU1ZPNkZ5OFRqb2lMZzNsSjB1Qk1WakxTT1lzaUNHbDdLTUpSaWZrUWRBRm85ZmZJOFJSMGFMZ1RnaHVvTkhiMjF0dl85aHJURUxHVHZvd1Vxa3JQbkN0NkpWRlZuUnNjQjFoMTNYU1cxaXVPbFQ1bXRzb3ZGR0xGUFJ5Y29JMl9ISTlpTjRIUUdSeVhncXVzOXVs0gG_AUFVX3lxTE5laExLOVlmd0dSRmJabFVZZl9jakZhZXRkN1l1Y1BCWGY4MTl5TlZ0SHpZNFFobEU5NzFMdy16MUE5ejQtN3d6NkE1dnRoaWp5ZGYzSk51cUFaZkdtZGZUS3VGT2FLUkU1TVIyYVNWeGFTUHlQS2puT1hlQm5tYThWZUJTN3R3NlVwSjNNODNTSjV0MXQwV1NSYlRrcUVfTS1uazNVRmJieFo3b0UwR19KVFk4eWdwS0g5WlR3b0lF?oc=5",
+      "tweet": {
+        "setup": "What did AI transit analytics actually change for my 9 AM commute?",
+        "punch": "Now an algorithm also knows I let three trains pass."
+      },
+      "chat": {
+        "title": "Office Carpool",
+        "messages": [
+          {
+            "from": "Nitin",
+            "text": "Metro mein AI data lag raha hai suna?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Seat milegi kya 9 baje?",
+            "kind": "text"
+          },
+          {
+            "from": "Nitin",
+            "text": "Nahi, bas bheed ka graph banega.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bina graph ke bhi pata hai full hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 97,
+      "_judge": "Good commute comedy, but slide 1 opens with a banned rhetorical question.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
+      "context": "Relatives forward every tech headline and tell thirty-something professionals with nine years of experience to pick up AI over the weekend.",
+      "angle": "Your aunt reads a 20% AI hiring stat and assumes AI is a two-month typing course you can finish on Sundays.",
+      "landing_options": [
+        {
+          "line": "Mausi ko lagta hai AI ek 3-month diploma hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mausi, main khud Excel mein atka hoon.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Agla message government form ka aayega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "20% job badhi, Mausi ki tension 200%.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Mausi ne news bheji: AI aur auto mein jobs 20% badhi.",
+        "\"Beta, tum bhi weekends pe AI kar lo.\"",
+        "Mausi, main khud Excel mein atka hoon."
+      ],
+      "caption": "Somebody in your family treats every new tech trend like a typing test.",
+      "trigger": "parents",
+      "target": "aunty",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "ai career",
+        "family advice",
+        "aunty forward"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVnQtZG5URXMzVHdwVkZmWVpkai1fcV92aV95d1JXRlVYd1hOV2llOVRrcmdIeS1nZGtMZkQyTWNLak0wT3N6STJMVl96ajJ0bDlGX3FRX0JoLUh6SURNVlNrWVpfTnV3XzdfTnViY3dyYmRKNHpqR3F1TVZma1lpa3V5U1loM2x3ZmNoY0QzYXNBM2RQZER1dldZR3hOSjN5aEpzR2s4akhFa1drNGR1S1NMcEJTak96UlZqTzJ3M1UzdUVsbXN1bjZXaGVQTUlJSGdOemppQXZ3d9IB3wFBVV95cUxNb3JHMVZiT3IxMXBDLWZZZHNXMng0eTgzZVA1TTZnRFNXb2RiWm9oaU5fZHlZcV9fODNSejBPRV9oNHF6bU9DX0NiNHFvRHJaMDh5WVFxbC1TZTItdUNNV200d29zR1M4dTQwckdDOVpfT0lVT1ozLVN5TlRfdVBBelYyUzF0a2hRb2k3Rm1idTNNTHRDS2RTdnVVR3BqOUlqNXpSUFU1NlRKcEtJRE45VTFwVVNPQlBSVjVuVmpHVmI3UUFCMndVcE1QV1F4OEg4Z3hyakJmOWxURjBHRFJV?oc=5",
+      "tweet": {
+        "setup": "My aunt read that AI jobs rose 20% and called immediately.",
+        "punch": "She asked if I can finish learning AI by next Sunday."
+      },
+      "chat": {
+        "title": "Mausi Ji",
+        "messages": [
+          {
+            "from": "Mausi Ji",
+            "text": "AI jobs up 20% across India.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Mausi Ji",
+            "text": "Beta tum bhi weekend pe AI kar lo.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mausi 9 saal se finance mein hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi Ji",
+            "text": "Haan toh 2 mahine ka course kar lo.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Mausi ko lagta hai AI ek 3-month diploma hai.",
+      "_score": 96,
+      "_judge": "The chat format carries the relative-advice comic rhythm much better than the standard card text.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "Swiggy rebounds from 52 week low; brokerage maintains 'Buy', cites two steps to cut QC burn rate",
+      "context": "Thirty-year-olds buy shares of the same delivery apps they order dinner from four times a week, hoping to break even on their own cravings.",
+      "angle": "Checking a delivery app's stock in the morning and ordering biryani on it at night is just trying to earn your own dividend.",
+      "landing_options": [
+        {
+          "line": "Apni hi biriyani ka dividend maang rahe ho.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "App 14 baar khola, order ek bhi nahi kiya.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ek red day mein pure saal ka cashback gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ab khana kam, share price zyada dekhte ho.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "30 ki umar: delivery app se khana bhi aur stock bhi.",
+        "Subah share check kiya. Raat ko burger mangwaya.",
+        "Apni hi biriyani ka dividend maang rahe ho."
+      ],
+      "caption": "Forward this to the investor who funds half the company's revenue on weekends.",
+      "trigger": "money",
+      "target": "self",
+      "structure": "escalating_list",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "delivery stock",
+        "stock market",
+        "late night"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakxkWkN6ZDVqZXVocUt1cGRvUXFOdnh3dWNXbG9WemlzSkU1bHZPRzBYaUw4a1hqUTJGZ1RpWkJVd2Q4SmR4NVFLY3pQUjhGUmVJS0pGTk5ZSEtIZnZuMnY0VEtWcWNNbkZrZGN2TFdxMm9rcHNiYjYzUEgtRUtXWlEzcjliLTJDV0EwZk0xTlRJTFFFLUl6XzFpUjVucFU3eHNSNE9Rby1Ud1dYYnBDVHhBcG9SbkdwTmIzZS05dkNFOEw5czFR?oc=5",
+      "tweet": {
+        "setup": "Bought shares of the delivery app I order from four times a week.",
+        "punch": "Now I am just trying to earn back my own late-night fees."
+      },
+      "comments": {
+        "source": "Desi Market Buzz",
+        "post": "Quick commerce stock rebounds from 52-week low.",
+        "items": [
+          {
+            "user": "rahul_trades",
+            "text": "My 11 PM cravings are holding this stock up",
+            "reply": false
+          },
+          {
+            "user": "priya_30",
+            "text": "I paid the platform fee so you win",
+            "reply": true
+          },
+          {
+            "user": "varun.k",
+            "text": "Trying to recover my biryani money",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 93,
+      "_judge": "Strong image in the landing line that nails retail investor absurdities.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 4
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "Kroger lands in trouble over US layoffs and Bengaluru hiring: What happened?",
+      "context": "Corporate press releases celebrate expanding global capability centres while offer letters hide the timezone sacrifice in fine print.",
+      "angle": "Corporate calls it scaling the Bengaluru hub in the press release; your calendar calls it working the Ohio clock at midnight.",
+      "landing_options": [
+        {
+          "line": "Bengaluru traffic by day, Ohio clock by night.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Your evening belongs to an office in Ohio.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The press release did not mention 10 PM.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "You got the job and the timezone.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Press release: We are scaling our Bengaluru hub.",
+        "Offer letter: Must stay online till 11:30 PM IST.",
+        "Bengaluru traffic by day, Ohio clock by night."
+      ],
+      "caption": "Somebody you know eats dinner at 11:30 PM because another country just woke up.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "juxtaposition",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "bengaluru tech",
+        "timezone overlap",
+        "late shift"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNai1RZ01YT2dmQWR5Wnc1cWQxRDhLMTJtNHU3OVR5MlNHUEFwZWlGSVkwSm5mZGtkenhRdDhkUGVzemRubEV2eEdzcjRRM2dMMjNIUU16YS16RTNTVUNVR0lBQjBiLU85SzV3UnpjVExJbW9nMVMzWTN3Wl9IWDc3UHhRUWR2OTRlMXA3RFdSSkdJcUVJdDlyb05tLU1aVGNmeWNQMVpsdktHVGhma1dr0gG0AUFVX3lxTE5wNFJFOWV4bzItY1FrWTJ3ZkdfME44WFNWbU1UQnNxVW9EWEF1RDliYXdHa0s1NFlTOGRIYXYyUWRqTHFDTHVXdXVOWHRsSnpJM01neHRCSFlXMWNWbEVZOHB1UEttN1Y4MmdEd1VDdWxLRU92VWtWbndLeTh4Q1RFUjdPSGluZzFUVUpRckZZSE9FN0VVZ2QwN1dTTlRVX053SkIwbGdEVkg4SWtqdFlPUVpuTg?oc=5",
+      "tweet": {
+        "setup": "Press release: Expanding our global hub in Bengaluru.",
+        "punch": "Job description: Comfortable with 11 PM daily standups."
+      },
+      "notify": {
+        "time": "11:22 PM",
+        "date": "Thursday, 4 December",
+        "items": [
+          {
+            "app": "news",
+            "title": "Expansion News",
+            "text": "Global firm opens new centre in Bengaluru.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "calendar",
+            "title": "Daily Sync",
+            "text": "US Team Standup - 10:30 PM to 11:15 PM",
+            "time": "10:25 PM"
+          },
+          {
+            "app": "food",
+            "title": "Dinner",
+            "text": "Your late order is out for delivery.",
+            "time": "11:20 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 89,
+      "_judge": "Good contrast of corporate hub prestige vs night-shift reality, though location-dependent.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Swiggy rebounds from 52 week low; brokerage maintains 'Buy', cites two steps to cut QC burn rate",
+      "context": "Quick commerce apps delight investors by cutting cash burn, which shows up on your ₹40 grocery order as four separate convenience charges.",
+      "angle": "Analysts praise quick-commerce platforms for cutting burn rate, which mostly means moving their burn onto your checkout bill.",
+      "landing_options": [
+        {
+          "line": "Inka burn rate hamare bill se kam hua hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Dahi ₹40 ki, aur 10 minute ke ₹45.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Brokerage ne Buy bola, humne Pay kiya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Agle quarter mein chammach fee bhi aayegi.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Swiggy ka stock badha kyunki burn rate kam hua.",
+        "Aapke bill mein: dahi ₹40, handling, surge, platform fee.",
+        "Inka burn rate hamare bill se kam hua hai."
+      ],
+      "caption": "Every household has one person who still clicks order despite four extra fees.",
+      "trigger": "money",
+      "target": "platform",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "quick commerce",
+        "platform fee",
+        "delivery bill"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakxkWkN6ZDVqZXVocUt1cGRvUXFOdnh3dWNXbG9WemlzSkU1bHZPRzBYaUw4a1hqUTJGZ1RpWkJVd2Q4SmR4NVFLY3pQUjhGUmVJS0pGTk5ZSEtIZnZuMnY0VEtWcWNNbkZrZGN2TFdxMm9rcHNiYjYzUEgtRUtXWlEzcjliLTJDV0EwZk0xTlRJTFFFLUl6XzFpUjVucFU3eHNSNE9Rby1Ud1dYYnBDVHhBcG9SbkdwTmIzZS05dkNFOEw5czFR?oc=5",
+      "tweet": {
+        "setup": "Delivery apps finally cut their cash burn this quarter.",
+        "punch": "Turns out they just moved the burn onto my checkout bill."
+      },
+      "notify": {
+        "time": "8:42 PM",
+        "date": "Friday, 5 December",
+        "items": [
+          {
+            "app": "news",
+            "title": "Market Alert",
+            "text": "Quick commerce firms cut cash burn rate.",
+            "time": "10:15 AM"
+          },
+          {
+            "app": "delivery",
+            "title": "Order Summary",
+            "text": "Curd Rs 40. Fees and surge Rs 38.",
+            "time": "8:40 PM"
+          },
+          {
+            "app": "upi",
+            "title": "Paid Rs 78",
+            "text": "Thank you for supporting profit margins.",
+            "time": "8:41 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 88,
+      "_judge": "Solid breakdown of app fees, but the card landing reiterates the middle slide.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 5
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "How a groom with Type 1 diabetes managed insulin during his Indian wedding",
+      "context": "Getting married in your thirties means wedding timelines have to make room for prescriptions, alarms, and medical kits alongside baraat timings.",
+      "angle": "The wedding card lists Sangeet at 7 and Baraat at 8, while the groom's phone runs a parallel schedule of insulin shots and snack alarms.",
+      "landing_options": [
+        {
+          "line": "Sherwani ke andar bhi medical pouch hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Baraat se pehle sugar check zaroori hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "30 ki shaadi mein pocket mein saunf nahi, goli hoti hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Sangeet ke baad seedha doctor ka call.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Wedding card: Sangeet 7 PM, Baraat 8 PM.",
+        "30-year-old groom schedule: insulin 6:30, snack 9:30.",
+        "Sherwani ke andar bhi medical pouch hai."
+      ],
+      "caption": "Send this to the friend getting married with a full pillbox in their bag.",
+      "trigger": "health",
+      "target": "parents",
+      "structure": "wedding_invite",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "groom health",
+        "shaadi schedule",
+        "indian groom"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbkZWRFFoRnlqMmdUWVZ4TmN1Vk5aTk5FOTNES18xMEctem1yUzNxWk51RWNObXZ0NjRoUnl3ZHFmWG5QMENoSnluUUdLTHhKRS1tVDFRNDlIN1pUSGQyYm04dWZRNjY1WENzRFRrbFNLUnJyaG1ROGNKTkItbDRWdUVEM2t3MklPZzlSQkpFSldKQnN6RkxQN2dQYk5ydHM5QlIwcVdROTAtQ2ZHTW5PSy1MLTZhT3QxT2NYLWlkUUJvaHlYQW45emdid29OS0ZW0gHXAUFVX3lxTE1naUxNb3gtd0FaNUEwNjUydjdiR21RdVpTeER3T2lDYjhmSjdwRm5Uc1pEdjB2Y0xPOE5oMWpsZnRNOF9LLWF1R1BadjROUk16c0F4Z1RFMFpsaTJaNk5zdVNJTHBleVNQeTdQSmdDb1R0S29QQVRKcEh2bWpEd21mdmNfLURMRk9uVWFwWGxWaXRRZG5uUkc3bmotd1NISGM2SWJZSkhDRzd5VG5XbVpYSXZvcmtrdlp0b2JuRlZiZ0l3T1BBbTdRdWF5RDFlUTRoM1FuSTVV?oc=5",
+      "tweet": {
+        "setup": "Wedding invite says Sangeet at 7 and Baraat at 8.",
+        "punch": "Getting married in your 30s means your alarm says insulin at 6:30."
+      },
+      "notify": {
+        "time": "8:16 PM",
+        "date": "Saturday, 6 December",
+        "items": [
+          {
+            "app": "calendar",
+            "title": "Baraat Assembly",
+            "text": "Reach lobby with horse by 8:00 PM.",
+            "time": "7:30 PM"
+          },
+          {
+            "app": "health",
+            "title": "Insulin Reminder",
+            "text": "Take evening dose before starters.",
+            "time": "7:45 PM"
+          },
+          {
+            "app": "family",
+            "title": "Mummy",
+            "text": "Pehle dance kar lo, khana baad mein.",
+            "time": "8:15 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 88,
+      "_judge": "The lockscreen format elevates the contrast between wedding timelines and health schedules.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 5,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 5
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
+      "context": "Every headline about AI job growth immediately triggers an avalanche of weekend workshop ads aimed at anxious thirty-year-olds.",
+      "angle": "When a report says AI jobs rose 20%, the biggest hiring boom is among influencers selling two-day AI workshops.",
+      "landing_options": [
+        {
+          "line": "Course bechne walon ki hiring 100% upar hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Bua ne prompt engineering ka link bhej diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "31 pe fir se syllabus naya ho gaya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Auto aur AI dono mein sirf ad dikh rahe hain.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "News aayi: AI jobs 20% badh gayi hain.",
+        "Subah se 6 ads aa gaye: 2 din mein AI seekho, ₹999 mein.",
+        "Course bechne walon ki hiring 100% upar hai."
+      ],
+      "caption": "Forward this to anyone whose feed is 90% Sunday AI masterclasses.",
+      "trigger": "corporate",
+      "target": "marketing",
+      "structure": "two_aunties",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "ai jobs",
+        "upskilling course",
+        "career shift"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVnQtZG5URXMzVHdwVkZmWVpkai1fcV92aV95d1JXRlVYd1hOV2llOVRrcmdIeS1nZGtMZkQyTWNLak0wT3N6STJMVl96ajJ0bDlGX3FRX0JoLUh6SURNVlNrWVpfTnV3XzdfTnViY3dyYmRKNHpqR3F1TVZma1lpa3V5U1loM2x3ZmNoY0QzYXNBM2RQZER1dldZR3hOSjN5aEpzR2s4akhFa1drNGR1S1NMcEJTak96UlZqTzJ3M1UzdUVsbXN1bjZXaGVQTUlJSGdOemppQXZ3d9IB3wFBVV95cUxNb3JHMVZiT3IxMXBDLWZZZHNXMng0eTgzZVA1TTZnRFNXb2RiWm9oaU5fZHlZcV9fODNSejBPRV9oNHF6bU9DX0NiNHFvRHJaMDh5WVFxbC1TZTItdUNNV200d29zR1M4dTQwckdDOVpfT0lVT1ozLVN5TlRfdVBBelYyUzF0a2hRb2k3Rm1idTNNTHRDS2RTdnVVR3BqOUlqNXpSUFU1NlRKcEtJRE45VTFwVVNPQlBSVjVuVmpHVmI3UUFCMndVcE1QV1F4OEg4Z3hyakJmOWxURjBHRFJV?oc=5",
+      "tweet": {
+        "setup": "Saw a report that AI job openings went up by 20 percent.",
+        "punch": "Pretty sure 19 percent of that is people selling AI workshops."
+      },
+      "comments": {
+        "source": "Career Pulse India",
+        "post": "AI jobs jump 20% as India hiring shifts gears: New Report",
+        "items": [
+          {
+            "user": "karan_ops",
+            "text": "19% of these jobs are selling AI courses",
+            "reply": false
+          },
+          {
+            "user": "meera.m",
+            "text": "My feed thinks I need a 4-hour boot camp",
+            "reply": true
+          },
+          {
+            "user": "deepak_32",
+            "text": "Still copying cells by hand",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 84,
+      "_judge": "Solid tech grift commentary, though the landing beat is predictable from slide 1.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 4
+      },
+      "_penalty": 13
+    },
+    {
+      "trend": "How a groom with Type 1 diabetes managed insulin during his Indian wedding",
+      "context": "Indian weddings test every health boundary because elders treat declining sweets as an insult to the family.",
+      "angle": "Managing insulin at your own wedding is easy compared to dodging four uncles holding gulab jamun near the stage.",
+      "landing_options": [
+        {
+          "line": "Mithai mana ki toh rishta toot jayega.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Insulin se zyada khatarnak Mama ji hain.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Mandap mein sugar kam, taane zyada the.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Dulhe ka dhyan pheron se zyada plate pe tha.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Shaadi mein dulha apna insulin sambhal raha hai.",
+        "Aur 4 uncle haath mein gulab jamun leke khade hain.",
+        "Insulin se zyada khatarnak Mama ji hain."
+      ],
+      "caption": "Every Indian wedding has an uncle who treats one missed sweet like an insult.",
+      "trigger": "marriage",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "indian wedding",
+        "wedding sweets",
+        "blood sugar"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbkZWRFFoRnlqMmdUWVZ4TmN1Vk5aTk5FOTNES18xMEctem1yUzNxWk51RWNObXZ0NjRoUnl3ZHFmWG5QMENoSnluUUdLTHhKRS1tVDFRNDlIN1pUSGQyYm04dWZRNjY1WENzRFRrbFNLUnJyaG1ROGNKTkItbDRWdUVEM2t3MklPZzlSQkpFSldKQnN6RkxQN2dQYk5ydHM5QlIwcVdROTAtQ2ZHTW5PSy1MLTZhT3QxT2NYLWlkUUJvaHlYQW45emdid29OS0ZW0gHXAUFVX3lxTE1naUxNb3gtd0FaNUEwNjUydjdiR21RdVpTeER3T2lDYjhmSjdwRm5Uc1pEdjB2Y0xPOE5oMWpsZnRNOF9LLWF1R1BadjROUk16c0F4Z1RFMFpsaTJaNk5zdVNJTHBleVNQeTdQSmdDb1R0S29QQVRKcEh2bWpEd21mdmNfLURMRk9uVWFwWGxWaXRRZG5uUkc3bmotd1NISGM2SWJZSkhDRzd5VG5XbVpYSXZvcmtrdlp0b2JuRlZiZ0l3T1BBbTdRdWF5RDFlUTRoM1FuSTVV?oc=5",
+      "tweet": {
+        "setup": "Managing insulin at an Indian wedding is a two-front battle.",
+        "punch": "Half is blood sugar, half is dodging three uncles with sweets."
+      },
+      "chat": {
+        "title": "Shaadi Squad",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Stage pe aao, Mama rasgulla leke khade hain.",
+            "kind": "text"
+          },
+          {
+            "from": "Groom",
+            "text": "Bhai insulin shot abhi liya hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Woh keh rahe hain shubh kaam hai, ek kha le.",
+            "kind": "text"
+          },
+          {
+            "from": "Groom",
+            "text": "Unko bolo mandap se bhaag jaunga.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Mithai mana ki toh rishta toot jayega.",
+      "_score": 82,
+      "_judge": "Relatable wedding dynamic, but option (a) gets moralistic while option (b) saves it.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "Bought an iPhone on EMI? Apple may block your WhatsApp and Instagram if you miss a payment",
+      "context": "Parents treat an expensive phone as proof you have made it, even when a lender controls what opens on the screen.",
+      "angle": "Parents admire the triple camera while the bank still owns the right to open your chat.",
+      "landing_options": [
+        {
+          "line": "Camera mera hai, screen kiraye pe.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mummy, phone abhi bank ke naam hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ek aur kist bachi hai, phir mera.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Teen cameras hain, teenon EMI pe.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Papa pooch rahe hain naya iPhone kitne ka pada.",
+        "Maine kaha 24 mahine aur 2 apps ki shart pe.",
+        "Camera mera hai, screen kiraye pe."
+      ],
+      "caption": "Show this to the friend flexing a pro camera on a 24-month plan.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "phone emi",
+        "parents pride",
+        "monthly kist"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazhzbkpmanptWFlpLVJWQ0Znc0p4a0hyeFFqZ3FNX3d1R0t2MWJudmMycUdiNXNReGZ0WlRKelN3bHlwb01aX0hXLWQyRGgwLTQ5ZWNEUW0xNU5PVGxVbW9xZnpvUDJ5UFJMYk5Bd0VSVjFHLUZfZElySnlCZmpTRG16S0JxX1QyYWtXWHJXbl8wdFBER1cxTk5PVnJrZ0ZyamQtY3NPcldCMzg2bVFjMnhQR25qWERWMmQ1NU5WaThfR20wY3FKV2ZCejAydE90RWZueVdfYTBCalkySWdyanZXNGtfUkVKYzJweNIB8gFBVV95cUxNTUQtd0NFUTItYWM3M21BaVh5YmttUmVLWHVTb2FPNkRYOU5EdUI1UThtOXlCNjByYlFnOHBoMEVFWDdkbjNXRnp6dTVqSEpRRXZVSWRQNFZ0ejRSbWJlYVZsVzUybzk4YkRDam9wR1RKMFhjZ01IdUtHU2k0UzNJTHhsaU9yYTNYeTFLNmlGdlBsRGw0NHlWajBzenVHQmVORzFwWUw0anVsaWR1Zm9HX0ZqUmQ4aDJVTTBFZ1hfbFV5dk5BaGtsNk80NHc5UHJnTVR2YnUtc1JPVE5pa2k4WEpRS1JWX1JKLUs3a2xmR2ozdw?oc=5",
+      "tweet": {
+        "setup": "My dad asked how much my new flagship phone cost.",
+        "punch": "24 monthly instalments and conditional permission to open chat."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Naya phone liya? Photo bhejo.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "24 mahine ka plan hai Papa.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Kitna achha camera hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Camera mera hai, screen kiraye pe.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 81,
+      "_judge": "The landing reads like a clever observation rather than a surprising joke.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "Kroger lands in trouble over US layoffs and Bengaluru hiring: What happened?",
+      "context": "Foreign news frames Bengaluru hiring as a win for India, while Indian tech workers just inherit late-night US overlap calls.",
+      "angle": "When a foreign company lays off abroad and hires in Bengaluru, the Indian team gets Indian pay for US midnight shifts.",
+      "landing_options": [
+        {
+          "line": "Salary Indian, shift abhi bhi US wali.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Bas raat 11 baje ka overlap mil gaya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ek layoff ne hamare 4 ghante aur le liye.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Bengaluru ko kaam mila, neend nahi.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "US company ne wahan layoff kiya aur Bengaluru mein hiring kholi.",
+        "Foreign media ko lagta hai hum khush hain.",
+        "Salary Indian, shift abhi bhi US wali."
+      ],
+      "caption": "Every global team call in Bengaluru starts right after dinner.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "interview",
+      "move": "the_banal_true_answer",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru hiring",
+        "us layoffs",
+        "night shift"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNai1RZ01YT2dmQWR5Wnc1cWQxRDhLMTJtNHU3OVR5MlNHUEFwZWlGSVkwSm5mZGtkenhRdDhkUGVzemRubEV2eEdzcjRRM2dMMjNIUU16YS16RTNTVUNVR0lBQjBiLU85SzV3UnpjVExJbW9nMVMzWTN3Wl9IWDc3UHhRUWR2OTRlMXA3RFdSSkdJcUVJdDlyb05tLU1aVGNmeWNQMVpsdktHVGhma1dr0gG0AUFVX3lxTE5wNFJFOWV4bzItY1FrWTJ3ZkdfME44WFNWbU1UQnNxVW9EWEF1RDliYXdHa0s1NFlTOGRIYXYyUWRqTHFDTHVXdXVOWHRsSnpJM01neHRCSFlXMWNWbEVZOHB1UEttN1Y4MmdEd1VDdWxLRU92VWtWbndLeTh4Q1RFUjdPSGluZzFUVUpRckZZSE9FN0VVZ2QwN1dTTlRVX053SkIwbGdEVkg4SWtqdFlPUVpuTg?oc=5",
+      "tweet": {
+        "setup": "Foreign news is mad their jobs moved to Bengaluru.",
+        "punch": "Brother, we just got 11 PM calls for a third of the salary."
+      },
+      "comments": {
+        "source": "Global Tech Watch",
+        "post": "Company faces backlash after US layoffs and Bengaluru hiring.",
+        "items": [
+          {
+            "user": "siddharth_blr",
+            "text": "Wait till they see our 10 PM calendar",
+            "reply": false
+          },
+          {
+            "user": "ananya.k",
+            "text": "One person here does two shifts",
+            "reply": true
+          },
+          {
+            "user": "nikhil_30",
+            "text": "Same stress, rupee payroll",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 79,
+      "_judge": "Accurate corporate reality, but lands on a familiar observation rather than a punchline.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 4,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Pune Traffic Alert: Special Arrangements on FC Road From December 12 to 20 for Book Festival",
+      "context": "In your twenties a city festival meant going out; in your thirties it means reading traffic advisories so you can avoid the neighbourhood.",
+      "angle": "At 31, you don't ask which authors are coming to the book festival; you read the traffic diversion map and stay home.",
+      "landing_options": [
+        {
+          "line": "You now plan December around one U-turn.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "You only read the parking diversion map.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Two hours on the road for one stall.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Books stay inside. You stay on the flyover.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "At 22, a 9-day book festival meant new paperbacks.",
+        "At 31, you open the traffic notice before the stall list.",
+        "You now plan December around one U-turn."
+      ],
+      "caption": "Send this to the friend who checks maps before saying yes to coffee.",
+      "trigger": "commute",
+      "target": "self",
+      "structure": "then_now",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": false,
+      "keywords": [
+        "book festival",
+        "pune commute",
+        "road diversion"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFcwMF9mQmRBbnVXNWhKRXJkZFY3X3pPYnJXTUd2bmw5eTRuZGNwQVlvYkF6ZW92aDhwN3Nhdi1MRHRIblExSGFoMGhDTjQxOGdQaDNqMHFwUDYzaXB5ZnNQYXFia2YwNy1PSGFIMlFhSGljbVFaY201UXdGWXlEZmJFTFYzbFhHeE5jdUtKcWdOOHNvSmRVRVdfYkQ1Q19TSnJCaHdydDh4ZFVjZkdoeQ?oc=5",
+      "tweet": {
+        "setup": "At 22, a 9-day book festival meant buying novels.",
+        "punch": "At 31, I read the traffic diversion notice and stay home."
+      },
+      "comments": {
+        "source": "City Traffic Updates",
+        "post": "Road diversions Dec 12 to 20 for the Book Festival.",
+        "items": [
+          {
+            "user": "sneha_pune",
+            "text": "Put the books on a delivery app please",
+            "reply": false
+          },
+          {
+            "user": "vikram.k",
+            "text": "8 days of traffic for one bookmark",
+            "reply": true
+          },
+          {
+            "user": "rohit_93",
+            "text": "The detour map is my winter novel",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 78,
+      "_judge": "Accurate shift in priorities with age, but lacks a violent laugh or turn.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
+      "context": "Headline numbers say corporate hiring is booming while your own team has been on a backfill freeze since last spring.",
+      "angle": "Reports celebrate a 20% hiring jump while your team lost two people in March and replaced them with one chatbot licence.",
+      "landing_options": [
+        {
+          "line": "One person does three jobs using one prompt.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Replacement hire is still waiting for approval.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Same salary, four extra tools required.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The budget went to the press release.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Report says AI hiring jumped 20% this year.",
+        "Your team lost two people in March and hired zero.",
+        "One person does three jobs using one prompt."
+      ],
+      "caption": "Pass this along to the teammate doing three people's work since Q2.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "hiring freeze",
+        "workplace ai",
+        "team workload"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVnQtZG5URXMzVHdwVkZmWVpkai1fcV92aV95d1JXRlVYd1hOV2llOVRrcmdIeS1nZGtMZkQyTWNLak0wT3N6STJMVl96ajJ0bDlGX3FRX0JoLUh6SURNVlNrWVpfTnV3XzdfTnViY3dyYmRKNHpqR3F1TVZma1lpa3V5U1loM2x3ZmNoY0QzYXNBM2RQZER1dldZR3hOSjN5aEpzR2s4akhFa1drNGR1S1NMcEJTak96UlZqTzJ3M1UzdUVsbXN1bjZXaGVQTUlJSGdOemppQXZ3d9IB3wFBVV95cUxNb3JHMVZiT3IxMXBDLWZZZHNXMng0eTgzZVA1TTZnRFNXb2RiWm9oaU5fZHlZcV9fODNSejBPRV9oNHF6bU9DX0NiNHFvRHJaMDh5WVFxbC1TZTItdUNNV200d29zR1M4dTQwckdDOVpfT0lVT1ozLVN5TlRfdVBBelYyUzF0a2hRb2k3Rm1idTNNTHRDS2RTdnVVR3BqOUlqNXpSUFU1NlRKcEtJRE45VTFwVVNPQlBSVjVuVmpHVmI3UUFCMndVcE1QV1F4OEg4Z3hyakJmOWxURjBHRFJV?oc=5",
+      "tweet": {
+        "setup": "Industry report says AI hiring jumped 20 percent this year.",
+        "punch": "My team lost two people in March and got one chatbot licence."
+      },
+      "notify": {
+        "time": "11:05 AM",
+        "date": "Wednesday, 3 December",
+        "items": [
+          {
+            "app": "news",
+            "title": "Hiring Report",
+            "text": "AI roles rise 20% as companies expand.",
+            "time": "9:00 AM"
+          },
+          {
+            "app": "mail",
+            "title": "HR Update",
+            "text": "Q3 backfill freeze continues till March.",
+            "time": "10:15 AM"
+          },
+          {
+            "app": "work",
+            "title": "Manager",
+            "text": "Can you automate the monthly deck too?",
+            "time": "11:02 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 69,
+      "_judge": "Too corporate and dry, reading more like workplace exhaustion than a sharp joke.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 2,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "7,000 buses, 400 km of Metro, 3 digital tickets in 100: How AI is filling Delhi’s transit data gap",
+      "context": "Commuters get futuristic AI dashboards while standing at the exact same bus stop waiting 20 minutes late.",
+      "angle": "Your bus was 20 minutes late in 2015 and is still 20 minutes late in 2026, only now it has AI transit analytics.",
+      "landing_options": [
+        {
+          "line": "Bas traffic mein khade rehne ka naam badla hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "2014 mein bhi 20 minute late thi, aaj bhi.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "AI ne bhi bola: bhai metro pakad lo.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ab late hone ka reason dashboard pe aata hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "2015: Bus 20 minute late hai.",
+        "2026: AI transit data hai. Bus abhi bhi late hai.",
+        "Bas traffic mein khade rehne ka naam badla hai."
+      ],
+      "caption": "Show this to someone who still trusts the \"arriving in 2 minutes\" dot.",
+      "trigger": "commute",
+      "target": "marketing",
+      "structure": "definition_drift",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "bus tracker",
+        "delhi commute",
+        "late bus"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2dEbmFtbDVWcHRGT2JsLWNaU09yS2xpMU15bWJKU1ZPNkZ5OFRqb2lMZzNsSjB1Qk1WakxTT1lzaUNHbDdLTUpSaWZrUWRBRm85ZmZJOFJSMGFMZ1RnaHVvTkhiMjF0dl85aHJURUxHVHZvd1Vxa3JQbkN0NkpWRlZuUnNjQjFoMTNYU1cxaXVPbFQ1bXRzb3ZGR0xGUFJ5Y29JMl9ISTlpTjRIUUdSeVhncXVzOXVs0gG_AUFVX3lxTE5laExLOVlmd0dSRmJabFVZZl9jakZhZXRkN1l1Y1BCWGY4MTl5TlZ0SHpZNFFobEU5NzFMdy16MUE5ejQtN3d6NkE1dnRoaWp5ZGYzSk51cUFaZkdtZGZUS3VGT2FLUkU1TVIyYVNWeGFTUHlQS2puT1hlQm5tYThWZUJTN3R3NlVwSjNNODNTSjV0MXQwV1NSYlRrcUVfTS1uazNVRmJieFo3b0UwR19KVFk4eWdwS0g5WlR3b0lF?oc=5",
+      "tweet": {
+        "setup": "2015: My bus is 20 minutes late.",
+        "punch": "2026: My AI-tracked bus is 20 minutes late with a live map."
+      },
+      "notify": {
+        "time": "9:06 AM",
+        "date": "Monday, 8 December",
+        "items": [
+          {
+            "app": "news",
+            "title": "Smart Transit",
+            "text": "AI now predicts city bus arrivals live.",
+            "time": "8:30 AM"
+          },
+          {
+            "app": "reminder",
+            "title": "Bus Tracker",
+            "text": "Arriving in 2 mins. (Updated 18 mins ago).",
+            "time": "8:45 AM"
+          },
+          {
+            "app": "work",
+            "title": "Team Lead",
+            "text": "Daily standup started. Where are you?",
+            "time": "9:05 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 68,
+      "_judge": "The landing line moralises the premise rather than delivering a comic turn.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Pune Traffic Alert: Special Arrangements on FC Road From December 12 to 20 for Book Festival",
+      "context": "Urban friendships at 30 revolve around logistics, parking spots, and avoiding closed roads rather than actual plans.",
+      "angle": "A friend sends a 47-second voice note about a book fair, and 37 seconds of it are about where to park the scooter.",
+      "landing_options": [
+        {
+          "line": "Dost kam, traffic reporter zyada ban gaye ho.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "47 second mein sirf U-turn samjhaya hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Baat books ki thi, pahunchi flyover pe.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Chai ka plan bhi Google Maps banata hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Dost ne book fair ka 47-second voice note bheja.",
+        "10 second books pe. 37 second parking aur signal pe.",
+        "47 second mein sirf U-turn samjhaya hai."
+      ],
+      "caption": "Every weekend group chat turns into a live traffic bulletin by Friday night.",
+      "trigger": "commute",
+      "target": "self",
+      "structure": "voice_note",
+      "move": "flat_restatement",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "pune weekend",
+        "voice note",
+        "traffic update"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFcwMF9mQmRBbnVXNWhKRXJkZFY3X3pPYnJXTUd2bmw5eTRuZGNwQVlvYkF6ZW92aDhwN3Nhdi1MRHRIblExSGFoMGhDTjQxOGdQaDNqMHFwUDYzaXB5ZnNQYXFia2YwNy1PSGFIMlFhSGljbVFaY201UXdGWXlEZmJFTFYzbFhHeE5jdUtKcWdOOHNvSmRVRVdfYkQ1Q19TSnJCaHdydDh4ZFVjZkdoeQ?oc=5",
+      "tweet": {
+        "setup": "My friend sent a 47-second voice note about a book festival.",
+        "punch": "Ten seconds on books and thirty-seven on where to park."
+      },
+      "chat": {
+        "title": "Saturday Plan",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "0:47",
+            "kind": "voice"
+          },
+          {
+            "from": "You",
+            "text": "Short mein bata, kaunsa road band hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "FC Road chhod ke Deccan se aana padega.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Books rehne de, chai pe milte hain.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Dost kam, traffic reporter zyada ban gaye ho.",
+      "_score": 64,
+      "_judge": "The narrator explains the joke at the end instead of letting the numbers land.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 8
+    },
+    {
+      "trend": "Bought an iPhone on EMI? Apple may block your WhatsApp and Instagram if you miss a payment",
+      "context": "Urban thirty-year-olds buy flagship phones on 24-month EMIs while WhatsApp and Instagram are their entire social life.",
+      "angle": "Missing one EMI doesn't just hurt your credit score; it takes away the family group and the memes you use to survive the month.",
+      "landing_options": [
+        {
+          "line": "EMI miss hui toh Good Morning bhi band.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mummy ka call seedha bank se aayega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Phone chalane ki salary alag se chahiye.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ab status bhi credit score se chalega.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Phone EMI pe liya hai. Ek kist miss hui toh WhatsApp band.",
+        "Support bola: sirf emergency calls chalenge.",
+        "EMI miss hui toh Good Morning bhi band."
+      ],
+      "caption": "Somebody you know is one missed payment away from losing their reel streak.",
+      "trigger": "money",
+      "target": "platform",
+      "structure": "customer_support",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "iphone emi",
+        "phone lock",
+        "missed payment"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazhzbkpmanptWFlpLVJWQ0Znc0p4a0hyeFFqZ3FNX3d1R0t2MWJudmMycUdiNXNReGZ0WlRKelN3bHlwb01aX0hXLWQyRGgwLTQ5ZWNEUW0xNU5PVGxVbW9xZnpvUDJ5UFJMYk5Bd0VSVjFHLUZfZElySnlCZmpTRG16S0JxX1QyYWtXWHJXbl8wdFBER1cxTk5PVnJrZ0ZyamQtY3NPcldCMzg2bVFjMnhQR25qWERWMmQ1NU5WaThfR20wY3FKV2ZCejAydE90RWZueVdfYTBCalkySWdyanZXNGtfUkVKYzJweNIB8gFBVV95cUxNTUQtd0NFUTItYWM3M21BaVh5YmttUmVLWHVTb2FPNkRYOU5EdUI1UThtOXlCNjByYlFnOHBoMEVFWDdkbjNXRnp6dTVqSEpRRXZVSWRQNFZ0ejRSbWJlYVZsVzUybzk4YkRDam9wR1RKMFhjZ01IdUtHU2k0UzNJTHhsaU9yYTNYeTFLNmlGdlBsRGw0NHlWajBzenVHQmVORzFwWUw0anVsaWR1Zm9HX0ZqUmQ4aDJVTTBFZ1hfbFV5dk5BaGtsNk80NHc5UHJnTVR2YnUtc1JPVE5pa2k4WEpRS1JWX1JKLUs3a2xmR2ozdw?oc=5",
+      "tweet": {
+        "setup": "Missed one phone EMI and the lender threatened to lock my apps.",
+        "punch": "Not calling or banking, just the family group and reels."
+      },
+      "notify": {
+        "time": "1:18 PM",
+        "date": "Tuesday, 14 October",
+        "items": [
+          {
+            "app": "bank",
+            "title": "EMI failed",
+            "text": "Rs 4,999 unpaid. Clear by 5 PM.",
+            "time": "9:05 AM"
+          },
+          {
+            "app": "system",
+            "title": "Apps locked",
+            "text": "Chat and reels paused till dues clear.",
+            "time": "11:30 AM"
+          },
+          {
+            "app": "family",
+            "title": "Mummy",
+            "text": "Seen nahi dikh raha, sab theek hai?",
+            "time": "1:15 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 60,
+      "_judge": "The landing simply repeats the setup instead of executing a true punchline turn.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 10
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "Bought an iPhone on EMI? Apple may block your WhatsApp and Instagram if you miss a payment",
+      "context": "Salaried thirty-year-olds already feel their phone belongs to work; now even defaults protect work discipline over leisure.",
+      "angle": "Your social apps freeze on a missed EMI, while the morning alarm politely stays active so you still make it to work.",
+      "landing_options": [
+        {
+          "line": "Your alarm still works so you reach office.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Payment pending. Silence restored.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "At least your boss can still call.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The recovery agent lives inside your pocket.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "If you miss a phone EMI, social apps lock first.",
+        "No reels. No group chat. Only calls stay open.",
+        "Your alarm still works so you reach office."
+      ],
+      "caption": "Every office has someone whose work mail would stay unlocked even in a blackout.",
+      "trigger": "money",
+      "target": "app",
+      "structure": "terms_and_conditions",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "phone instalment",
+        "app lock",
+        "emi rules"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazhzbkpmanptWFlpLVJWQ0Znc0p4a0hyeFFqZ3FNX3d1R0t2MWJudmMycUdiNXNReGZ0WlRKelN3bHlwb01aX0hXLWQyRGgwLTQ5ZWNEUW0xNU5PVGxVbW9xZnpvUDJ5UFJMYk5Bd0VSVjFHLUZfZElySnlCZmpTRG16S0JxX1QyYWtXWHJXbl8wdFBER1cxTk5PVnJrZ0ZyamQtY3NPcldCMzg2bVFjMnhQR25qWERWMmQ1NU5WaThfR20wY3FKV2ZCejAydE90RWZueVdfYTBCalkySWdyanZXNGtfUkVKYzJweNIB8gFBVV95cUxNTUQtd0NFUTItYWM3M21BaVh5YmttUmVLWHVTb2FPNkRYOU5EdUI1UThtOXlCNjByYlFnOHBoMEVFWDdkbjNXRnp6dTVqSEpRRXZVSWRQNFZ0ejRSbWJlYVZsVzUybzk4YkRDam9wR1RKMFhjZ01IdUtHU2k0UzNJTHhsaU9yYTNYeTFLNmlGdlBsRGw0NHlWajBzenVHQmVORzFwWUw0anVsaWR1Zm9HX0ZqUmQ4aDJVTTBFZ1hfbFV5dk5BaGtsNk80NHc5UHJnTVR2YnUtc1JPVE5pa2k4WEpRS1JWX1JKLUs3a2xmR2ozdw?oc=5",
+      "tweet": {
+        "setup": "Miss a phone instalment and they lock your social apps.",
+        "punch": "Your alarm clock stays unlocked so you still make it to work."
+      },
+      "comments": {
+        "source": "Tech Loan Alerts",
+        "post": "Missed device EMIs may now restrict messaging and social apps.",
+        "items": [
+          {
+            "user": "rohan_blr",
+            "text": "At least block my work email too",
+            "reply": false
+          },
+          {
+            "user": "neha.sharma",
+            "text": "Finally a valid excuse for DND",
+            "reply": true
+          },
+          {
+            "user": "amit_31",
+            "text": "Alarm works so you earn the EMI",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic"
+      ]
+    },
+    {
+      "trend": "Pune Traffic Alert: Special Arrangements on FC Road From December 12 to 20 for Book Festival",
+      "context": "Thirty-year-olds living in metros lose entire weekends to single-road diversions while parents back home live in ten-minute towns.",
+      "angle": "An eight-day traffic alert on FC Road ruins your city weekend, while back home Papa thinks three cars at a crossing is heavy traffic.",
+      "landing_options": [
+        {
+          "line": "Papa ke liye 3 gaadi bhi heavy jam hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Yahan kitaabon ke liye bhi flyover band hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ek book fair ne pura December block kar diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ghar pe traffic sirf shaadi ke din hota hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "FC Road pe 8 din book fair ka traffic alert hai.",
+        "Yahan 4 km mein 1 ghanta. Ghar pe pura shehar 10 min.",
+        "Papa ke liye 3 gaadi bhi heavy jam hai."
+      ],
+      "caption": "Every hometown dad has a completely different scale for road rage.",
+      "trigger": "commute",
+      "target": "parents",
+      "structure": "group_chat",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "pune traffic",
+        "fc road",
+        "hometown traffic"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFcwMF9mQmRBbnVXNWhKRXJkZFY3X3pPYnJXTUd2bmw5eTRuZGNwQVlvYkF6ZW92aDhwN3Nhdi1MRHRIblExSGFoMGhDTjQxOGdQaDNqMHFwUDYzaXB5ZnNQYXFia2YwNy1PSGFIMlFhSGljbVFaY201UXdGWXlEZmJFTFYzbFhHeE5jdUtKcWdOOHNvSmRVRVdfYkQ1Q19TSnJCaHdydDh4ZFVjZkdoeQ?oc=5",
+      "tweet": {
+        "setup": "My city issued an 8-day traffic alert for a book fair.",
+        "punch": "Meanwhile my dad still calls three cars at a signal heavy traffic."
+      },
+      "chat": {
+        "title": "Ghar Wale",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Aa jao weekend pe, yahan traffic nahi hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Yahan book fair se road band hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Yahan bhi aaj 3 gaadi khadi thi gate pe.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Woh jam nahi, parking hai Papa.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "too close to g131 (78% similar)"
+      ]
+    }
+  ]
+}

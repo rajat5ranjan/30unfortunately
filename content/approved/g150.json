@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Swiggy rebounds from 52 week low; brokerage maintains 'Buy', cites two steps to cut QC burn rate",
+      "context": "When quick commerce hikes minimum order limits to improve profitability, you spend three times as much on junk snacks to save a small fee.",
+      "angle": "Adding cookies and chips to a ₹20 lemon order just to dodge a delivery fee is peak thirty-year-old household economics.",
+      "landing_options": [
+        {
+          "line": "Bachaya kuch nahi, bas chips aa gaye.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Free delivery ke chakkar mein fridge bhar gaya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ek dhaniya mangwana tha, ration aa gaya.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Burn rate app ka kam hua, bill aapka badha.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Delivery app ne free cart limit badha di.",
+        "Chahiye ₹20 ka nimbu tha. Saath mein cookies aur chips.",
+        "Bachaya kuch nahi, bas chips aa gaye."
+      ],
+      "caption": "Somebody in your flat always adds ice cream just to hit free delivery.",
+      "trigger": "money",
+      "target": "app",
+      "structure": "dialogue",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "free delivery",
+        "cart minimum",
+        "grocery app"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakxkWkN6ZDVqZXVocUt1cGRvUXFOdnh3dWNXbG9WemlzSkU1bHZPRzBYaUw4a1hqUTJGZ1RpWkJVd2Q4SmR4NVFLY3pQUjhGUmVJS0pGTk5ZSEtIZnZuMnY0VEtWcWNNbkZrZGN2TFdxMm9rcHNiYjYzUEgtRUtXWlEzcjliLTJDV0EwZk0xTlRJTFFFLUl6XzFpUjVucFU3eHNSNE9Rby1Ud1dYYnBDVHhBcG9SbkdwTmIzZS05dkNFOEw5czFR?oc=5",
+      "tweet": {
+        "setup": "Needed one lemon worth Rs 20 for dinner tonight.",
+        "punch": "Added cookies and chips to save Rs 25 on delivery."
+      },
+      "chat": {
+        "title": "Flat 402",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Nimbu mangwa raha hoon, kuch chahiye?",
+            "kind": "text"
+          },
+          {
+            "from": "Kabir",
+            "text": "Nahi, bas nimbu le le.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Free delivery ke liye ice cream daal di.",
+            "kind": "text"
+          },
+          {
+            "from": "Kabir",
+            "text": "150 extra diya 25 bachane ke liye.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g150",
+      "rank_score": 113,
+      "rank_verdict": "Highly relatable quick-commerce trap with a punchy, flat finish.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 4,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 14 of last 30; over card 3.7, tweet 4.1"
+    }
+  ]
+}

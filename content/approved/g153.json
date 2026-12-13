@@ -1,0 +1,85 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "How a groom with Type 1 diabetes managed insulin during his Indian wedding",
+      "context": "Indian mothers acknowledge modern medicine right up until they blame your lab results on using your phone past midnight.",
+      "angle": "Even when a groom meticulously manages insulin through his wedding, Mummy blames every health issue on late-night phone scrolling.",
+      "landing_options": [
+        {
+          "line": "Unke hisaab se har bimari phone se hoti hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Shaadi ke baad sab theek ho jayega, beta.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Subah 5 baje utho, insulin band ho jayega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Doctor se zyada bharosa methi paani pe hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Dulhe ne mandap se pehle insulin check kiya.",
+        "Mummy boli: raat ko phone kam chalaya karo aur methi piyo.",
+        "Subah 5 baje utho, insulin band ho jayega."
+      ],
+      "caption": "Whose mother blames every lab report on staying awake past 11 PM.",
+      "trigger": "health",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "mummy advice",
+        "blood sugar",
+        "family remedies"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbkZWRFFoRnlqMmdUWVZ4TmN1Vk5aTk5FOTNES18xMEctem1yUzNxWk51RWNObXZ0NjRoUnl3ZHFmWG5QMENoSnluUUdLTHhKRS1tVDFRNDlIN1pUSGQyYm04dWZRNjY1WENzRFRrbFNLUnJyaG1ROGNKTkItbDRWdUVEM2t3MklPZzlSQkpFSldKQnN6RkxQN2dQYk5ydHM5QlIwcVdROTAtQ2ZHTW5PSy1MLTZhT3QxT2NYLWlkUUJvaHlYQW45emdid29OS0ZW0gHXAUFVX3lxTE1naUxNb3gtd0FaNUEwNjUydjdiR21RdVpTeER3T2lDYjhmSjdwRm5Uc1pEdjB2Y0xPOE5oMWpsZnRNOF9LLWF1R1BadjROUk16c0F4Z1RFMFpsaTJaNk5zdVNJTHBleVNQeTdQSmdDb1R0S29QQVRKcEh2bWpEd21mdmNfLURMRk9uVWFwWGxWaXRRZG5uUkc3bmotd1NISGM2SWJZSkhDRzd5VG5XbVpYSXZvcmtrdlp0b2JuRlZiZ0l3T1BBbTdRdWF5RDFlUTRoM1FuSTVV?oc=5",
+      "tweet": {
+        "setup": "My friend checked his blood sugar right before his wedding.",
+        "punch": "His mom still blamed his late-night phone screen time."
+      },
+      "comments": {
+        "source": "Indian Family Health",
+        "post": "Groom manages blood sugar smoothly through his 3-day wedding.",
+        "items": [
+          {
+            "user": "pooja.d",
+            "text": "My mom would offer methi water at pheras",
+            "reply": false
+          },
+          {
+            "user": "arjun_34",
+            "text": "And blame the 1 AM screen time",
+            "reply": true
+          },
+          {
+            "user": "neeraj.s",
+            "text": "Subah utho, sab sugar gayab",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-13",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "landing_replaced": "Unke hisaab se har bimari phone se hoti hai.",
+      "id": "g153",
+      "rank_score": 104,
+      "rank_verdict": "Classic Indian parenting trope, though option (a) explains the joke instead of executing it.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "style": "comments",
+      "style_why": "fit 4, 3 of last 30; over card 2.7, tweet 3.1"
+    }
+  ]
+}
