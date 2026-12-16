@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Meta brings Muse AI agent to India, ropes in Zomato, Swiggy, ixigo, and others",
+      "context": "Delivery platforms sell AI convenience while packing every checkout screen with dark patterns, extra fees, and pre-checked boxes.",
+      "angle": "AI can automate choosing your meal, yet even the robot still has to uncheck three pop-ups and a donation box at checkout.",
+      "landing_options": [
+        {
+          "line": "Even the robot has to uncheck the tip.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The AI still pays handling charges.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Half the bill is still packaging.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The agent got stuck on a membership prompt.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "An AI agent will now order your dinner in two seconds.",
+        "Checkout still hides a platform fee and 3 pop-ups.",
+        "Even the robot has to uncheck the tip."
+      ],
+      "caption": "You know who checks every single line of the delivery bill before hitting pay.",
+      "trigger": "decision_fatigue",
+      "target": "platform",
+      "structure": "juxtaposition",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "delivery checkout",
+        "dark patterns",
+        "ai agent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVE0ycUdJWmVWYW1KYlVBM1hXRGtVTkJQQjVGVFpDR2RORXExLW1RNFp5enEza1hwRlZGTEJYZTZjLWh4NGdZM2FnMVhhejhzdkpEeEJGSjBER0tpZi14QV9nZE5PNE80XzBQUFIzeGZKbUVSWGo2bndSbXNrNy1HaXBtdkUyZFJSZEd0cFpVeXJ2MFE2eVM1bElXcC1mYjQzQWt5OXd1Z29sNV9nQkRjcEk2TVBUN3N4aDlhbDh3YmVSa2RtcjNpejJHUkZMLWtxdVHSAdcBQVVfeXFMT2J0TktUeUN0MWw1VmFNSEdjeGdpQnhDWFZxR0ktelc3aGFyWWwyQkNEZm5jMjdqQXdOWmdvUS1PejRKS3ZyT2FKbjhPbWZVS0tWMWVBazV2d2dTQjhhUXVwSmMzYk1lMEVnbjlPUFNqNDZJRGE5TUhuRVljZy1YQzR1VlFldUpabDZoNHFIRnZpRUUzSTZwOWtnMG02Y1ZiU2tSc1g4SjBUczhBbnNHZWNvSDQ3aERWdERzTWptVDR0enFnREV0M09oNkdFc24wYkNmN2NrVE0?oc=5",
+      "tweet": {
+        "setup": "Tech giants built an AI agent to order your dinner automatically.",
+        "punch": "Even the robot still has to uncheck three pop-ups at checkout."
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g156",
+      "rank_score": 109,
+      "rank_verdict": "Clever modern tech satire with a tight, funny visual conclusion.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4
+      },
+      "style": "tweet",
+      "style_why": "fit 4, 6 of last 30; over card 2.7"
+    }
+  ]
+}

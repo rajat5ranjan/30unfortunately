@@ -1,0 +1,81 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Bengaluru Jatre turns into harrowing traffic nightmare",
+      "context": "Renters in metro cities pay premium rent based on advertised commute times that only exist in the middle of the night.",
+      "angle": "Brokers advertise flats as 10 minutes from the office using travel speeds only achievable at 3 AM.",
+      "landing_options": [
+        {
+          "line": "The broker measured it at 3 AM.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The 10 minutes ends at the building gate.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Monday morning turns it into a road trip.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Walking takes 40 minutes less.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "The flat listing says \"10 minutes from office.\"",
+        "Monday 9 AM: 74 minutes. Rainy Tuesday: 110 minutes.",
+        "The broker measured it at 3 AM."
+      ],
+      "caption": "Somebody you know signed a lease because the broker promised 10 minutes to office.",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "flat hunting",
+        "office commute",
+        "bengaluru rent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGRNZGNhMjFEaDVxUHd0d1B2U19tbEkwM0FCc1ppUWt6UWh1WTBYVEE0UDU4LVVGQ1N3eXl6NDMwcEN5T2VaSUhnRjhjd1ZqN1BHTldCTFgzSXB5YzJjNzUxRWNXZlp4SmZNdGM4NkF2MmZOV0tXdWpEaHZETlJySjNqT3dBdVhRMmZNYllVcFFQWGM1bU4xZFBpRGNCM3E0ZUZDVGVYRHptOUdrT1F6Q09OV1FGdEnSAcQBQVVfeXFMUEFxbGo2ODNVaTItS29MXzdZS2NuVllBdlJ3Ui1GYTlvbGVURjNGMFItS2daQU8yNVZXX1RBaERCd1ZacFpSNDNidXM0Mi1sUE9YdGVvdVVodHFkVmRXbXNUS0NaVncyUEFaeUNMc1Y4d0lSMnVtMzlRTHNISWJBVnZMeEpXaWN5YlJacDVnR3prMk9VMENmZWtxbC05ZVhxLXdMRjQ1bDVSTWFLNTR5TjFna1ZfTlhJVER4YUdfVFNtMDJNSA?oc=5",
+      "tweet": {
+        "setup": "The flat listing promised 10 minutes to the tech park.",
+        "punch": "On Monday morning it takes 74 minutes. The broker measured it at 3 AM."
+      },
+      "comments": {
+        "source": "City Rent Watch",
+        "post": "2BHK available. Just 10 minutes from IT Park.",
+        "items": [
+          {
+            "user": "arjun_blr",
+            "text": "By helicopter or on foot?"
+          },
+          {
+            "user": "megha.s",
+            "text": "3 AM timing mat likho bro"
+          },
+          {
+            "user": "vikram_93",
+            "text": "10 min sirf gate se main road tak hai"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g157",
+      "rank_score": 108,
+      "rank_verdict": "Classic real-estate exaggeration executed cleanly with precise timing.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "style": "comments",
+      "style_why": "fit 4, 4 of last 30; over card 2.8, tweet 3.0"
+    }
+  ]
+}

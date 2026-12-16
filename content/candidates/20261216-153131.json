@@ -1,0 +1,1456 @@
+{
+  "generated_at": "20261216-153131",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "He paid Rs 55,000 EMI, Rs 35,000 rent for 7 years. Gurugram Unitech flat still not ready",
+      "context": "Thirty-somethings are pressured by family to buy a home early, then get stuck paying both EMI and rent on delayed projects.",
+      "angle": "Aunties celebrate your own house while you pay EMI and rent for seven years for a flat that only exists as a PDF.",
+      "landing_options": [
+        {
+          "line": "Flat abhi bhi sirf WhatsApp PDF mein hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Abhi sirf pillar pe naam likha hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ghar kam, subscription zyada hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Poore saal bas brochure dekh ke khush hain.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Bua bol rahi hain: \"Apna ghar toh apna hota hai.\"",
+        "7 saal se ₹55,000 EMI aur rent dono bhar rahe hain.",
+        "Flat abhi bhi sirf WhatsApp PDF mein hai."
+      ],
+      "caption": "Every family WhatsApp group has relatives asking for the housewarming date.",
+      "trigger": "arithmetic_that_does_not_work",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "home loan emi",
+        "delayed flat",
+        "gurugram housing"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEZVRU9Na1k3NGx6Tm81YnRJQ1EzQUlyRUtLNW5kMjlrclZXcG9WWEZma1dhUE9HcXFpSjBZWS1GdWg3Y0hiNEZES3JrUGgzTUNjM21NNWtXUEUyaGh1ZGplVzFwbElrVldlRzRDRUhlcmpRS1VQcURMLTZYbFY0clVwX3ZwTnRnZzR0NGRiWVY3RlVMeUN0bXVsY9IBogFBVV95cUxQT0Z6S1ItdnFjRVdHb3pjRnRBdWhfMEx0X3UtVlp4cDNDQ0JGOVFSY3JHeUp4UVZ2VWVRWF8tYnlHUXJ3bl90QV94bUV2clhNZ0VRb29mUFJMLXdTR0NTWjJIYm0tQ1MtYmthRDU1OWFVU1ZYUm9lRmM1SkFuNWxTV2JRWkJTUGVZNDdsR2txRWhxUkpxRUVTX3RVTDk3ampNZUE?oc=5",
+      "tweet": {
+        "setup": "Relatives keep asking when I am shifting into my own flat.",
+        "punch": "Seven years of EMI and rent later, my flat is still a PDF."
+      },
+      "chat": {
+        "title": "Parivaar Group",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "Apne flat mein shift kab ho rahe ho beta?",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Bina rent ke kitni bachat hoti hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "7 saal se EMI aur rent dono chal raha hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Ghar abhi tak cement ka photo hai",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 111,
+      "_judge": "Spot-on modern housing trap landing sharply on a tangible digital artifact.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 4
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "He paid Rs 55,000 EMI, Rs 35,000 rent for 7 years. Gurugram Unitech flat still not ready",
+      "context": "Homebuyers pay years of instalments while delayed apartment towers sit half-built with only security guards living inside.",
+      "angle": "After 84 EMIs and 12 builder apology emails, the watchman is the only resident enjoying the property.",
+      "landing_options": [
+        {
+          "line": "The watchman still lives there alone.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Possession date is a seasonal greeting.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The brochure aged better than the building.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Only the pigeons got early possession.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "You bought a flat in 2019. You are still paying rent.",
+        "84 EMIs paid. 12 builder apology emails.",
+        "The watchman still lives there alone."
+      ],
+      "caption": "Send this to the friend still waiting for possession on a 2019 booking.",
+      "trigger": "home",
+      "target": "marketing",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "builder delay",
+        "flat possession",
+        "real estate india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEZVRU9Na1k3NGx6Tm81YnRJQ1EzQUlyRUtLNW5kMjlrclZXcG9WWEZma1dhUE9HcXFpSjBZWS1GdWg3Y0hiNEZES3JrUGgzTUNjM21NNWtXUEUyaGh1ZGplVzFwbElrVldlRzRDRUhlcmpRS1VQcURMLTZYbFY0clVwX3ZwTnRnZzR0NGRiWVY3RlVMeUN0bXVsY9IBogFBVV95cUxQT0Z6S1ItdnFjRVdHb3pjRnRBdWhfMEx0X3UtVlp4cDNDQ0JGOVFSY3JHeUp4UVZ2VWVRWF8tYnlHUXJ3bl90QV94bUV2clhNZ0VRb29mUFJMLXdTR0NTWjJIYm0tQ1MtYmthRDU1OWFVU1ZYUm9lRmM1SkFuNWxTV2JRWkJTUGVZNDdsR2txRWhxUkpxRUVTX3RVTDk3ampNZUE?oc=5",
+      "tweet": {
+        "setup": "84 EMIs paid and 12 builder apology emails received since 2019.",
+        "punch": "The watchman is still the only resident in the building."
+      },
+      "notify": {
+        "time": "10:05",
+        "date": "Wednesday, 3 December",
+        "items": [
+          {
+            "app": "bank",
+            "title": "Home loan EMI",
+            "text": "Rs 55,000 debited. 84th instalment."
+          },
+          {
+            "app": "landlord",
+            "title": "Landlord Ji",
+            "text": "Rent 10% increase from next month."
+          },
+          {
+            "app": "mail",
+            "title": "Builder Update",
+            "text": "Clubhouse tiles arriving soon."
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 110,
+      "_judge": "A vivid tragicomic punchline that paints a complete picture in few words.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 4,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Meta brings Muse AI agent to India, ropes in Zomato, Swiggy, ixigo, and others",
+      "context": "Delivery platforms sell AI convenience while packing every checkout screen with dark patterns, extra fees, and pre-checked boxes.",
+      "angle": "AI can automate choosing your meal, yet even the robot still has to uncheck three pop-ups and a donation box at checkout.",
+      "landing_options": [
+        {
+          "line": "Even the robot has to uncheck the tip.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The AI still pays handling charges.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Half the bill is still packaging.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The agent got stuck on a membership prompt.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "An AI agent will now order your dinner in two seconds.",
+        "Checkout still hides a platform fee and 3 pop-ups.",
+        "Even the robot has to uncheck the tip."
+      ],
+      "caption": "You know who checks every single line of the delivery bill before hitting pay.",
+      "trigger": "decision_fatigue",
+      "target": "platform",
+      "structure": "juxtaposition",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "delivery checkout",
+        "dark patterns",
+        "ai agent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVE0ycUdJWmVWYW1KYlVBM1hXRGtVTkJQQjVGVFpDR2RORXExLW1RNFp5enEza1hwRlZGTEJYZTZjLWh4NGdZM2FnMVhhejhzdkpEeEJGSjBER0tpZi14QV9nZE5PNE80XzBQUFIzeGZKbUVSWGo2bndSbXNrNy1HaXBtdkUyZFJSZEd0cFpVeXJ2MFE2eVM1bElXcC1mYjQzQWt5OXd1Z29sNV9nQkRjcEk2TVBUN3N4aDlhbDh3YmVSa2RtcjNpejJHUkZMLWtxdVHSAdcBQVVfeXFMT2J0TktUeUN0MWw1VmFNSEdjeGdpQnhDWFZxR0ktelc3aGFyWWwyQkNEZm5jMjdqQXdOWmdvUS1PejRKS3ZyT2FKbjhPbWZVS0tWMWVBazV2d2dTQjhhUXVwSmMzYk1lMEVnbjlPUFNqNDZJRGE5TUhuRVljZy1YQzR1VlFldUpabDZoNHFIRnZpRUUzSTZwOWtnMG02Y1ZiU2tSc1g4SjBUczhBbnNHZWNvSDQ3aERWdERzTWptVDR0enFnREV0M09oNkdFc24wYkNmN2NrVE0?oc=5",
+      "tweet": {
+        "setup": "Tech giants built an AI agent to order your dinner automatically.",
+        "punch": "Even the robot still has to uncheck three pop-ups at checkout."
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 109,
+      "_judge": "Clever modern tech satire with a tight, funny visual conclusion.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Bengaluru Jatre turns into harrowing traffic nightmare",
+      "context": "Renters in metro cities pay premium rent based on advertised commute times that only exist in the middle of the night.",
+      "angle": "Brokers advertise flats as 10 minutes from the office using travel speeds only achievable at 3 AM.",
+      "landing_options": [
+        {
+          "line": "The broker measured it at 3 AM.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The 10 minutes ends at the building gate.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Monday morning turns it into a road trip.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Walking takes 40 minutes less.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "The flat listing says \"10 minutes from office.\"",
+        "Monday 9 AM: 74 minutes. Rainy Tuesday: 110 minutes.",
+        "The broker measured it at 3 AM."
+      ],
+      "caption": "Somebody you know signed a lease because the broker promised 10 minutes to office.",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "flat hunting",
+        "office commute",
+        "bengaluru rent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGRNZGNhMjFEaDVxUHd0d1B2U19tbEkwM0FCc1ppUWt6UWh1WTBYVEE0UDU4LVVGQ1N3eXl6NDMwcEN5T2VaSUhnRjhjd1ZqN1BHTldCTFgzSXB5YzJjNzUxRWNXZlp4SmZNdGM4NkF2MmZOV0tXdWpEaHZETlJySjNqT3dBdVhRMmZNYllVcFFQWGM1bU4xZFBpRGNCM3E0ZUZDVGVYRHptOUdrT1F6Q09OV1FGdEnSAcQBQVVfeXFMUEFxbGo2ODNVaTItS29MXzdZS2NuVllBdlJ3Ui1GYTlvbGVURjNGMFItS2daQU8yNVZXX1RBaERCd1ZacFpSNDNidXM0Mi1sUE9YdGVvdVVodHFkVmRXbXNUS0NaVncyUEFaeUNMc1Y4d0lSMnVtMzlRTHNISWJBVnZMeEpXaWN5YlJacDVnR3prMk9VMENmZWtxbC05ZVhxLXdMRjQ1bDVSTWFLNTR5TjFna1ZfTlhJVER4YUdfVFNtMDJNSA?oc=5",
+      "tweet": {
+        "setup": "The flat listing promised 10 minutes to the tech park.",
+        "punch": "On Monday morning it takes 74 minutes. The broker measured it at 3 AM."
+      },
+      "comments": {
+        "source": "City Rent Watch",
+        "post": "2BHK available. Just 10 minutes from IT Park.",
+        "items": [
+          {
+            "user": "arjun_blr",
+            "text": "By helicopter or on foot?"
+          },
+          {
+            "user": "megha.s",
+            "text": "3 AM timing mat likho bro"
+          },
+          {
+            "user": "vikram_93",
+            "text": "10 min sirf gate se main road tak hai"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 108,
+      "_judge": "Classic real-estate exaggeration executed cleanly with precise timing.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Meta brings Muse AI agent to India, ropes in Zomato, Swiggy, ixigo, and others",
+      "context": "AI travel agents optimise strictly for the lowest fare, recreating the exact middle-of-the-night flight logic of Indian fathers.",
+      "angle": "Asking an AI agent for the cheapest holiday flight gets you a 3:15 AM departure with a seven-hour layover, just like Papa.",
+      "landing_options": [
+        {
+          "line": "AI bhi bilkul Papa ki tarah nikla.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ab sirf airport pe 4 ghante pehle bula raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Neend gayi, par paise bach gaye.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Window seat bhi cancel kar di hogi.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Bhai sun, AI agent se Goa ki flight book karwayi.",
+        "Sasti dhoondh ke subah 3:15 AM wali kar di, 7 ghante layover.",
+        "AI bhi bilkul Papa ki tarah nikla."
+      ],
+      "caption": "Send this to the friend whose dad still books the 3 AM flight to save a little fare.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "voice_note",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "cheap flight",
+        "ai travel",
+        "indian dad"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVE0ycUdJWmVWYW1KYlVBM1hXRGtVTkJQQjVGVFpDR2RORXExLW1RNFp5enEza1hwRlZGTEJYZTZjLWh4NGdZM2FnMVhhejhzdkpEeEJGSjBER0tpZi14QV9nZE5PNE80XzBQUFIzeGZKbUVSWGo2bndSbXNrNy1HaXBtdkUyZFJSZEd0cFpVeXJ2MFE2eVM1bElXcC1mYjQzQWt5OXd1Z29sNV9nQkRjcEk2TVBUN3N4aDlhbDh3YmVSa2RtcjNpejJHUkZMLWtxdVHSAdcBQVVfeXFMT2J0TktUeUN0MWw1VmFNSEdjeGdpQnhDWFZxR0ktelc3aGFyWWwyQkNEZm5jMjdqQXdOWmdvUS1PejRKS3ZyT2FKbjhPbWZVS0tWMWVBazV2d2dTQjhhUXVwSmMzYk1lMEVnbjlPUFNqNDZJRGE5TUhuRVljZy1YQzR1VlFldUpabDZoNHFIRnZpRUUzSTZwOWtnMG02Y1ZiU2tSc1g4SjBUczhBbnNHZWNvSDQ3aERWdERzTWptVDR0enFnREV0M09oNkdFc24wYkNmN2NrVE0?oc=5",
+      "tweet": {
+        "setup": "Told the new AI agent to book me the cheapest flight home.",
+        "punch": "It picked a 3:15 AM departure with a 7-hour layover, just like my dad."
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 107,
+      "_judge": "Great comparison connecting modern AI flight optimization to Indian family habits.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "UPI battle: Navi market share climbs to 5.5% in November as Google Pay, Paytm lose ground; what NPCI data shows",
+      "context": "Digital payments are effortless until a transaction fails and the platform charges you a convenience fee while holding your refund.",
+      "angle": "Payment apps take five business days to return your deducted money while collecting the convenience fee instantly.",
+      "landing_options": [
+        {
+          "line": "Convenience fee was instant.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The five stars are for optimism.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your money is travelling by train.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Their fee never gets stuck.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Payment failed. Money deducted.",
+        "Support chat: \"Wait 5 working days. Also rate our app.\"",
+        "Convenience fee was instant."
+      ],
+      "caption": "Whose banking luck does this remind you of? 💳",
+      "trigger": "upi",
+      "target": "app",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "payment failed",
+        "refund delay",
+        "convenience fee"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZFI3RFl1VFpTRjJNZlMyRGhFQkxpenJiekt3SlZZcDd1cWQ3MlJLbERzcUVxR3FFZU5OeWlCZUEzSjh2RTlGeTRqZ2RGTlJaN0l6TDVIaXdyTHRaUzRlRTl0Nl9jUGZiSXpJYnRsMmpFWm9QMDZQck1raW5uUUFfRDhzSElQMkJ6b3gwcUw2d0tMRXFHSjJGbXhDQ1dSdWRFMndBUTBSdFJ2dUlERmNFMHJkSXZtNUNXbWpkWDh1VEFLcFRaQVA5eU9ydFh6aVZya1hhX2VvaWVHdjNfeVRRN28zN1hTc01FalhRMC1yMWlDZE3SAfgBQVVfeXFMTXo5UEJmM2tFaUhVR1puTUZJck82Ujh0OHduNHp2Wmt4R0I5UUpIQ1pZSmFyRGNDOHRuYlRVdG12UHN0NlVGUUM2MVphQ0xBSlBYblF1a2lrbm93czNacEEzb2s2UU9vTEcxaVZfeWhRUTE2bTZJc3hMb1VBTTdUSkRKcWJPN3F3WWlvX3MzV1U2NTRIeG92S3pMOWRRRml6OHVMcFlCQ2U4ZnRia3dwYlNwNXpvUFA2MXpxLXFycWcxc3JsY3RLYVdXbGhsZTlVdERsMG1MSUNLNzBZb2hyRXg1emhzNVNNQVF2UU56TGpyVFJuRTVYTWg?oc=5",
+      "tweet": {
+        "setup": "My payment failed, money got deducted, and support said wait 5 days.",
+        "punch": "The convenience fee cleared in two seconds."
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 104,
+      "_judge": "Tight contrast between delay and deduction, though lacks a specific rupee figure.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
+      "context": "Television headlines scream about lakhs of crores wiped out while retail investors mourn a three-digit drop in their app.",
+      "angle": "Hearing breaking news about lakhs of crores wiped out and then walking around work looking grave over a ₹340 loss.",
+      "landing_options": [
+        {
+          "line": "Chup aise hoon jaise company meri thi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Chai peene ka mann bhi chala gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "TV wale mere naam ka shok mana rahe hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Lunch pe sabse door baith gaya.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "News pe aaya: \"Market mein lakhon crore doobe.\"",
+        "Apna portfolio khola: ₹340 laal.",
+        "Chup aise hoon jaise company meri thi."
+      ],
+      "caption": "Send this to the friend who goes quiet at lunch whenever the market drops 1%. 📉",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "escalating_list",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "portfolio red",
+        "retail investor",
+        "market crash"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbXRlUkVKcW10akxfdmpjbTl0NjhDRWY0TUlHTVBEQUdRZjlvaUx2WlB3RXFjWEJZX2Y1endLT21TT2l0THc4dE5IaEYzUFNhYkQ3SGIyN3l2ekxGdndZNXdBb1dQR2tLVFN5SDRNbS1fLXk3T0szelhydDdnU3ZtSXFabjlwTVBmVzhjMER1a3ppVVJGVnFMVTRxZkdDbDdXSHhsSXBOd1cyY1V6T29aY3VJdGFNWWg1RW43a3RSYXVoVEVycTZQbzFpaXFCelZSU0tZT0owak9Xa0RBWW9LUmpGWURZRndoZWlNVkpXNlh3SlAzR1pmS21FanZGVkt4aThJLWY2Zk10OUdPNjdEdlNR0gGXAkFVX3lxTE8zYXJ6NnFzcGNVOXJfalRsbmpRTVJMSTkwVmRra2g2N3hLQjJUQzFKZnBXek9Pc3J0MDQzV1V4TlpDakpCakJ0QmFzeU5rbU5PYmVYd2UxdFZ2U29ZU0dDRXpEaDk5X2F6Rl9xaTdPVUJOaGltZmlVNnJVWExBS3QxZ2R5aHVlX1RDUUpWR1duU0hBVHhtenR1M0ZUTk9vRmpzRG1iSGk5Y01pT1NmNHNVS0d3VzBCYk1lM0dnRnNXb3dVX3Y2LU8zQmh6bC1lMURYRHRvQ2RsTGRnMHJsdHdteXNxaEQ5TTB6SF9IdzdVM2lrMGFISXhuWTRuSTBsT3hQeERSOURJMW1zbThqZ0ljaHY3bDhmUQ?oc=5",
+      "tweet": {
+        "setup": "News channel says thousands of crores were wiped out today.",
+        "punch": "My portfolio is down Rs 340 and I am acting like I lost a factory."
+      },
+      "notify": {
+        "time": "3:32",
+        "date": "Thursday, 4 December",
+        "items": [
+          {
+            "app": "news",
+            "title": "Market Alert",
+            "text": "Markets tumble 200 points in major selloff."
+          },
+          {
+            "app": "bank",
+            "title": "Portfolio",
+            "text": "Your investments are down Rs 340 today."
+          },
+          {
+            "app": "messages",
+            "title": "Team Group",
+            "text": "Bhai aaj lunch mat bol, mood off hai."
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 104,
+      "_judge": "Great comic scale disparity between micro loss and macro reaction.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+      "context": "IT employees are forced back through long commutes in the name of collaboration, only to sit on video calls all day.",
+      "angle": "HR demands in-office presence for team bonding while your entire team logs in from different cities.",
+      "landing_options": [
+        {
+          "line": "Team abhi bhi video call pe hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Headset ghar pe bhi yahi tha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Desk ke saath chai free thi, bas.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Office ka Wi-Fi ghar se slow hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "HR email: \"Office aao, team bonding zaroori hai.\"",
+        "90 min traffic ke baad desk pe baitha.",
+        "Team abhi bhi video call pe hai."
+      ],
+      "caption": "Send this to the colleague who commutes two hours just to join a video call from an office cubicle.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "dialogue",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "return to office",
+        "team bonding",
+        "office commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "tweet": {
+        "setup": "HR called everyone back to office for team bonding.",
+        "punch": "Drove 90 minutes to join a video call with teammates in 3 other cities."
+      },
+      "comments": {
+        "source": "HR Announcements",
+        "post": "Minimum office hours raised from Monday for team bonding.",
+        "items": [
+          {
+            "user": "sneha_30",
+            "text": "Mera manager doosre shehar mein hai."
+          },
+          {
+            "user": "dev_codes",
+            "text": "90 min drive karke headset pehna hai."
+          },
+          {
+            "user": "rohan_k",
+            "text": "Card swipe se kaam ho toh batao."
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 104,
+      "_judge": "Accurate corporate reality with a sharp, irony-laden final payoff.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 5,
+        "lands": 5,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "comments": 4
+      },
+      "_penalty": 14
+    },
+    {
+      "trend": "Bengaluru Jatre turns into harrowing traffic nightmare",
+      "context": "For 30-year-olds in Indian metros, a 6 km meetup across town takes longer than an intercity flight.",
+      "angle": "Friends measure city plans in flyovers instead of kilometres, so a friend travelling from another city arrives before someone in the next neighbourhood.",
+      "landing_options": [
+        {
+          "line": "Doosre shehar wala dost pehle aa gaya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Plan video call pe shift ho gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "6 km ke liye visa lagna chahiye.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Milne ka time hi travel time ban gaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Flat group pe plan bana: \"6 km door milte hain.\"",
+        "Map khola: 84 minutes. Flyover pe 3 red lines.",
+        "Doosre shehar wala dost pehle aa gaya."
+      ],
+      "caption": "Every Bengaluru friend group has one person who cancels because of one flyover.",
+      "trigger": "traffic_and_home",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru traffic",
+        "weekend plans",
+        "city commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGRNZGNhMjFEaDVxUHd0d1B2U19tbEkwM0FCc1ppUWt6UWh1WTBYVEE0UDU4LVVGQ1N3eXl6NDMwcEN5T2VaSUhnRjhjd1ZqN1BHTldCTFgzSXB5YzJjNzUxRWNXZlp4SmZNdGM4NkF2MmZOV0tXdWpEaHZETlJySjNqT3dBdVhRMmZNYllVcFFQWGM1bU4xZFBpRGNCM3E0ZUZDVGVYRHptOUdrT1F6Q09OV1FGdEnSAcQBQVVfeXFMUEFxbGo2ODNVaTItS29MXzdZS2NuVllBdlJ3Ui1GYTlvbGVURjNGMFItS2daQU8yNVZXX1RBaERCd1ZacFpSNDNidXM0Mi1sUE9YdGVvdVVodHFkVmRXbXNUS0NaVncyUEFaeUNMc1Y4d0lSMnVtMzlRTHNISWJBVnZMeEpXaWN5YlJacDVnR3prMk9VMENmZWtxbC05ZVhxLXdMRjQ1bDVSTWFLNTR5TjFna1ZfTlhJVER4YUdfVFNtMDJNSA?oc=5",
+      "tweet": {
+        "setup": "Made Saturday plans with friends living 6 km away.",
+        "punch": "The friend flying in from another city reached the cafe first."
+      },
+      "chat": {
+        "title": "Saturday Meetup (Maybe)",
+        "messages": [
+          {
+            "from": "Karan",
+            "text": "6 km door cafe chalein 5 baje?",
+            "kind": "text"
+          },
+          {
+            "from": "Neha",
+            "text": "Flyover pe 90 min dikha raha hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Highway wala dost flight se aa raha hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Woh humse pehle pahunch gaya",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 94,
+      "_judge": "The traffic joke is relatable and well-paced, but a bit familiar in execution.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+      "context": "Employers measure physical office presence down to the minute while treating unpaid weekend calls as normal.",
+      "angle": "Eight hours and fifty-two minutes at your desk gets flagged as a shortfall, while Saturday calls are called team spirit.",
+      "landing_options": [
+        {
+          "line": "Saturday client call: team spirit.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Bathroom break counts as half day.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Overtime does not show up on the badge.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "The clock only runs one way.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "HR tracks your desk time down to the minute.",
+        "8 hours 52 minutes at desk: marked absent.",
+        "Saturday client call: team spirit."
+      ],
+      "caption": "Every corporate team has a manager who tracks badge hours like a factory floor.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "terms_and_conditions",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "office attendance",
+        "minimum hours",
+        "work life balance"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "tweet": {
+        "setup": "8 hours 52 minutes in office got flagged by HR as short attendance.",
+        "punch": "Saturday evening client calls are filed under team spirit."
+      },
+      "notify": {
+        "time": "6:45",
+        "date": "Friday, 5 December",
+        "items": [
+          {
+            "app": "work",
+            "title": "Attendance Alert",
+            "text": "You completed 8 hrs 52 mins. 8 mins short."
+          },
+          {
+            "app": "mail",
+            "title": "Manager",
+            "text": "Quick 20 min call tomorrow morning?"
+          },
+          {
+            "app": "work",
+            "title": "HR Policy",
+            "text": "Weekend work is counted as learning."
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 93,
+      "_judge": "Sharp satire on corporate tracking, but feels slightly bitter overall.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Bengaluru Jatre turns into harrowing traffic nightmare",
+      "context": "Younger Indians in tier-1 cities endure gridlock while their parents in smaller towns still complain about three vehicles at a crossing.",
+      "angle": "What your father calls a terrible traffic jam back home looks like an empty expressway compared to your Tuesday commute.",
+      "landing_options": [
+        {
+          "line": "Mere liye woh khali road hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Unka jam mera green signal hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar pe 10 minute mein pura shehar khatam.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa ko 80 min wali reel bhejni padegi.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Papa call pe: \"Aaj bahut jam lag gaya.\"",
+        "Main 80 min se ek signal pe hoon. Unke aage 3 auto hain.",
+        "Mere liye woh khali road hai."
+      ],
+      "caption": "Send this to the parent who thinks four cars at a railway crossing is heavy traffic.",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "hometown traffic",
+        "metro commute",
+        "indian parents"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGRNZGNhMjFEaDVxUHd0d1B2U19tbEkwM0FCc1ppUWt6UWh1WTBYVEE0UDU4LVVGQ1N3eXl6NDMwcEN5T2VaSUhnRjhjd1ZqN1BHTldCTFgzSXB5YzJjNzUxRWNXZlp4SmZNdGM4NkF2MmZOV0tXdWpEaHZETlJySjNqT3dBdVhRMmZNYllVcFFQWGM1bU4xZFBpRGNCM3E0ZUZDVGVYRHptOUdrT1F6Q09OV1FGdEnSAcQBQVVfeXFMUEFxbGo2ODNVaTItS29MXzdZS2NuVllBdlJ3Ui1GYTlvbGVURjNGMFItS2daQU8yNVZXX1RBaERCd1ZacFpSNDNidXM0Mi1sUE9YdGVvdVVodHFkVmRXbXNUS0NaVncyUEFaeUNMc1Y4d0lSMnVtMzlRTHNISWJBVnZMeEpXaWN5YlJacDVnR3prMk9VMENmZWtxbC05ZVhxLXdMRjQ1bDVSTWFLNTR5TjFna1ZfTlhJVER4YUdfVFNtMDJNSA?oc=5",
+      "tweet": {
+        "setup": "Papa called to complain about heavy traffic in our hometown.",
+        "punch": "There were 3 autos ahead of him. I have been on one flyover for 80 minutes."
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 92,
+      "_judge": "Strong setup contrast, though the final landing line feels slightly low-energy.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
+      "context": "Urban 30-year-olds preach long-term SIP discipline in group chats while panicking on the first red morning.",
+      "angle": "Everyone becomes a calm 15-year investor on a red market day while refreshing the app 14 times since 9:15 AM.",
+      "landing_options": [
+        {
+          "line": "SIP bhi aaj hi pause ki hai.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Raat ko FD ke rates check kar raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Kal tak intraday expert tha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Screen brightness bhi kam kar di.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Market girte hi sab \"long-term investor\" ban jaate hain.",
+        "9:15 AM se 14 baar portfolio khol chuka hai.",
+        "SIP bhi aaj hi pause ki hai."
+      ],
+      "caption": "Send this to the friend who lectured you on compounding yesterday and paused their SIP today.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock market crash",
+        "long term investor",
+        "sip paused"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbXRlUkVKcW10akxfdmpjbTl0NjhDRWY0TUlHTVBEQUdRZjlvaUx2WlB3RXFjWEJZX2Y1endLT21TT2l0THc4dE5IaEYzUFNhYkQ3SGIyN3l2ekxGdndZNXdBb1dQR2tLVFN5SDRNbS1fLXk3T0szelhydDdnU3ZtSXFabjlwTVBmVzhjMER1a3ppVVJGVnFMVTRxZkdDbDdXSHhsSXBOd1cyY1V6T29aY3VJdGFNWWg1RW43a3RSYXVoVEVycTZQbzFpaXFCelZSU0tZT0owak9Xa0RBWW9LUmpGWURZRndoZWlNVkpXNlh3SlAzR1pmS21FanZGVkt4aThJLWY2Zk10OUdPNjdEdlNR0gGXAkFVX3lxTE8zYXJ6NnFzcGNVOXJfalRsbmpRTVJMSTkwVmRra2g2N3hLQjJUQzFKZnBXek9Pc3J0MDQzV1V4TlpDakpCakJ0QmFzeU5rbU5PYmVYd2UxdFZ2U29ZU0dDRXpEaDk5X2F6Rl9xaTdPVUJOaGltZmlVNnJVWExBS3QxZ2R5aHVlX1RDUUpWR1duU0hBVHhtenR1M0ZUTk9vRmpzRG1iSGk5Y01pT1NmNHNVS0d3VzBCYk1lM0dnRnNXb3dVX3Y2LU8zQmh6bC1lMURYRHRvQ2RsTGRnMHJsdHdteXNxaEQ5TTB6SF9IdzdVM2lrMGFISXhuWTRuSTBsT3hQeERSOURJMW1zbThqZ0ljaHY3bDhmUQ?oc=5",
+      "tweet": {
+        "setup": "Market falls 200 points and suddenly everyone is a 15-year investor.",
+        "punch": "Opened the broker app 14 times since 9:15 AM and paused the SIP."
+      },
+      "chat": {
+        "title": "Market Bois",
+        "messages": [
+          {
+            "from": "Vikram",
+            "text": "Market 200 point down, relax karo yaar",
+            "kind": "text"
+          },
+          {
+            "from": "Vikram",
+            "text": "Main toh 10 saal ka long-term investor hoon",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Phir subah se 14 baar app kyun khola?",
+            "kind": "text"
+          },
+          {
+            "from": "Vikram",
+            "text": "Time dekh raha tha",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 91,
+      "_judge": "Accurate retail investor panic, but slide 1 starts on a broad observation.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Meta brings Muse AI agent to India, ropes in Zomato, Swiggy, ixigo, and others",
+      "context": "Tech giants are building AI agents to automate ordering dinner, underestimating how indecisive two tired 30-year-olds are at 9 PM.",
+      "angle": "Even an AI food-ordering agent will give up after 25 minutes of your household arguing over what to eat and just send dal rice.",
+      "landing_options": [
+        {
+          "line": "AI bhi thak ke dal chawal bhej dega.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Robot bhi bol dega: khud bana lo.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Agent ne bhi \"kuch bhi chalega\" bola.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Server crash ho jayega, dinner nahi aayega.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Naya AI agent ab khud khana aur flight book karega.",
+        "Par shaam ko \"kya khayein\" pe 25 minute behas hoti hai.",
+        "AI bhi thak ke dal chawal bhej dega."
+      ],
+      "caption": "Every flat or couple has two people who say \"tum decide karo\" for forty minutes. 🍛",
+      "trigger": "decision_fatigue",
+      "target": "app",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "ai food delivery",
+        "dinner decision",
+        "indian flatmates"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVE0ycUdJWmVWYW1KYlVBM1hXRGtVTkJQQjVGVFpDR2RORXExLW1RNFp5enEza1hwRlZGTEJYZTZjLWh4NGdZM2FnMVhhejhzdkpEeEJGSjBER0tpZi14QV9nZE5PNE80XzBQUFIzeGZKbUVSWGo2bndSbXNrNy1HaXBtdkUyZFJSZEd0cFpVeXJ2MFE2eVM1bElXcC1mYjQzQWt5OXd1Z29sNV9nQkRjcEk2TVBUN3N4aDlhbDh3YmVSa2RtcjNpejJHUkZMLWtxdVHSAdcBQVVfeXFMT2J0TktUeUN0MWw1VmFNSEdjeGdpQnhDWFZxR0ktelc3aGFyWWwyQkNEZm5jMjdqQXdOWmdvUS1PejRKS3ZyT2FKbjhPbWZVS0tWMWVBazV2d2dTQjhhUXVwSmMzYk1lMEVnbjlPUFNqNDZJRGE5TUhuRVljZy1YQzR1VlFldUpabDZoNHFIRnZpRUUzSTZwOWtnMG02Y1ZiU2tSc1g4SjBUczhBbnNHZWNvSDQ3aERWdERzTWptVDR0enFnREV0M09oNkdFc24wYkNmN2NrVE0?oc=5",
+      "tweet": {
+        "setup": "New AI agent promises to handle your dinner orders automatically.",
+        "punch": "After 25 minutes of us saying 'anything is fine', even the AI will send dal rice."
+      },
+      "chat": {
+        "title": "Flat 302",
+        "messages": [
+          {
+            "from": "Riya",
+            "text": "Naya AI khud dinner order kar dega ab",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Pichle 40 min se hum menu scroll kar rahe",
+            "kind": "text"
+          },
+          {
+            "from": "Riya",
+            "text": "AI se pooch lete hain kya khayein",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Woh bhi tang aake khichdi bhej dega",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 88,
+      "_judge": "Relies on a slightly forced premise regarding tech fixing basic decision fatigue.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "UPI battle: Navi market share climbs to 5.5% in November as Google Pay, Paytm lose ground; what NPCI data shows",
+      "context": "With new payment apps fighting for market share, users juggle four different UPI apps at street stalls to chase tiny rewards.",
+      "angle": "Opening a fresh payment account at a tea stall for a five-rupee cashback ends with forgetting your PIN and paying by card.",
+      "landing_options": [
+        {
+          "line": "Pin bhool gaye, card nikalna pada.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Chai thandi ho gayi, KYC baaki tha.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Dukaanwale ne khud chillar de diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Chaar app ke baad bhi cash hi kaam aaya.",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "Chai wale ke saamne 4 payment app check kar rahe hain.",
+        "Ek app mein ₹5 cashback ke liye naya account khola.",
+        "Pin bhool gaye, card nikalna pada."
+      ],
+      "caption": "Send this to the friend who holds up the queue testing four apps for cashback.",
+      "trigger": "upi",
+      "target": "app",
+      "structure": "voice_note",
+      "move": "literalisation",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "upi apps",
+        "cashback hunt",
+        "chai stall"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZFI3RFl1VFpTRjJNZlMyRGhFQkxpenJiekt3SlZZcDd1cWQ3MlJLbERzcUVxR3FFZU5OeWlCZUEzSjh2RTlGeTRqZ2RGTlJaN0l6TDVIaXdyTHRaUzRlRTl0Nl9jUGZiSXpJYnRsMmpFWm9QMDZQck1raW5uUUFfRDhzSElQMkJ6b3gwcUw2d0tMRXFHSjJGbXhDQ1dSdWRFMndBUTBSdFJ2dUlERmNFMHJkSXZtNUNXbWpkWDh1VEFLcFRaQVA5eU9ydFh6aVZya1hhX2VvaWVHdjNfeVRRN28zN1hTc01FalhRMC1yMWlDZE3SAfgBQVVfeXFMTXo5UEJmM2tFaUhVR1puTUZJck82Ujh0OHduNHp2Wmt4R0I5UUpIQ1pZSmFyRGNDOHRuYlRVdG12UHN0NlVGUUM2MVphQ0xBSlBYblF1a2lrbm93czNacEEzb2s2UU9vTEcxaVZfeWhRUTE2bTZJc3hMb1VBTTdUSkRKcWJPN3F3WWlvX3MzV1U2NTRIeG92S3pMOWRRRml6OHVMcFlCQ2U4ZnRia3dwYlNwNXpvUFA2MXpxLXFycWcxc3JsY3RLYVdXbGhsZTlVdERsMG1MSUNLNzBZb2hyRXg1emhzNVNNQVF2UU56TGpyVFJuRTVYTWg?oc=5",
+      "tweet": {
+        "setup": "Standing at the tea stall checking 4 payment apps for a Rs 5 cashback.",
+        "punch": "Forgot the PIN on all four and paid in cash anyway."
+      },
+      "chat": {
+        "title": "Flat 402",
+        "messages": [
+          {
+            "from": "Aman",
+            "text": "Naya UPI app download kar, cashback mil raha",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mere phone mein pehle se 4 UPI app hain",
+            "kind": "text"
+          },
+          {
+            "from": "Aman",
+            "text": "Ispe 2% zyada milega",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "14 rupaye ke liye 4 KYC kar chuka hoon",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 81,
+      "_judge": "Relatable everyday struggle, but the landing fizzles out instead of escalating.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 3
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "He paid Rs 55,000 EMI, Rs 35,000 rent for 7 years. Gurugram Unitech flat still not ready",
+      "context": "Everyone calls buying property an investment until you spend seven years funding both your landlord and your bank.",
+      "angle": "You tell friends buying a flat builds equity, while actually running a charity for one landlord and one bank.",
+      "landing_options": [
+        {
+          "line": "Asli mein landlord aur bank dono paal raha hoon.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Dono ko time pe salary de raha hoon.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Meri EMI se kisi aur ka retirement set hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Interest bhi mera, rent bhi mera.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Dost ne poocha: \"Flat lena sahi investment hai?\"",
+        "Maine kaha haan, 2019 se EMI bhar raha hoon.",
+        "Asli mein landlord aur bank dono paal raha hoon."
+      ],
+      "caption": "One of your friends defends their under-construction flat like this every weekend.",
+      "trigger": "money",
+      "target": "bank",
+      "structure": "interview",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "rent vs buy",
+        "emi burden",
+        "property investment"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEZVRU9Na1k3NGx6Tm81YnRJQ1EzQUlyRUtLNW5kMjlrclZXcG9WWEZma1dhUE9HcXFpSjBZWS1GdWg3Y0hiNEZES3JrUGgzTUNjM21NNWtXUEUyaGh1ZGplVzFwbElrVldlRzRDRUhlcmpRS1VQcURMLTZYbFY0clVwX3ZwTnRnZzR0NGRiWVY3RlVMeUN0bXVsY9IBogFBVV95cUxQT0Z6S1ItdnFjRVdHb3pjRnRBdWhfMEx0X3UtVlp4cDNDQ0JGOVFSY3JHeUp4UVZ2VWVRWF8tYnlHUXJ3bl90QV94bUV2clhNZ0VRb29mUFJMLXdTR0NTWjJIYm0tQ1MtYmthRDU1OWFVU1ZYUm9lRmM1SkFuNWxTV2JRWkJTUGVZNDdsR2txRWhxUkpxRUVTX3RVTDk3ampNZUE?oc=5",
+      "tweet": {
+        "setup": "My friend asked if buying a flat in 2019 was a smart investment.",
+        "punch": "Seven years later, I am supporting both a landlord and a bank."
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 78,
+      "_judge": "Explains the economic situation directly out loud instead of crafting a proper turn.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "UPI battle: Navi market share climbs to 5.5% in November as Google Pay, Paytm lose ground; what NPCI data shows",
+      "context": "Thirty-somethings grew up on generous UPI cashbacks and now watch every app pivot from free rewards to platform fees.",
+      "angle": "Scratch cards went from free cash to useless discount vouchers and finally a convenience fee.",
+      "landing_options": [
+        {
+          "line": "Ab 15% off coupon aur platform fee milti hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ab scratch karne pe bill badh jaata hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Cashback band, convenience fee chalu.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "2026 mein better luck hi reward hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "UPI app ka scratch card ab mazak ban gaya hai.",
+        "2020 mein seedha ₹50 cashback milta tha.",
+        "Ab scratch karne pe bill badh jaata hai."
+      ],
+      "caption": "You know who still scratches every reward card expecting real cash.",
+      "trigger": "upi",
+      "target": "app",
+      "structure": "definition_drift",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "upi cashback",
+        "platform fee",
+        "digital payments"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZFI3RFl1VFpTRjJNZlMyRGhFQkxpenJiekt3SlZZcDd1cWQ3MlJLbERzcUVxR3FFZU5OeWlCZUEzSjh2RTlGeTRqZ2RGTlJaN0l6TDVIaXdyTHRaUzRlRTl0Nl9jUGZiSXpJYnRsMmpFWm9QMDZQck1raW5uUUFfRDhzSElQMkJ6b3gwcUw2d0tMRXFHSjJGbXhDQ1dSdWRFMndBUTBSdFJ2dUlERmNFMHJkSXZtNUNXbWpkWDh1VEFLcFRaQVA5eU9ydFh6aVZya1hhX2VvaWVHdjNfeVRRN28zN1hTc01FalhRMC1yMWlDZE3SAfgBQVVfeXFMTXo5UEJmM2tFaUhVR1puTUZJck82Ujh0OHduNHp2Wmt4R0I5UUpIQ1pZSmFyRGNDOHRuYlRVdG12UHN0NlVGUUM2MVphQ0xBSlBYblF1a2lrbm93czNacEEzb2s2UU9vTEcxaVZfeWhRUTE2bTZJc3hMb1VBTTdUSkRKcWJPN3F3WWlvX3MzV1U2NTRIeG92S3pMOWRRRml6OHVMcFlCQ2U4ZnRia3dwYlNwNXpvUFA2MXpxLXFycWcxc3JsY3RLYVdXbGhsZTlVdERsMG1MSUNLNzBZb2hyRXg1emhzNVNNQVF2UU56TGpyVFJuRTVYTWg?oc=5",
+      "tweet": {
+        "setup": "In 2020 every UPI scratch card gave me real cash.",
+        "punch": "In 2026 it gives me a 15% discount code and a platform fee."
+      },
+      "notify": {
+        "time": "6:14",
+        "date": "Tuesday, 2 December",
+        "items": [
+          {
+            "app": "upi",
+            "title": "Bill paid",
+            "text": "Paid electricity bill. Scratch card ready."
+          },
+          {
+            "app": "upi",
+            "title": "Reward",
+            "text": "Better luck next time."
+          },
+          {
+            "app": "upi",
+            "title": "Fee alert",
+            "text": "Rs 3 platform fee debited."
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Ab 15% off coupon aur platform fee milti hai.",
+      "_score": 77,
+      "_judge": "Slide 1 sounds like a generic statement clearing its throat rather than a hook.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+      "context": "With companies tightening office hour mandates, 30-year-old managers and senior staff are back to counting minutes on a punch clock.",
+      "angle": "After eight years of work experience, a manager asking why you are leaving at 5:45 makes corporate life feel like school attendance.",
+      "landing_options": [
+        {
+          "line": "Naukri kam, school attendance zyada lagti hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ab sirf parent-teacher meeting baaki hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "31 ki umar mein gate pass chahiye.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Kaam subah 11 baje khatam ho gaya tha.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Manager at 5:45: \"Aaj jaldi nikal rahe ho?\"",
+        "Subah se biometric ke ghante gin rahe hain.",
+        "31 ki umar mein gate pass chahiye."
+      ],
+      "caption": "Send this to the friend who checks their badge-in time on an app before leaving the desk.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "phone_call",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "biometric attendance",
+        "it job",
+        "leaving early"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "tweet": {
+        "setup": "My manager asked at 5:45 PM if I am leaving early today.",
+        "punch": "They count badge hours to the minute like a boarding school."
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Naukri kam, school attendance zyada lagti hai.",
+      "_score": 75,
+      "_judge": "Option (a) summarizes the joke out loud instead of ending on a concrete punchline.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 13
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
+      "context": "Finance reels tell salaried 30-year-olds to buy every dip until their salary finishes before the week does.",
+      "angle": "Buying Monday's dip and Wednesday's dip leaves your savings account looking like the biggest dip of all.",
+      "landing_options": [
+        {
+          "line": "My bank balance is now the dip.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Salary day is 24 dips away.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Friday needs a bailout.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The reel guy still has sponsorship money.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Finance reels every morning: \"Buy the dip.\"",
+        "Monday was a dip. Wednesday was a dip.",
+        "My bank balance is now the dip."
+      ],
+      "caption": "Someone in your group chat still sends \"buy the dip\" screenshots on the 18th of the month.",
+      "trigger": "the_advice_industry",
+      "target": "marketing",
+      "structure": "list_collapse",
+      "move": "escalation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "buy the dip",
+        "finance reels",
+        "salary account"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbXRlUkVKcW10akxfdmpjbTl0NjhDRWY0TUlHTVBEQUdRZjlvaUx2WlB3RXFjWEJZX2Y1endLT21TT2l0THc4dE5IaEYzUFNhYkQ3SGIyN3l2ekxGdndZNXdBb1dQR2tLVFN5SDRNbS1fLXk3T0szelhydDdnU3ZtSXFabjlwTVBmVzhjMER1a3ppVVJGVnFMVTRxZkdDbDdXSHhsSXBOd1cyY1V6T29aY3VJdGFNWWg1RW43a3RSYXVoVEVycTZQbzFpaXFCelZSU0tZT0owak9Xa0RBWW9LUmpGWURZRndoZWlNVkpXNlh3SlAzR1pmS21FanZGVkt4aThJLWY2Zk10OUdPNjdEdlNR0gGXAkFVX3lxTE8zYXJ6NnFzcGNVOXJfalRsbmpRTVJMSTkwVmRra2g2N3hLQjJUQzFKZnBXek9Pc3J0MDQzV1V4TlpDakpCakJ0QmFzeU5rbU5PYmVYd2UxdFZ2U29ZU0dDRXpEaDk5X2F6Rl9xaTdPVUJOaGltZmlVNnJVWExBS3QxZ2R5aHVlX1RDUUpWR1duU0hBVHhtenR1M0ZUTk9vRmpzRG1iSGk5Y01pT1NmNHNVS0d3VzBCYk1lM0dnRnNXb3dVX3Y2LU8zQmh6bC1lMURYRHRvQ2RsTGRnMHJsdHdteXNxaEQ5TTB6SF9IdzdVM2lrMGFISXhuWTRuSTBsT3hQeERSOURJMW1zbThqZ0ljaHY3bDhmUQ?oc=5",
+      "tweet": {
+        "setup": "Finance reels told me to buy Monday's dip and Wednesday's dip.",
+        "punch": "By Friday my bank balance became the dip."
+      },
+      "comments": {
+        "source": "Desi Wealth Reels",
+        "post": "Market red? Do not panic. Just buy the dip.",
+        "items": [
+          {
+            "user": "rohit_94",
+            "text": "Kitna dip buy karu, salary khatam"
+          },
+          {
+            "user": "ananya.p",
+            "text": "Dip ke andar ek aur dip nikal aaya"
+          },
+          {
+            "user": "kunal_m",
+            "text": "Ab main khud dip pe hoon"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "unknown move 'escalation' — one of: absurd_comparative, compression, flat_restatement, literalisation, the_banal_true_answer, the_institutional_frame, the_question_with_one_answer, the_turn_in_the_last_words"
+      ]
+    }
+  ]
+}

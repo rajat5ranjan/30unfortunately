@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "He paid Rs 55,000 EMI, Rs 35,000 rent for 7 years. Gurugram Unitech flat still not ready",
+      "context": "Thirty-somethings are pressured by family to buy a home early, then get stuck paying both EMI and rent on delayed projects.",
+      "angle": "Aunties celebrate your own house while you pay EMI and rent for seven years for a flat that only exists as a PDF.",
+      "landing_options": [
+        {
+          "line": "Flat abhi bhi sirf WhatsApp PDF mein hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Abhi sirf pillar pe naam likha hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ghar kam, subscription zyada hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Poore saal bas brochure dekh ke khush hain.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Bua bol rahi hain: \"Apna ghar toh apna hota hai.\"",
+        "7 saal se ₹55,000 EMI aur rent dono bhar rahe hain.",
+        "Flat abhi bhi sirf WhatsApp PDF mein hai."
+      ],
+      "caption": "Every family WhatsApp group has relatives asking for the housewarming date.",
+      "trigger": "arithmetic_that_does_not_work",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "home loan emi",
+        "delayed flat",
+        "gurugram housing"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEZVRU9Na1k3NGx6Tm81YnRJQ1EzQUlyRUtLNW5kMjlrclZXcG9WWEZma1dhUE9HcXFpSjBZWS1GdWg3Y0hiNEZES3JrUGgzTUNjM21NNWtXUEUyaGh1ZGplVzFwbElrVldlRzRDRUhlcmpRS1VQcURMLTZYbFY0clVwX3ZwTnRnZzR0NGRiWVY3RlVMeUN0bXVsY9IBogFBVV95cUxQT0Z6S1ItdnFjRVdHb3pjRnRBdWhfMEx0X3UtVlp4cDNDQ0JGOVFSY3JHeUp4UVZ2VWVRWF8tYnlHUXJ3bl90QV94bUV2clhNZ0VRb29mUFJMLXdTR0NTWjJIYm0tQ1MtYmthRDU1OWFVU1ZYUm9lRmM1SkFuNWxTV2JRWkJTUGVZNDdsR2txRWhxUkpxRUVTX3RVTDk3ampNZUE?oc=5",
+      "tweet": {
+        "setup": "Relatives keep asking when I am shifting into my own flat.",
+        "punch": "Seven years of EMI and rent later, my flat is still a PDF."
+      },
+      "chat": {
+        "title": "Parivaar Group",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "Apne flat mein shift kab ho rahe ho beta?",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Bina rent ke kitni bachat hoti hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "7 saal se EMI aur rent dono chal raha hai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Ghar abhi tak cement ka photo hai",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g154",
+      "rank_score": 111,
+      "rank_verdict": "Spot-on modern housing trap landing sharply on a tangible digital artifact.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 4
+      },
+      "style": "tweet",
+      "style_why": "fit 4, 5 of last 30; over card 2.7, chat 3.1"
+    }
+  ]
+}

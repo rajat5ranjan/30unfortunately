@@ -1,0 +1,84 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "He paid Rs 55,000 EMI, Rs 35,000 rent for 7 years. Gurugram Unitech flat still not ready",
+      "context": "Homebuyers pay years of instalments while delayed apartment towers sit half-built with only security guards living inside.",
+      "angle": "After 84 EMIs and 12 builder apology emails, the watchman is the only resident enjoying the property.",
+      "landing_options": [
+        {
+          "line": "The watchman still lives there alone.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Possession date is a seasonal greeting.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The brochure aged better than the building.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Only the pigeons got early possession.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "You bought a flat in 2019. You are still paying rent.",
+        "84 EMIs paid. 12 builder apology emails.",
+        "The watchman still lives there alone."
+      ],
+      "caption": "Send this to the friend still waiting for possession on a 2019 booking.",
+      "trigger": "home",
+      "target": "marketing",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "builder delay",
+        "flat possession",
+        "real estate india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEZVRU9Na1k3NGx6Tm81YnRJQ1EzQUlyRUtLNW5kMjlrclZXcG9WWEZma1dhUE9HcXFpSjBZWS1GdWg3Y0hiNEZES3JrUGgzTUNjM21NNWtXUEUyaGh1ZGplVzFwbElrVldlRzRDRUhlcmpRS1VQcURMLTZYbFY0clVwX3ZwTnRnZzR0NGRiWVY3RlVMeUN0bXVsY9IBogFBVV95cUxQT0Z6S1ItdnFjRVdHb3pjRnRBdWhfMEx0X3UtVlp4cDNDQ0JGOVFSY3JHeUp4UVZ2VWVRWF8tYnlHUXJ3bl90QV94bUV2clhNZ0VRb29mUFJMLXdTR0NTWjJIYm0tQ1MtYmthRDU1OWFVU1ZYUm9lRmM1SkFuNWxTV2JRWkJTUGVZNDdsR2txRWhxUkpxRUVTX3RVTDk3ampNZUE?oc=5",
+      "tweet": {
+        "setup": "84 EMIs paid and 12 builder apology emails received since 2019.",
+        "punch": "The watchman is still the only resident in the building."
+      },
+      "notify": {
+        "time": "10:05",
+        "date": "Wednesday, 3 December",
+        "items": [
+          {
+            "app": "bank",
+            "title": "Home loan EMI",
+            "text": "Rs 55,000 debited. 84th instalment."
+          },
+          {
+            "app": "landlord",
+            "title": "Landlord Ji",
+            "text": "Rent 10% increase from next month."
+          },
+          {
+            "app": "mail",
+            "title": "Builder Update",
+            "text": "Clubhouse tiles arriving soon."
+          }
+        ]
+      },
+      "created_at": "2026-12-16",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g155",
+      "rank_score": 110,
+      "rank_verdict": "A vivid tragicomic punchline that paints a complete picture in few words.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 4,
+        "notify": 4
+      },
+      "style": "notify",
+      "style_why": "fit 4, 1 of last 30; over card 2.7, tweet 4.1"
+    }
+  ]
+}
