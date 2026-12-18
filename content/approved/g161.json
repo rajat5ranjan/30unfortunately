@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "TREND: India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+      "context": "Corporate promises made during 2021 are being quietly erased.",
+      "angle": "LinkedIn culture posts age fast when real estate leases expire.",
+      "landing_options": [
+        {
+          "line": "The post is still pinned.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Flexible work meant flex your attendance.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "CEO is calling from Dubai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Badge swipes updated hourly.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "2021: Work from anywhere forever.",
+        "2023: 3 days mandatory.\n2026: 9.5 hours daily desk time.",
+        "The post is still pinned."
+      ],
+      "caption": "Your company HR still has that 2021 flexible-first post on their profile. 📌",
+      "trigger": "corporate",
+      "target": "LinkedIn",
+      "structure": "juxtaposition",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "remote work policy",
+        "mandatory office attendance",
+        "corporate linkedin post"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "tweet": {
+        "setup": "Our company LinkedIn post from 2021 said remote forever.",
+        "punch": "Today we got the 5-day office memo."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g161",
+      "rank_score": 84,
+      "rank_verdict": "The pinned-post landing is decent, but it refers to a social post never named in slide 1 and lands more as a wry sigh than a laugh.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "style": "card",
+      "style_why": "fit 3, 6 of last 30; only option"
+    }
+  ]
+}

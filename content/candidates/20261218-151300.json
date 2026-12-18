@@ -1,0 +1,636 @@
+{
+  "generated_at": "20261218-151300",
+  "model": "gemini-3.5-flash",
+  "accepted": [
+    {
+      "trend": "TREND: Infosys, TCS, HCLTech, other IT stocks see volatile moves after Accenture results; CLSA sees downside risks",
+      "context": "Relating family advice to market crashes.",
+      "angle": "Uncles who give aggressive stock tips at weddings pivot instantly to fixed deposits on red days.",
+      "landing_options": [
+        {
+          "line": "Senior citizen FD rate: 7.5%.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Good Morning forward aaya bas.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Tip is now confidential.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "TCS buy call is on hold.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Diwali pe Uncle ne IT stock tip diya tha.",
+        "Market 3% gira. Uncle ko chart bheja.",
+        "Senior citizen FD rate: 7.5%."
+      ],
+      "caption": "Whose uncle is currently pitching high-interest FDs after giving stock advice three months ago? 🏦",
+      "trigger": "stock_market",
+      "target": "relatives",
+      "structure": "whatsapp_forward",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "family stock tips",
+        "fixed deposit interest",
+        "uncle whatsapp forward"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZWZCZWVwR1BkY0VmY0FzNEd5REo2SE1haXdmSDh4SVFWNEZqWmZfZTViR1RsZ2tyNDhXdHN0U2l6QkliR1JQRW1VXzdxSW5pRGkwRkh6b3FxZjBPYkJrdmZIZE5zMHRickxmWlVwQ2pjR2dZaUxiQ09tWjhubm9GRFZHWXBvR2R2MmVTQ2RBSDdPTGI5b2RwNWRuMEgzYVI3VDlKSm1rdG1DbU90S183Z3h4YldScnFTcTZzMVgyRmNfNFFDNHc5QlU2Z1BRMEljVEo2MFNEbTNCX2dBUGxuQW9mckU4SEtBbWp2bU1B0gHzAUFVX3lxTE4yeXJsTWNxWUtxQlFUZUVlcWdmdkxYUmRLekpBVTN0N3RpUGZGMkZJSWp3ZlY2NXdVckhFeTdmeHVtQjJiWTZyaVVpQXpwSHlmMVF6MDJBT184VW1kSF96a3lnU1JWRlRwaTBvSXd2MVlLdlprTG9BcUNmcWd1eUpkLVRISzJYNWFIM01paWN6NVdwYUJtWkZEUW9mSjNiQXNDOGcxM0NwRTM0RDNvWkAbZmVuX3ZJc01WazJWY1QwTTdxUXlKZnpvSDNzMEg0MVMwUEY4aVMzcGEwTXd5UFZ6czZIN2E1QXA5Z2hLempfdXptWQ?oc=5",
+      "tweet": {
+        "setup": "Uncle gave stock recommendations at the wedding.",
+        "punch": "Today he forwarded senior citizen fixed deposit rates."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 110,
+      "_judge": "The jump from sending the chart to the FD rate is slightly abrupt without explicitly showing it was Uncle's reply.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "TREND: Infosys, TCS, HCLTech, other IT stocks see volatile moves after Accenture results; CLSA sees downside risks",
+      "context": "30-somethings opening investment apps multiple times on market crash days.",
+      "angle": "Long-term wealth creation turns into opening portfolio apps every 15 minutes.",
+      "landing_options": [
+        {
+          "line": "App delete kiya. 2 PM pe dobara install.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "SIP date is tomorrow.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Wealth creation takes time.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Red line goes left to right.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "9:15 AM: Long term investor.",
+        "11:00 AM: Nifty red.\n1:00 PM: App opened 14 times.",
+        "App delete kiya. 2 PM pe dobara install."
+      ],
+      "caption": "Someone you know deleted their broker app twice before lunch today. 📊",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "nifty index crash",
+        "portfolio tracking app",
+        "sip investment status"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZWZCZWVwR1BkY0VmY0FzNEd5REo2SE1haXdmSDh4SVFWNEZqWmZfZTViR1RsZ2tyNDhXdHN0U2l6QkliR1JQRW1VXzdxSW5pRGkwRkh6b3FxZjBPYkJrdmZIZE5zMHRickxmWlVwQ2pjR2dZaUxiQ09tWjhubm9GRFZHWXBvR2R2MmVTQ2RBSDdPTGI5b2RwNWRuMEgzYVI3VDlKSm1rdG1DbU90S183Z3h4YldScnFTcTZzMVgyRmNfNFFDNHc5QlU2Z1BRMEljVEo2MFNEbTNCX2dBUGxuQW9mckU4SEtBbWp2bU1B0gHzAUFVX3lxTE4yeXJsTWNxWUtxQlFUZUVlcWdmdkxYUmRLekpBVTN0N3RpUGZGMkZJSWp3ZlY2NXdVckhFeTdmeHVtQjJiWTZyaVVpQXpwSHlmMVF6MDJBT184VW1kSF96a3lnU1JWRlRwaTBvSXd2MVlLdlprTG9BcUNmcWd1eUpkLVRISzJYNWFIM01paWN6NVdwYUJtWkZEUW9mSjNiQXNDOGcxM0NwRTM0RDNvWkAbZmVuX3ZJc01WazJWY1QwTTdxUXlKZnpvSDNzMEg0MVMwUEY4aVMzcGEwTXd5UFZ6czZIN2E1QXA5Z2hLempfdXptWQ?oc=5",
+      "tweet": {
+        "setup": "I am a calm long-term investor.",
+        "punch": "I have checked my Groww app 14 times since 9:15 AM."
+      },
+      "notify": {
+        "time": "1:15 PM",
+        "date": "Thursday",
+        "items": [
+          {
+            "app": "bank",
+            "title": "Portfolio Alert",
+            "text": "IT Sector down 2.4% today.",
+            "time": "11:00 AM"
+          },
+          {
+            "app": "upi",
+            "title": "SIP Executed",
+            "text": "Rs 5,000 debited for Equity Fund.",
+            "time": "12:00 PM"
+          },
+          {
+            "app": "system",
+            "title": "Screen Time",
+            "text": "Broker app used for 42 minutes.",
+            "time": "1:10 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 105,
+      "_judge": "The card is relatable and funny, though it abandons second person for diary timestamps and the notification rendition destroys the escalation.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 2,
+        "notify": 2
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "TREND: Mumbai’s long commute time, long hours with laptops fuelling rise in back, neck and knee problems: Doctors - Mid-Day",
+      "context": "Corporate wellness webinars run during lunch while desk hours increase.",
+      "angle": "Office posture advice is designed to shift liability back to your chair.",
+      "landing_options": [
+        {
+          "line": "The webinar ran for three hours.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mandatory attendance during lunch.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Posture fixed. Desk unchanged.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Please keep your camera on while stretching.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "HR sent a webinar on desk posture.",
+        "Step 1: Sit straight.\nStep 2: Walk every hour.\nStep 3: Ignore 47 emails.",
+        "Mandatory attendance during lunch."
+      ],
+      "caption": "Your HR team just scheduled wellness while you type with one hand. 🧘",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "terms_and_conditions",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "corporate wellness program",
+        "ergonomic desk chair",
+        "office wellness policy"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPODlQZnJSbzJWN3l6QVdHVnJPYTRqOEdUUUNQN21vemxVY0plbkpoNkxMbWlNXzZvREtDa2hkcFpLYVZ0N0t6NjkwOTB1WVVfWFRtU2VSTDNLN0daZlNMLWFFb0xMczN4RzJ6LUJSS1pFUF9Ta0lNd1Y1a2tXOU5YdkxoOWVpank3eWI4U1hWUFVnaUthSi10RnJQd2ZsM2ZJMHczVVM5NVdWUVhKMk9sNVVzVUp6cTRGQ2ZkVGlGa2xBNW8tcWRFY1o2cEhlV3B0SC0wNmxXRUgzcVc2Q04tWU0tS3J1a3NXTUFCNVVBT2puS3lfbWdmcUd2WmFBbnFrT1E?oc=5",
+      "tweet": {
+        "setup": "HR scheduled a mandatory desk stretch session.",
+        "punch": "It was during the lunch break."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 91,
+      "_judge": "Slide 2 already hits the sarcastic peak with ignoring 47 emails, leaving the lunch-break ending feeling like a mild extra gripe rather than a bigger punchline.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "TREND: India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+      "context": "Corporate promises made during 2021 are being quietly erased.",
+      "angle": "LinkedIn culture posts age fast when real estate leases expire.",
+      "landing_options": [
+        {
+          "line": "The post is still pinned.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Flexible work meant flex your attendance.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "CEO is calling from Dubai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Badge swipes updated hourly.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "2021: Work from anywhere forever.",
+        "2023: 3 days mandatory.\n2026: 9.5 hours daily desk time.",
+        "The post is still pinned."
+      ],
+      "caption": "Your company HR still has that 2021 flexible-first post on their profile. 📌",
+      "trigger": "corporate",
+      "target": "LinkedIn",
+      "structure": "juxtaposition",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "remote work policy",
+        "mandatory office attendance",
+        "corporate linkedin post"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "tweet": {
+        "setup": "Our company LinkedIn post from 2021 said remote forever.",
+        "punch": "Today we got the 5-day office memo."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 84,
+      "_judge": "The pinned-post landing is decent, but it refers to a social post never named in slide 1 and lands more as a wry sigh than a laugh.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 11
+    },
+    {
+      "trend": "TREND: India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+      "context": "Commuting into the office only to talk on internal chat apps.",
+      "angle": "In-person collaboration is texting someone who sits six meters away.",
+      "landing_options": [
+        {
+          "line": "Slack pe link bhej raha hoon.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Hinjewadi bridge cross nahi hua.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Both of us are on DND.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Cab fare ₹450.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Manager: Office se fast alignment hoti hai.",
+        "Me: Aap kahan ho?\nManager: Bay 4 mein.\nMe: Main Bay 6 mein hoon.",
+        "Slack pe link bhej raha hoon."
+      ],
+      "caption": "You know who you are, and so does your team lead on Slack. 💬",
+      "trigger": "commute",
+      "target": "manager",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "peak hour traffic",
+        "hybrid work alignment",
+        "office bay meeting"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "tweet": {
+        "setup": "Manager said in-person office brings better collaboration.",
+        "punch": "We Slack each other from two bays away."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 83,
+      "_judge": "Using first-person dialogue breaks the second-person rule, and sending a Slack link is too predictable once Bay 4 and Bay 6 are established.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "TREND: Mumbai’s long commute time, long hours with laptops fuelling rise in back, neck and knee problems: Doctors - Mid-Day",
+      "context": "Visiting home makes parents diagnose your corporate breakdown instantly.",
+      "angle": "Mummy diagnoses corporate spine damage as a basic failure to wake up early.",
+      "landing_options": [
+        {
+          "line": "Subah 6 baje utho, sab theek ho jayega.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Laptops keep winning.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "She added two spoons of ghee.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "8 hours sitting is not on her chart.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "L-4 L-5 disc mein gap aaya hai.",
+        "Mummy: Subah walk pe nahi jaate.\nPhysio: 10 ghante baithna band karo.",
+        "Subah 6 baje utho, sab theek ho jayega."
+      ],
+      "caption": "Every mother in India has exactly one prescription for corporate spinal damage. ☀️",
+      "trigger": "parents",
+      "target": "aunty",
+      "structure": "dialogue",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "back pain home remedies",
+        "corporate posture habit",
+        "desi mummy advice"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPODlQZnJSbzJWN3l6QVdHVnJPYTRqOEdUUUNQN21vemxVY0plbkpoNkxMbWlNXzZvREtDa2hkcFpLYVZ0N0t6NjkwOTB1WVVfWFRtU2VSTDNLN0daZlNMLWFFb0xMczN4RzJ6LUJSS1pFUF9Ta0lNd1Y1a2tXOU5YdkxoOWVpank3eWI4U1hWUFVnaUthSi10RnJQd2ZsM2ZJMHczVVM5NVdWUVhKMk9sNVVzVUp6cTRGQ2ZkVGlGa2xBNW8tcWRFY1o2cEhlV3B0SC0wNmxXRUgzcVc2Q04tWU0tS3J1a3NXTUFCNVVBT2puS3lfbWdmcUd2WmFBbnFrT1E?oc=5",
+      "tweet": {
+        "setup": "I told my mother about my herniated disc.",
+        "punch": "She said 6 AM sunlight will fix it."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 68,
+      "_judge": "The ending just repeats the mother's predictable advice instead of delivering a turn, and the Hinglish monologue misses the second-person voice.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 2
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "TREND: India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+      "context": "Companies tracking card swipes to guarantee physical presence.",
+      "angle": "You commute two hours to sit in a cubicle and join a Zoom call with someone sitting next to you.",
+      "landing_options": [
+        {
+          "line": "Zoom call start ho gaya hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Desk: 9 hours. Work: 2 hours.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "4 ghante road ke hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Swipe count is on the dashboard.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Swipe card in at 9:02 AM.",
+        "Desk per baitho.\nHeadphones lagao.\nBangalore office se US client ko Zoom karo.",
+        "Swipe count is on the dashboard."
+      ],
+      "caption": "Someone you know is sitting in Bay 4 right now wearing noise-cancelling headphones on Zoom. 🎧",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "return to office mandate",
+        "badge swipe tracking",
+        "it corporate culture"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "tweet": {
+        "setup": "Swipe card in at 9:02 AM.",
+        "punch": "The client call is still on Zoom."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_rendition_notes": [
+        "comments dropped: 193 characters on screen (max 170) — people leave a reel at ~4s"
+      ],
+      "landing_replaced": "Zoom call start ho gaya hai.",
+      "_score": 63,
+      "_judge": "Every landing option falls flat because the entire premise—going to an office just to take a Zoom call—is already exhausted by the end of slide 2.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 2
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "TREND: Infosys, TCS, HCLTech, other IT stocks see volatile moves after Accenture results; CLSA sees downside risks",
+      "context": "Group chats going silent during market crashes.",
+      "angle": "The friend with stock tips vanishes the second the index turns red.",
+      "landing_options": [
+        {
+          "line": "WhatsApp group silence pe hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "SIP date is tomorrow.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "He bought gold coins.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Finfluencer video deleted.",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "Friend circle ka stock expert group chat pe aaya.",
+        "Jan: IT stock le lo multibagger hai.\nMarch: Market crash ho gaya.",
+        "WhatsApp group silence pe hai."
+      ],
+      "caption": "Every group chat has one financial advisor who goes on DND when Nifty drops. 📉",
+      "trigger": "stock_market",
+      "target": "marketing",
+      "structure": "group_chat",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock tips group",
+        "market crash chat",
+        "multibagger stock advice"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZWZCZWVwR1BkY0VmY0FzNEd5REo2SE1haXdmSDh4SVFWNEZqWmZfZTViR1RsZ2tyNDhXdHN0U2l6QkliR1JQRW1VXzdxSW5pRGkwRkh6b3FxZjBPYkJrdmZIZE5zMHRickxmWlVwQ2pjR2dZaUxiQ09tWjhubm9GRFZHWXBvR2R2MmVTQ2RBSDdPTGI5b2RwNWRuMEgzYVI3VDlKSm1rdG1DbU90S183Z3h4YldScnFTcTZzMVgyRmNfNFFDNHc5QlU2Z1BRMEljVEo2MFNEbTNCX2dBUGxuQW9mckU4SEtBbWp2bU1B0gHzAUFVX3lxTE4yeXJsTWNxWUtxQlFUZUVlcWdmdkxYUmRLekpBVTN0N3RpUGZGMkZJSWp3ZlY2NXdVckhFeTdmeHVtQjJiWTZyaVVpQXpwSHlmMVF6MDJBT184VW1kSF96a3lnU1JWRlRwaTBvSXd2MVlLdlprTG9BcUNmcWd1eUpkLVRISzJYNWFIM01paWN6NVdwYUJtWkZEUW9mSjNiQXNDOGcxM0NwRTM0RDNvWkAbZmVuX3ZJc01WazJWY1QwTTdxUXlKZnpvSDNzMEg0MVMwUEY4aVMzcGEwTXd5UFZ6czZIN2E1QXA5Z2hLempfdXptWQ?oc=5",
+      "tweet": {
+        "setup": "The group chat stock expert gave a multibagger tip in January.",
+        "punch": "He has been on DND since the market crashed."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 50,
+      "_judge": "There is no surprise or punchline here, just a flat summary of a group chat going quiet after a stock market drop.",
+      "_detail": {
+        "laugh": 1,
+        "share_trigger": 2,
+        "surprise": 1,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 2
+      },
+      "_penalty": 9
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "TREND: Mumbai’s long commute time, long hours with laptops fuelling rise in back, neck and knee problems: Doctors - Mid-Day",
+      "context": "Commuting two hours daily while sitting eight hours destroys your spine.",
+      "angle": "Your back pain is not an injury, it is monthly EMI on corporate desk hours.",
+      "landing_options": [
+        {
+          "line": "Physio calls it stress. Boss calls it commitment.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "₹1,500 per session to learn how to sit.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The mattress is fine. The flyover is 90 minutes.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Next month: standing desk.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "90 min traffic. 8 hours laptop.",
+        "Volini spray finished.\nPhysio visit ₹1,500.\nOrthopedic cushion ordered.",
+        "Physio calls it stress. Boss calls it commitment."
+      ],
+      "caption": "Send this to the colleague who keeps three pain sprays in their desk drawer. 🧴",
+      "trigger": "health",
+      "target": "employer",
+      "structure": "receipt",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "lumbar back pain",
+        "physio session cost",
+        "mumbai commute time"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPODlQZnJSbzJWN3l6QVdHVnJPYTRqOEdUUUNQN21vemxVY0plbkpoNkxMbWlNXzZvREtDa2hkcFpLYVZ0N0t6NjkwOTB1WVVfWFRtU2VSTDNLN0daZlNMLWFFb0xMczN4RzJ6LUJSS1pFUF9Ta0lNd1Y1a2tXOU5YdkxoOWVpank3eWI4U1hWUFVnaUthSi10RnJQd2ZsM2ZJMHczVVM5NVdWUVhKMk9sNVVzVUp6cTRGQ2ZkVGlGa2xBNW8tcWRFY1o2cEhlV3B0SC0wNmxXRUgzcVc2Q04tWU0tS3J1a3NXTUFCNVVBT2puS3lfbWdmcUd2WmFBbnFrT1E?oc=5",
+      "tweet": {
+        "setup": "My employer cares about my health.",
+        "punch": "They sent a PDF on ergonomics during my 90-minute commute."
+      },
+      "chat": {
+        "title": "Flat 302 (No Fighting)",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Bhai Volini spray kahan rakha hai?"
+          },
+          {
+            "from": "You",
+            "text": "Desk ke teesre drawer mein. Heating pad ke paas."
+          },
+          {
+            "from": "Rohan",
+            "text": "Aaj phirse 2 ghante traffic tha kya?"
+          },
+          {
+            "from": "You",
+            "text": "80 minute cab, 10 minute posture exercise."
+          }
+        ]
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "_gate_failures": [
+        "slides total 151 chars (max 150) — the card reel runs past the point people leave; cut setup, not the turn"
+      ]
+    }
+  ]
+}

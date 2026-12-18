@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "TREND: Mumbai’s long commute time, long hours with laptops fuelling rise in back, neck and knee problems: Doctors - Mid-Day",
+      "context": "Corporate wellness webinars run during lunch while desk hours increase.",
+      "angle": "Office posture advice is designed to shift liability back to your chair.",
+      "landing_options": [
+        {
+          "line": "The webinar ran for three hours.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mandatory attendance during lunch.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Posture fixed. Desk unchanged.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Please keep your camera on while stretching.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "HR sent a webinar on desk posture.",
+        "Step 1: Sit straight.\nStep 2: Walk every hour.\nStep 3: Ignore 47 emails.",
+        "Mandatory attendance during lunch."
+      ],
+      "caption": "Your HR team just scheduled wellness while you type with one hand. 🧘",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "terms_and_conditions",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "corporate wellness program",
+        "ergonomic desk chair",
+        "office wellness policy"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPODlQZnJSbzJWN3l6QVdHVnJPYTRqOEdUUUNQN21vemxVY0plbkpoNkxMbWlNXzZvREtDa2hkcFpLYVZ0N0t6NjkwOTB1WVVfWFRtU2VSTDNLN0daZlNMLWFFb0xMczN4RzJ6LUJSS1pFUF9Ta0lNd1Y1a2tXOU5YdkxoOWVpank3eWI4U1hWUFVnaUthSi10RnJQd2ZsM2ZJMHczVVM5NVdWUVhKMk9sNVVzVUp6cTRGQ2ZkVGlGa2xBNW8tcWRFY1o2cEhlV3B0SC0wNmxXRUgzcVc2Q04tWU0tS3J1a3NXTUFCNVVBT2puS3lfbWdmcUd2WmFBbnFrT1E?oc=5",
+      "tweet": {
+        "setup": "HR scheduled a mandatory desk stretch session.",
+        "punch": "It was during the lunch break."
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g160",
+      "rank_score": 91,
+      "rank_verdict": "Slide 2 already hits the sarcastic peak with ignoring 47 emails, leaving the lunch-break ending feeling like a mild extra gripe rather than a bigger punchline.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "style": "card",
+      "style_why": "fit 3, 5 of last 30; only option"
+    }
+  ]
+}

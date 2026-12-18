@@ -1,0 +1,87 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "TREND: Infosys, TCS, HCLTech, other IT stocks see volatile moves after Accenture results; CLSA sees downside risks",
+      "context": "30-somethings opening investment apps multiple times on market crash days.",
+      "angle": "Long-term wealth creation turns into opening portfolio apps every 15 minutes.",
+      "landing_options": [
+        {
+          "line": "App delete kiya. 2 PM pe dobara install.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "SIP date is tomorrow.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Wealth creation takes time.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Red line goes left to right.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "9:15 AM: Long term investor.",
+        "11:00 AM: Nifty red.\n1:00 PM: App opened 14 times.",
+        "App delete kiya. 2 PM pe dobara install."
+      ],
+      "caption": "Someone you know deleted their broker app twice before lunch today. 📊",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "nifty index crash",
+        "portfolio tracking app",
+        "sip investment status"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZWZCZWVwR1BkY0VmY0FzNEd5REo2SE1haXdmSDh4SVFWNEZqWmZfZTViR1RsZ2tyNDhXdHN0U2l6QkliR1JQRW1VXzdxSW5pRGkwRkh6b3FxZjBPYkJrdmZIZE5zMHRickxmWlVwQ2pjR2dZaUxiQ09tWjhubm9GRFZHWXBvR2R2MmVTQ2RBSDdPTGI5b2RwNWRuMEgzYVI3VDlKSm1rdG1DbU90S183Z3h4YldScnFTcTZzMVgyRmNfNFFDNHc5QlU2Z1BRMEljVEo2MFNEbTNCX2dBUGxuQW9mckU4SEtBbWp2bU1B0gHzAUFVX3lxTE4yeXJsTWNxWUtxQlFUZUVlcWdmdkxYUmRLekpBVTN0N3RpUGZGMkZJSWp3ZlY2NXdVckhFeTdmeHVtQjJiWTZyaVVpQXpwSHlmMVF6MDJBT184VW1kSF96a3lnU1JWRlRwaTBvSXd2MVlLdlprTG9BcUNmcWd1eUpkLVRISzJYNWFIM01paWN6NVdwYUJtWkZEUW9mSjNiQXNDOGcxM0NwRTM0RDNvWkAbZmVuX3ZJc01WazJWY1QwTTdxUXlKZnpvSDNzMEg0MVMwUEY4aVMzcGEwTXd5UFZ6czZIN2E1QXA5Z2hLempfdXptWQ?oc=5",
+      "tweet": {
+        "setup": "I am a calm long-term investor.",
+        "punch": "I have checked my Groww app 14 times since 9:15 AM."
+      },
+      "notify": {
+        "time": "1:15 PM",
+        "date": "Thursday",
+        "items": [
+          {
+            "app": "bank",
+            "title": "Portfolio Alert",
+            "text": "IT Sector down 2.4% today.",
+            "time": "11:00 AM"
+          },
+          {
+            "app": "upi",
+            "title": "SIP Executed",
+            "text": "Rs 5,000 debited for Equity Fund.",
+            "time": "12:00 PM"
+          },
+          {
+            "app": "system",
+            "title": "Screen Time",
+            "text": "Broker app used for 42 minutes.",
+            "time": "1:10 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-18",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g159",
+      "rank_score": 105,
+      "rank_verdict": "The card is relatable and funny, though it abandons second person for diary timestamps and the notification rendition destroys the escalation.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 2,
+        "notify": 2
+      },
+      "style": "card",
+      "style_why": "fit 4, 5 of last 30; only option"
+    }
+  ]
+}
