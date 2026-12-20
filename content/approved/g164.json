@@ -1,0 +1,113 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "TREND: Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know",
+      "context": "Market red days turn every salaried urban millennial into an involuntary long-term investor.",
+      "angle": "Opening a investment app 14 times during work hours does not change stock prices, but it prevents any actual work from getting done.",
+      "landing_options": [
+        {
+          "line": "Ab tum long term investor ho.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "App ne screen time alert bhej diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Portfolio wahi hai. Battery 12% ho gayi.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Nifty nahi badla. DND mode lag gaya.",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "IT stock 5% gir gaya.",
+        "10 baje app khola.\n12 baje wapas khola.\n2 baje phir dekha.",
+        "Ab tum long term investor ho."
+      ],
+      "caption": "The colleague who keeps Zerodha open in the second monitor tab.",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock market",
+        "portfolio track",
+        "it stocks"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQU9uSWd5R0RUUnc0OF92ZTNIU2ZpVDMxRVhSZXE5SFRMd1F6b1V4THR4ZzBGMjdQNEZRWlVrOW90MUlVRERIUjdJX0xrZC10Y0FSVUt0emJodU4yblh3b18wMXdadU95aktiYWJ2Y09VX1c1MXZDbzhhQTliY0ZBRVhoX193R3NEUThLLWE1OTdobW56N2NoeF9WRVlMMmpDSWo2TWpOT29xdGlHZDBkanVXdEdkemFmUW9jSzI2SUtxaGtOdFNZYm9GU0NMOUtEdy1MYWdfRFVMZFNJcFlXYmhNQ0hrMFhGZWljcEU2cjNxUkJvVGlEUUZFQjhoUm5TdFZab3lOSjYxSXZob0ljQjdn0gGXAkFVX3lxTFBQSzkycWdnSEhPS2M2c1l1bFZ5QjA0UjFFMhoR2gtV20zbndxSkpvNlZ6T1FxamlDME5sMWtQOVBpd0NDRzdMQ1lBMlB3a2drWjhxUklXcEpxNjU5RWdsVlY3TXF1WXZuN2libmZVOERJVThHNjNlcGFGN0xpMUJISWw0MFVGLVlpZFZFaEw5WXBacFQ2LUF1TVVhMUpnNThmcmxieXF6Ukd4YmdzQUcwdTBoTTJXVkdWWTlzcENuZzFxUlRQQUHMDtVnVsbnUtOGVCVEUzTHY0aXFNbkFiS1ZiMEVoSEllbDk2V0hFQl8zZVRwQTlpWDRzRVFLb1ZZTXNoX1FrX2Y4YzRFWU8yYS1nbEVWQQ",
+      "tweet": {
+        "setup": "Checked my investment app 14 times during the market crash today.",
+        "punch": "The stocks didn't recover but my phone battery hit 12%."
+      },
+      "chat": {
+        "title": "Office Friends",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Bhai Sensex dekha?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Har 10 minute mein dekh raha hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Sell kar raha hai kya?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Nahi, main ab long term investor hoon.",
+            "kind": "text"
+          }
+        ]
+      },
+      "notify": {
+        "time": "14:30",
+        "date": "Monday",
+        "items": [
+          {
+            "app": "news",
+            "title": "Market Watch",
+            "text": "IT stocks down 4% today.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Portfolio Alert",
+            "text": "Unrealised loss increased.",
+            "time": "12:30 PM"
+          },
+          {
+            "app": "system",
+            "title": "Screen Time",
+            "text": "You spent 3 hours on finance apps today.",
+            "time": "02:30 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g164",
+      "rank_score": 96,
+      "rank_verdict": "The chosen landing option is literally the setup's punchline stated twice instead of a true turn.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4,
+        "notify": 3
+      },
+      "style": "chat",
+      "style_why": "fit 4, 9 of last 30; over card 2.5, notify 3.6"
+    }
+  ]
+}

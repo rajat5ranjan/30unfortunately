@@ -1,0 +1,84 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "TREND: Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know",
+      "context": "Family WhatsApp group elders love giving market advice until their picks take a nose dive.",
+      "angle": "The self-appointed family stock market advisor goes completely quiet on WhatsApp when IT stocks crash.",
+      "landing_options": [
+        {
+          "line": "Uncle ne Good Morning image bhej di.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Group pe admin setting on ho gayi.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Uncle ne message delete kar diya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Tip ka disclaimer 2 din baad aaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Ravivar ko Uncle ne IT stock tip diya.",
+        "Somvar ko market 4% gira.\nFamily group pe tag kiya.",
+        "Uncle ne Good Morning image bhej di."
+      ],
+      "caption": "Every family group has one analyst who disappears on red Mondays.",
+      "trigger": "stock_market",
+      "target": "society uncle",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock tips",
+        "family whatsapp",
+        "market crash"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQU9uSWd5R0RUUnc0OF92ZTNIU2ZpVDMxRVhSZXE5SFRMd1F6b1V4THR4ZzBGMjdQNEZRWlVrOW90MUlVRERIUjdJX0xrZC10Y0FSVUt0emJodU4yblh3b18wMXdadU95aktiYWJ2Y09VX1c1MXZDbzhhQTliY0ZBRVhoX193R3NEUThLLWE1OTdobW56N2NoeF9WRVlMMmpDSWo2TWpOT29xdGlHZDBkanVXdEdkemFmUW9jSzI2SUtxaGtNutTZYbUZTCL9KRGwtTGFnX0RVTGRTSXBZX2hoTUNCazBYRmVpY3BFNnIzUVJCb1RpRFFGRUI4aFJuU3RWWm95Tko2MUl2aG9JY0J30gGXAkFVX3lxTFBQSzkycWdnSEhPS2M2c1l1bFZ5QjA0UjFFMHo4R2gtV20zbndxSkpvNlZ6T1FxamlDME5sMWtQOVBpd0NDRzdMQ1lBMlB3a2drWjhxUklXcEpxNjU5RWdsVlY3TXF1WXZuN2libmZVOERJVThHNjNlcGFGN0xpMUJISWw0MFVGLVlpZFZFaEw5WXBacFQ2LUF1TVVhMUpnNThmcmxieXF6Ukd4YmdzQUcwdTBoTTJXVkdWWTlzcENuZzFxUlRQQUHMDtVnVsbnUtOGVCVEUzTHY0aXFNbkFiS1ZiMEVoSEllbDk2V0hFQl8zZVRwQTlpWDRzRVFLb1ZZTXNoX1FrX2Y4YzRFWU8yYS1nbEVWQQ",
+      "tweet": {
+        "setup": "Uncle gave an IT stock tip on the family WhatsApp group Sunday.",
+        "punch": "Market dropped 4% Monday. He responded with a sunrise GIF."
+      },
+      "comments": {
+        "source": "Desi Finance Tips",
+        "post": "How to handle market dips like a pro investor.",
+        "items": [
+          {
+            "user": "amit_investor",
+            "text": "Step 1: Pause your SIP",
+            "reply": false
+          },
+          {
+            "user": "priya_92",
+            "text": "Step 2: Ignore WhatsApp tips from relatives",
+            "reply": true
+          },
+          {
+            "user": "viral_trader",
+            "text": "Step 3: Good morning message bhej ke bhag jao",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g163",
+      "rank_score": 102,
+      "rank_verdict": "The final line just repeats the setup beat rather than escalating or reinterpreting it.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 4
+      },
+      "style": "comments",
+      "style_why": "fit 4, 4 of last 30; over card 2.5"
+    }
+  ]
+}

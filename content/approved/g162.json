@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "TREND: Ammy Virk escapes Delhi traffic, gives metro passengers an impromptu concert",
+      "context": "The corporate daily commute turns simple distance into a time-consuming endurance sport.",
+      "angle": "A 10 km commute is no longer travel; it is a two-hour audio course on the same flyover.",
+      "landing_options": [
+        {
+          "line": "Podcast khatam. Flyover wahi hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Office abhi 4 km door hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Clutch wire ne jawab de diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Flyover pe hi settle ho jao.",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "10 km office commute schedule:",
+        "8:00 AM: Nikle.\n8:45 AM: Same flyover.\n9:30 AM: Signal 3.",
+        "Podcast khatam. Flyover wahi hai."
+      ],
+      "caption": "The driver who spends 2 hours listening to podcasts on the same flyover.",
+      "trigger": "traffic_and_home",
+      "target": "employer",
+      "structure": "escalating_list",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "office commute",
+        "traffic jam",
+        "daily drive"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2MyNjZ5V2xGZmszVU9ocWhWdlBWVF9Jd3EyVFdvNF92U0V4VW1VaDhkXzFPVHJoa0FsdmhqUUhpNGI3V0VGSWtYT1ZrZktxcmhTSUtmc2VScElnX05POVZuTW5aeEFoZy1QSXkxRHBBSG5jYmlwV0VpVjEzWDNTbDZEekNqQ3VJTzJKVDc0SDFBZWxIQnR1YlVsQnRWamxGRl9MeThKT1JnOTRDMWxCLTZFNm9YSjRQLW1SVmlCMENFbUQzdC1FM1MzdVVZd19kakJGS19RNXV1S0VuN1HSAeMBQVVfeXFMTldMZmJ5dzRVTmpJZzVkZi1GbmxleGRmeTBseUlXQ2podFhscVRGNU14a3ozMGgySU1fbXF4UEhnZUNKb0F0UlRmRW45c3l4LUxQTkNHTzhEWGY3VlpDMHo3QkNORGNDc21EbW1qSUJaenJ2MmFyODFfZzVMdWZ5WWlYZWxvTGxlV2d6bXotUE9Od2VISDNZa2VJa2tjRGpQY0RMcUlXMFMxbEViZnM1a3lsbWZPWkUyemp3RWZqdjZ4SnowOWFobzd1SXcwM3JESTdnMVFaRFFBMW5YLUt3ZF9pelU",
+      "tweet": {
+        "setup": "Started a 45-minute podcast when I got stuck on the flyover.",
+        "punch": "Podcast finished. I am still on the flyover."
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g162",
+      "rank_score": 106,
+      "rank_verdict": "Strong deadpan rhythm, but the middle slide leans too close to a timetable format.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "style": "tweet",
+      "style_why": "fit 3, 7 of last 30; over card 2.5"
+    }
+  ]
+}

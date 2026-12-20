@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "TREND: Ammy Virk escapes Delhi traffic, gives metro passengers an impromptu concert",
+      "context": "Public transport is marketed for convenience but functions as human sardine storage at peak hours.",
+      "angle": "Swapping road traffic for the metro is just trading car exhaust for zero personal space.",
+      "landing_options": [
+        {
+          "line": "Concert chhod, seat dhoond.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Gate pe hi 20 minute lag gaye.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Dono mein se space nahi milta.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Yellow line wins again.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Traffic se tang aake Metro li.",
+        "No traffic.\nNo parking fees.\n1,400 log ek hi coach mein.",
+        "Concert chhod, seat dhoond."
+      ],
+      "caption": "The commuter who traded 90 minutes of road traffic for peak-hour metro crowding.",
+      "trigger": "traffic_and_home",
+      "target": "platform",
+      "structure": "list_collapse",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "metro rush",
+        "peak traffic",
+        "public transport"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2MyNjZ5V2xGZmszVU9ocWhWdlBWVF9Jd3EyVFdvNF92U0V4VW1VaDhkXzFPVHJoa0FsdmhqUUhpNGI3V0VGSWtYT1ZrZktxcmhTSUtmc2VScElnX05POVZuTW5aeEFoZy1QSXkxRHBBSG5jYmlwV0VpVjEzWDNTbDZEekNqQ3VJTzJKVDc0SDFBZWxIQnR1YlVsQnRWamxGRl9MeThKT1JnOTRDMWxCLTZFNm9YSjRQLW1SVmlCMENFbUQzdC1FM1MzdVVZd19kakJGS19RNXV1S0VuN1HSAeMBQVVfeXFMTldMZmJ5dzRVTmpJZzVkZi1GbmxleGRmeTBseUlXQ2podFhscVRGNU14a3ozMGgySU1fbXF4UEhnZUNKb0F0UlRmRW45c3l4LUxQTkNHTzhEWGY3VlpDMHo3QkNORGNDc21EbW1qSUJaenJ2MmFyODFfZzVMdWZ5WWlYZWxvTGxlV2d6bXotUE9Od2VISDNZa2VJa2tjRGpQY0RMcUlXMFMxbEViZnM1a3lsbWZPWkUyemp3RWZqdjZ4SnowOWFobzd1SXcwM3JESTdnMVFaRFFBMW5YLUt3ZF9pelU",
+      "tweet": {
+        "setup": "Switched to the metro to save time in peak traffic.",
+        "punch": "Saved 20 minutes, lost all physical personal space."
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g165",
+      "rank_score": 73,
+      "rank_verdict": "The landing relies on a rhyming catchy phrase rather than a genuine observational punchline.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "style": "tweet",
+      "style_why": "fit 3, 6 of last 30; over card 2.5"
+    }
+  ]
+}

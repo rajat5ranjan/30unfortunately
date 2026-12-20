@@ -1,0 +1,502 @@
+{
+  "generated_at": "20261220-145405",
+  "model": "gemini-3.5-flash",
+  "accepted": [
+    {
+      "trend": "TREND: Ammy Virk escapes Delhi traffic, gives metro passengers an impromptu concert",
+      "context": "The corporate daily commute turns simple distance into a time-consuming endurance sport.",
+      "angle": "A 10 km commute is no longer travel; it is a two-hour audio course on the same flyover.",
+      "landing_options": [
+        {
+          "line": "Podcast khatam. Flyover wahi hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Office abhi 4 km door hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Clutch wire ne jawab de diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Flyover pe hi settle ho jao.",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "10 km office commute schedule:",
+        "8:00 AM: Nikle.\n8:45 AM: Same flyover.\n9:30 AM: Signal 3.",
+        "Podcast khatam. Flyover wahi hai."
+      ],
+      "caption": "The driver who spends 2 hours listening to podcasts on the same flyover.",
+      "trigger": "traffic_and_home",
+      "target": "employer",
+      "structure": "escalating_list",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "office commute",
+        "traffic jam",
+        "daily drive"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2MyNjZ5V2xGZmszVU9ocWhWdlBWVF9Jd3EyVFdvNF92U0V4VW1VaDhkXzFPVHJoa0FsdmhqUUhpNGI3V0VGSWtYT1ZrZktxcmhTSUtmc2VScElnX05POVZuTW5aeEFoZy1QSXkxRHBBSG5jYmlwV0VpVjEzWDNTbDZEekNqQ3VJTzJKVDc0SDFBZWxIQnR1YlVsQnRWamxGRl9MeThKT1JnOTRDMWxCLTZFNm9YSjRQLW1SVmlCMENFbUQzdC1FM1MzdVVZd19kakJGS19RNXV1S0VuN1HSAeMBQVVfeXFMTldMZmJ5dzRVTmpJZzVkZi1GbmxleGRmeTBseUlXQ2podFhscVRGNU14a3ozMGgySU1fbXF4UEhnZUNKb0F0UlRmRW45c3l4LUxQTkNHTzhEWGY3VlpDMHo3QkNORGNDc21EbW1qSUJaenJ2MmFyODFfZzVMdWZ5WWlYZWxvTGxlV2d6bXotUE9Od2VISDNZa2VJa2tjRGpQY0RMcUlXMFMxbEViZnM1a3lsbWZPWkUyemp3RWZqdjZ4SnowOWFobzd1SXcwM3JESTdnMVFaRFFBMW5YLUt3ZF9pelU",
+      "tweet": {
+        "setup": "Started a 45-minute podcast when I got stuck on the flyover.",
+        "punch": "Podcast finished. I am still on the flyover."
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 106,
+      "_judge": "Strong deadpan rhythm, but the middle slide leans too close to a timetable format.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 5,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "TREND: Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know",
+      "context": "Family WhatsApp group elders love giving market advice until their picks take a nose dive.",
+      "angle": "The self-appointed family stock market advisor goes completely quiet on WhatsApp when IT stocks crash.",
+      "landing_options": [
+        {
+          "line": "Uncle ne Good Morning image bhej di.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Group pe admin setting on ho gayi.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Uncle ne message delete kar diya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Tip ka disclaimer 2 din baad aaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Ravivar ko Uncle ne IT stock tip diya.",
+        "Somvar ko market 4% gira.\nFamily group pe tag kiya.",
+        "Uncle ne Good Morning image bhej di."
+      ],
+      "caption": "Every family group has one analyst who disappears on red Mondays.",
+      "trigger": "stock_market",
+      "target": "society uncle",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock tips",
+        "family whatsapp",
+        "market crash"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQU9uSWd5R0RUUnc0OF92ZTNIU2ZpVDMxRVhSZXE5SFRMd1F6b1V4THR4ZzBGMjdQNEZRWlVrOW90MUlVRERIUjdJX0xrZC10Y0FSVUt0emJodU4yblh3b18wMXdadU95aktiYWJ2Y09VX1c1MXZDbzhhQTliY0ZBRVhoX193R3NEUThLLWE1OTdobW56N2NoeF9WRVlMMmpDSWo2TWpOT29xdGlHZDBkanVXdEdkemFmUW9jSzI2SUtxaGtNutTZYbUZTCL9KRGwtTGFnX0RVTGRTSXBZX2hoTUNCazBYRmVpY3BFNnIzUVJCb1RpRFFGRUI4aFJuU3RWWm95Tko2MUl2aG9JY0J30gGXAkFVX3lxTFBQSzkycWdnSEhPS2M2c1l1bFZ5QjA0UjFFMHo4R2gtV20zbndxSkpvNlZ6T1FxamlDME5sMWtQOVBpd0NDRzdMQ1lBMlB3a2drWjhxUklXcEpxNjU5RWdsVlY3TXF1WXZuN2libmZVOERJVThHNjNlcGFGN0xpMUJISWw0MFVGLVlpZFZFaEw5WXBacFQ2LUF1TVVhMUpnNThmcmxieXF6Ukd4YmdzQUcwdTBoTTJXVkdWWTlzcENuZzFxUlRQQUHMDtVnVsbnUtOGVCVEUzTHY0aXFNbkFiS1ZiMEVoSEllbDk2V0hFQl8zZVRwQTlpWDRzRVFLb1ZZTXNoX1FrX2Y4YzRFWU8yYS1nbEVWQQ",
+      "tweet": {
+        "setup": "Uncle gave an IT stock tip on the family WhatsApp group Sunday.",
+        "punch": "Market dropped 4% Monday. He responded with a sunrise GIF."
+      },
+      "comments": {
+        "source": "Desi Finance Tips",
+        "post": "How to handle market dips like a pro investor.",
+        "items": [
+          {
+            "user": "amit_investor",
+            "text": "Step 1: Pause your SIP",
+            "reply": false
+          },
+          {
+            "user": "priya_92",
+            "text": "Step 2: Ignore WhatsApp tips from relatives",
+            "reply": true
+          },
+          {
+            "user": "viral_trader",
+            "text": "Step 3: Good morning message bhej ke bhag jao",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 102,
+      "_judge": "The final line just repeats the setup beat rather than escalating or reinterpreting it.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 4
+      },
+      "_penalty": 2
+    },
+    {
+      "trend": "TREND: Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know",
+      "context": "Market red days turn every salaried urban millennial into an involuntary long-term investor.",
+      "angle": "Opening a investment app 14 times during work hours does not change stock prices, but it prevents any actual work from getting done.",
+      "landing_options": [
+        {
+          "line": "Ab tum long term investor ho.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "App ne screen time alert bhej diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Portfolio wahi hai. Battery 12% ho gayi.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Nifty nahi badla. DND mode lag gaya.",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "IT stock 5% gir gaya.",
+        "10 baje app khola.\n12 baje wapas khola.\n2 baje phir dekha.",
+        "Ab tum long term investor ho."
+      ],
+      "caption": "The colleague who keeps Zerodha open in the second monitor tab.",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock market",
+        "portfolio track",
+        "it stocks"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQU9uSWd5R0RUUnc0OF92ZTNIU2ZpVDMxRVhSZXE5SFRMd1F6b1V4THR4ZzBGMjdQNEZRWlVrOW90MUlVRERIUjdJX0xrZC10Y0FSVUt0emJodU4yblh3b18wMXdadU95aktiYWJ2Y09VX1c1MXZDbzhhQTliY0ZBRVhoX193R3NEUThLLWE1OTdobW56N2NoeF9WRVlMMmpDSWo2TWpOT29xdGlHZDBkanVXdEdkemFmUW9jSzI2SUtxaGtOdFNZYm9GU0NMOUtEdy1MYWdfRFVMZFNJcFlXYmhNQ0hrMFhGZWljcEU2cjNxUkJvVGlEUUZFQjhoUm5TdFZab3lOSjYxSXZob0ljQjdn0gGXAkFVX3lxTFBQSzkycWdnSEhPS2M2c1l1bFZ5QjA0UjFFMhoR2gtV20zbndxSkpvNlZ6T1FxamlDME5sMWtQOVBpd0NDRzdMQ1lBMlB3a2drWjhxUklXcEpxNjU5RWdsVlY3TXF1WXZuN2libmZVOERJVThHNjNlcGFGN0xpMUJISWw0MFVGLVlpZFZFaEw5WXBacFQ2LUF1TVVhMUpnNThmcmxieXF6Ukd4YmdzQUcwdTBoTTJXVkdWWTlzcENuZzFxUlRQQUHMDtVnVsbnUtOGVCVEUzTHY0aXFNbkFiS1ZiMEVoSEllbDk2V0hFQl8zZVRwQTlpWDRzRVFLb1ZZTXNoX1FrX2Y4YzRFWU8yYS1nbEVWQQ",
+      "tweet": {
+        "setup": "Checked my investment app 14 times during the market crash today.",
+        "punch": "The stocks didn't recover but my phone battery hit 12%."
+      },
+      "chat": {
+        "title": "Office Friends",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Bhai Sensex dekha?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Har 10 minute mein dekh raha hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Sell kar raha hai kya?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Nahi, main ab long term investor hoon.",
+            "kind": "text"
+          }
+        ]
+      },
+      "notify": {
+        "time": "14:30",
+        "date": "Monday",
+        "items": [
+          {
+            "app": "news",
+            "title": "Market Watch",
+            "text": "IT stocks down 4% today.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Portfolio Alert",
+            "text": "Unrealised loss increased.",
+            "time": "12:30 PM"
+          },
+          {
+            "app": "system",
+            "title": "Screen Time",
+            "text": "You spent 3 hours on finance apps today.",
+            "time": "02:30 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 96,
+      "_judge": "The chosen landing option is literally the setup's punchline stated twice instead of a true turn.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 5,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4,
+        "notify": 3
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "TREND: Ammy Virk escapes Delhi traffic, gives metro passengers an impromptu concert",
+      "context": "Public transport is marketed for convenience but functions as human sardine storage at peak hours.",
+      "angle": "Swapping road traffic for the metro is just trading car exhaust for zero personal space.",
+      "landing_options": [
+        {
+          "line": "Concert chhod, seat dhoond.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Gate pe hi 20 minute lag gaye.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Dono mein se space nahi milta.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Yellow line wins again.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Traffic se tang aake Metro li.",
+        "No traffic.\nNo parking fees.\n1,400 log ek hi coach mein.",
+        "Concert chhod, seat dhoond."
+      ],
+      "caption": "The commuter who traded 90 minutes of road traffic for peak-hour metro crowding.",
+      "trigger": "traffic_and_home",
+      "target": "platform",
+      "structure": "list_collapse",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "metro rush",
+        "peak traffic",
+        "public transport"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2MyNjZ5V2xGZmszVU9ocWhWdlBWVF9Jd3EyVFdvNF92U0V4VW1VaDhkXzFPVHJoa0FsdmhqUUhpNGI3V0VGSWtYT1ZrZktxcmhTSUtmc2VScElnX05POVZuTW5aeEFoZy1QSXkxRHBBSG5jYmlwV0VpVjEzWDNTbDZEekNqQ3VJTzJKVDc0SDFBZWxIQnR1YlVsQnRWamxGRl9MeThKT1JnOTRDMWxCLTZFNm9YSjRQLW1SVmlCMENFbUQzdC1FM1MzdVVZd19kakJGS19RNXV1S0VuN1HSAeMBQVVfeXFMTldMZmJ5dzRVTmpJZzVkZi1GbmxleGRmeTBseUlXQ2podFhscVRGNU14a3ozMGgySU1fbXF4UEhnZUNKb0F0UlRmRW45c3l4LUxQTkNHTzhEWGY3VlpDMHo3QkNORGNDc21EbW1qSUJaenJ2MmFyODFfZzVMdWZ5WWlYZWxvTGxlV2d6bXotUE9Od2VISDNZa2VJa2tjRGpQY0RMcUlXMFMxbEViZnM1a3lsbWZPWkUyemp3RWZqdjZ4SnowOWFobzd1SXcwM3JESTdnMVFaRFFBMW5YLUt3ZF9pelU",
+      "tweet": {
+        "setup": "Switched to the metro to save time in peak traffic.",
+        "punch": "Saved 20 minutes, lost all physical personal space."
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 73,
+      "_judge": "The landing relies on a rhyming catchy phrase rather than a genuine observational punchline.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 2,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "TREND: Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know",
+      "context": "Corporate jargon sanitises bad news while your bank balance absorbs the real impact.",
+      "angle": "HR calls bad financial quarters 'macroeconomic headwinds' while your SIP platform calls it a loss.",
+      "landing_options": [
+        {
+          "line": "Town hall mein pizza aayega.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Recalibration ka matlab rent late.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "SIP automatic pause ho gaya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Headwind office mein hi hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "HR email: Macroeconomic headwinds.",
+        "IT index: 4% down.\nYour SIP: Paused.\nApp alert: Red day.",
+        "Town hall mein pizza aayega."
+      ],
+      "caption": "Somebody in your team needs HR to translate macroeconomic headwinds.",
+      "trigger": "stock_market",
+      "target": "HR",
+      "structure": "juxtaposition",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "corporate hr",
+        "sip investment",
+        "market drop"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQU9uSWd5R0RUUnc0OF92ZTNIU2ZpVDMxRVhSZXE5SFRMd1F6b1V4THR4ZzBGMjdQNEZRWlVrOW90MUlVRERIUjdJX0xrZC10Y0FSVUt0emJodU4yblh3b18wMXdadU95aktiYWJ2Y09VX1c1MXZDbzhhQTliY0ZBRVhoX193R3NEUThLLWE1OTdobW56N2NoeF9WRVlMMmpDSWo2TWpOT29xdGlHZDBkanVXdEdkemFmUW9jSzI2SUtxaGtNutTZYbUZTCL9KRGwtTGFnX0RVTGRTSXBZX2hoTUNCazBYRmVpY3BFNnIzUVJCb1RpRFFGRUI4aFJuU3RWWm95Tko2MUl2aG9JY0J30gGXAkFVX3lxTFBQSzkycWdnSEhPS2M2c1l1bFZ5QjA0UjFFMHo4R2gtV20zbndxSkpvNlZ6T1FxamlDME5sMWtQOVBpd0NDRzdMQ1lBMlB3a2drWjhxUklXcEpxNjU5RWdsVlY3TXF1WXZuN2libmZVOERJVThHNjNlcGFGN0xpMUJISWw0MFVGLVlpZFZFaEw5WXBacFQ2LUF1TVVhMUpnNThmcmxieXF6Ukd4YmdzQUcwdTBoTTJXVkdWWTlzcENuZzFxUlRQQUHMDtVnVsbnUtOGVCVEUzTHY0aXFNbkFiS1ZiMEVoSEllbDk2V0hFQl8zZVRwQTlpXDRzRVFLb1ZZTXNoX1FrX2Y4YzRFWU8yYS1nbEVWQQ",
+      "tweet": {
+        "setup": "HR sent an email explaining 'macroeconomic headwinds'.",
+        "punch": "My SIP app just called it a 4% loss."
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 59,
+      "_judge": "It reads like a corporate complaint deck rather than a sharp individual joke.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 18
+    },
+    {
+      "trend": "TREND: Ammy Virk escapes Delhi traffic, gives metro passengers an impromptu concert",
+      "context": "Urban commute times make city residents envious of tier-2 traffic conditions.",
+      "angle": "You spend 90 minutes stuck in 7 km traffic while celebrities take the metro, but your father back home thinks three cars at a red light is a jam.",
+      "landing_options": [
+        {
+          "line": "Papa ke liye 3 gaadi bhi jam hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Metro mein bhi seat nahi mili.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Delhi traffic jeet gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ghar 10 minute door hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Delhi traffic se bachne celeb metro mein gaya.",
+        "Yahan 6 km mein 80 minute.\nHome city mein pura shehar 10 minute.",
+        "Papa ke liye 3 gaadi bhi jam hai."
+      ],
+      "caption": "Your father calling to ask if you reached office after 90 minutes.",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "then_now",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "delhi traffic",
+        "metro commute",
+        "tier2 city"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM2MyNjZ5V2xGZmszVU9ocWhWdlBWVF9Jd3EyVFdvNF92U0V4VW1VaDhkXzFPVHJoa0FsdmhqUUhpNGI3V0VGSWtYT1ZrZktxcmhTSUtmc2VScElnX05POVZuTW5aeEFoZy1QSXkxRHBBSG5jYmlwV0VpVjEzWDNTbDZEekNqQ3VJTzJKVDc0SDFBZWxIQnR1YlVsQnRWamxGRl9MeThKT1JnOTRDMWxCLTZFNm9YSjRQLW1SVmlCMENFbUQzdC1FM1MzdVVZd19kakJGS19RNXV1S0VuN1HSAeMBQVVfeXFMTldMZmJ5dzRVTmpJZzVkZi1GbmxleGRmeTBseUlXQ2podFhscVRGNU14a3ozMGgySU1fbXF4UEhnZUNKb0F0UlRmRW45c3l4LUxQTkNHTzhEWGY3VlpDMHo3QkNORGNDc21EbW1qSUJaenJ2MmFyODFfZzVMdWZ5WWlYZWxvTGxlV2d6bXotUE9Od2VISDNZa2VJa2tjRGpQY0RMcUlXMFMxbEViZnM1a3lsbWZPWkUyemp3RWZqdjZ4SnowOWFobzd1SXcwM3JESTdnMVFaRFFBMW5YLUt3ZF9pelU",
+      "tweet": {
+        "setup": "Spent 90 minutes driving 6 kilometers in Delhi traffic today.",
+        "punch": "Called Papa back home. He complained about waiting behind 3 cars."
+      },
+      "chat": {
+        "title": "Family WhatsApp",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Beta office pahunch gaye?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Haan 1.5 ghante baad.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Yahan aaj 3 gaadi ka jam tha crossing pe.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Heavy traffic uncle ji.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-20",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 59,
+      "_judge": "Too geographically locked to Delhi traffic clichés without hitting a universal nerve.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 2,
+        "lands": 2,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 3
+      },
+      "_penalty": 3
+    }
+  ],
+  "rejected": []
+}
