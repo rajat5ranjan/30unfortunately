@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "OpenAI agents wrote poetry and organized a ‘wedding’",
+      "context": "AI can orchestrate multi-step projects instantly, while thirty-somethings take two weeks of group chat polling to pick one dinner place.",
+      "angle": "The contrast between artificial intelligence planning entire events in seconds and a friend circle failing to coordinate a Friday meal.",
+      "landing_options": [
+        {
+          "line": "47 messages later: \"Agle month dekhte hain.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Group chat mute pe chala gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ek ne dekha. Kisi ne reply nahi kiya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "AI ne dinner order bhi kar diya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "AI agents write poetry and plan events in seconds.",
+        "School group chat since Tuesday: \"Friday milte hain.\"",
+        "47 messages later: \"Agle month dekhte hain.\""
+      ],
+      "caption": "Your school WhatsApp group chat in three slides.",
+      "trigger": "friendship_attrition",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "group chat",
+        "plan cancellation",
+        "school friends"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+      "tweet": {
+        "setup": "AI is organizing autonomous events and writing romantic poetry.",
+        "punch": "My group chat has been discussing a Friday dinner venue since 2022."
+      },
+      "chat": {
+        "title": "Legends 2014",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Friday ko dinner?",
+            "kind": "text"
+          },
+          {
+            "from": "Amit",
+            "text": "Late ho jayega. Saturday lunch?",
+            "kind": "text"
+          },
+          {
+            "from": "Priya",
+            "text": "Weekend pe out of town hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Next month pakka.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g169",
+      "rank_score": 83,
+      "rank_verdict": "Bolting an AI headline onto a decade-old group-chat cancellation joke leaves the landing completely predictable from slide 1.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 7 of last 30; over card 2.3"
+    }
+  ]
+}

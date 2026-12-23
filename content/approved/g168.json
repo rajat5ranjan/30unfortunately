@@ -1,0 +1,84 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "OpenAI agents wrote poetry and organized a ‘wedding’",
+      "context": "Tech demos highlight AI autonomous planning, while real Indian family weddings involve infinite unwritten dietary rules.",
+      "angle": "An AI agent can plan a complex event in four seconds, but breaks down when asked if food has onion and garlic.",
+      "landing_options": [
+        {
+          "line": "AI agent closed the tab.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mausi ne AI ko call karke samjhaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "AI agent ne guest list se Mausi ko hataya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Budget mein Rs 50,000 shagun kam pad gaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Tech news: \"AI agent created a full wedding plan.\"",
+        "Mausi: \"Paneer bina pyaz ke banega ya nahi?\"",
+        "AI agent ne guest list se Mausi ko hataya."
+      ],
+      "caption": "Send this to whoever is currently coordinating catering on WhatsApp.",
+      "trigger": "marriage",
+      "target": "relatives",
+      "structure": "dialogue",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "ai wedding",
+        "indian wedding",
+        "family drama"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+      "tweet": {
+        "setup": "OpenAI agents successfully planned a complete wedding online.",
+        "punch": "They haven't met an Indian Mausi asking for Jain catering options."
+      },
+      "chat": {
+        "title": "Shaadi Planning Group",
+        "messages": [
+          {
+            "from": "You",
+            "text": "AI ne venue aur catering schedule bana diya.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Phufa ji ne bola unki seat Stage ke paas honi chahiye.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "AI prompt crashed.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "landing_replaced": "AI agent closed the tab.",
+      "id": "g168",
+      "rank_score": 95,
+      "rank_verdict": "The default tab-closing ending is a lazy trope, and even the sharper guest-list option still leans on an overused Indian-aunt-breaks-tech setup.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 3
+      },
+      "style": "chat",
+      "style_why": "fit 3, 7 of last 30; over card 2.3"
+    }
+  ]
+}

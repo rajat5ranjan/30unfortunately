@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "OpenAI agents wrote poetry and organized a ‘wedding’",
+      "context": "Indian parents distrust digital reports until they are physically printed out on paper.",
+      "angle": "No matter how advanced the AI automation is, your father still requires a printed physical copy filed in a plastic folder.",
+      "landing_options": [
+        {
+          "line": "Papa: \"Print nikal ke laao. File mein rakhna hai.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Pen se underline karke correction karenge.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "PDF ko WhatsApp pe bhej diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Printer mein ink nahi hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa: \"AI se wedding budget ban gaya?\"",
+        "\"Haan Papa, 2 minute mein.\"",
+        "Papa: \"Print nikal ke laao. File mein rakhna hai.\""
+      ],
+      "caption": "Your father's document management policy remains unchanged.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_question_with_one_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "parents technology",
+        "ai budget",
+        "indian parents"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+      "tweet": {
+        "setup": "Told my dad that AI generated our entire family trip itinerary.",
+        "punch": "He asked me to take three printouts and put them in a clear file."
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g166",
+      "rank_score": 114,
+      "rank_verdict": "It captures the generational gap warmly and will get forwarded immediately, but it drops second-person narration for a familiar dad-joke dialogue format.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3
+      },
+      "style": "card",
+      "style_why": "fit 4, 7 of last 30; over tweet 3.0"
+    }
+  ]
+}

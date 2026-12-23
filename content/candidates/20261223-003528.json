@@ -1,0 +1,688 @@
+{
+  "generated_at": "20261223-003528",
+  "model": "gemini-3.5-flash",
+  "accepted": [
+    {
+      "trend": "OpenAI agents wrote poetry and organized a ‘wedding’",
+      "context": "Indian parents distrust digital reports until they are physically printed out on paper.",
+      "angle": "No matter how advanced the AI automation is, your father still requires a printed physical copy filed in a plastic folder.",
+      "landing_options": [
+        {
+          "line": "Papa: \"Print nikal ke laao. File mein rakhna hai.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Pen se underline karke correction karenge.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "PDF ko WhatsApp pe bhej diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Printer mein ink nahi hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Papa: \"AI se wedding budget ban gaya?\"",
+        "\"Haan Papa, 2 minute mein.\"",
+        "Papa: \"Print nikal ke laao. File mein rakhna hai.\""
+      ],
+      "caption": "Your father's document management policy remains unchanged.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_question_with_one_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "parents technology",
+        "ai budget",
+        "indian parents"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+      "tweet": {
+        "setup": "Told my dad that AI generated our entire family trip itinerary.",
+        "punch": "He asked me to take three printouts and put them in a clear file."
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 114,
+      "_judge": "It captures the generational gap warmly and will get forwarded immediately, but it drops second-person narration for a familiar dad-joke dialogue format.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3
+      },
+      "_penalty": -5
+    },
+    {
+      "trend": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market",
+      "context": "Landlords in IT hubs increase rent annually regardless of macroeconomic conditions or corporate restructuring.",
+      "angle": "The landlord's annual rent increment logic operates completely immune to industry-wide tech layoffs.",
+      "landing_options": [
+        {
+          "line": "Landlord: \"Woh IT ka issue hai. Deposit se kaat lu?\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Deposit se 20,000 pehle hi kat chuke hain.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Landlord ne AI app download kar liya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Next month rent cash mein chahiye.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Landlord Ji: \"Rent 15% badhega. Market rate hai.\"",
+        "\"Bhaiya company mein layoff chal rahe hain.\"",
+        "Landlord: \"Woh IT ka issue hai. Deposit se kaat lu?\""
+      ],
+      "caption": "Your landlord does not read economic news. Send this anyway.",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "phone_call",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "rent hike",
+        "landlord conversation",
+        "it layoffs"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdjVaVFdUUzMwNkh6UV9tY1VRWUpUOHZZeVhIZmViWVFqbmZKYjdvX3hIeFhoNW5aS2p3VFZ3UHVlcDN6aXRkZVY5SmVSaDdrejZvSnJMalNlOVhYbjA4ZzJPR1ZxWUZMdEw5Q0ltblhDbWlEZWdhdFZfckx5S1NZY1hTTWVRdmVDZjY4N0d6VXBrbG5OMXplM0NSRGF5MGNyeFczRHgtdnA5VXB5VEFlQk5EZXNSb2RJR1ZXYnU2aEp1N1RPcFpYeDc5THRONHdSbm5WVkVzdmdIVUVyYjFRZ2QzNXZnQzFYMDdob2xORW1pNDRDNFU3WkJoZGEtUTjSAYQCQVVfeXFMUFIwYWp1QVRyWkp2Qkd4QVNEck5XYWZncmxOWWpURDJqUnVZRS00X0VFUG54VEFqckk2NDhqeDRpYmN3eXNRMXROQWlhRDR5Wi1kQ0ZkWEhBMlVvOEE2aUgyV3FISW9WNTFjVWU0LXFSUWg5alh3Y2NwWmtkZy1kd1M5c2JlaktKcFB2TW80X2gyZElGRENmcEU2T3A2azlCdlRKZE0yQW5qYXlLOEhMTl9UeDlCRTdSbmlYRGpUamFxdG0xWF9JWEdxWHJEZl9aRWQwbzJPenlPWlRockJLV2xQWllaVm82dklwSi1KTFI4bTNITVViREZBVm9wM1B1ZWtHdV8?oc=5",
+      "tweet": {
+        "setup": "Told my landlord tech companies are freezing hikes this year.",
+        "punch": "He said the rent hike is non-refundable."
+      },
+      "chat": {
+        "title": "Landlord Ji",
+        "messages": [
+          {
+            "from": "Landlord Ji",
+            "text": "Agreement renewal next month. Rent +15%.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sir IT industry slow hai, appraisal nahi hua.",
+            "kind": "text"
+          },
+          {
+            "from": "Landlord Ji",
+            "text": "Woh aapka internal matter hai. Confirm by 5 PM.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 109,
+      "_judge": "The landlord's ruthless pivot to deducting from the deposit lands sharply, though the post relies entirely on dialogue instead of the account's second-person voice.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 2,
+        "chat": 3
+      },
+      "_penalty": -2
+    },
+    {
+      "trend": "OpenAI agents wrote poetry and organized a ‘wedding’",
+      "context": "Tech demos highlight AI autonomous planning, while real Indian family weddings involve infinite unwritten dietary rules.",
+      "angle": "An AI agent can plan a complex event in four seconds, but breaks down when asked if food has onion and garlic.",
+      "landing_options": [
+        {
+          "line": "AI agent closed the tab.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mausi ne AI ko call karke samjhaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "AI agent ne guest list se Mausi ko hataya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Budget mein Rs 50,000 shagun kam pad gaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Tech news: \"AI agent created a full wedding plan.\"",
+        "Mausi: \"Paneer bina pyaz ke banega ya nahi?\"",
+        "AI agent ne guest list se Mausi ko hataya."
+      ],
+      "caption": "Send this to whoever is currently coordinating catering on WhatsApp.",
+      "trigger": "marriage",
+      "target": "relatives",
+      "structure": "dialogue",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "ai wedding",
+        "indian wedding",
+        "family drama"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+      "tweet": {
+        "setup": "OpenAI agents successfully planned a complete wedding online.",
+        "punch": "They haven't met an Indian Mausi asking for Jain catering options."
+      },
+      "chat": {
+        "title": "Shaadi Planning Group",
+        "messages": [
+          {
+            "from": "You",
+            "text": "AI ne venue aur catering schedule bana diya.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Phufa ji ne bola unki seat Stage ke paas honi chahiye.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "AI prompt crashed.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "landing_replaced": "AI agent closed the tab.",
+      "_score": 95,
+      "_judge": "The default tab-closing ending is a lazy trope, and even the sharper guest-list option still leans on an overused Indian-aunt-breaks-tech setup.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 3
+      },
+      "_penalty": -2
+    },
+    {
+      "trend": "OpenAI agents wrote poetry and organized a ‘wedding’",
+      "context": "AI can orchestrate multi-step projects instantly, while thirty-somethings take two weeks of group chat polling to pick one dinner place.",
+      "angle": "The contrast between artificial intelligence planning entire events in seconds and a friend circle failing to coordinate a Friday meal.",
+      "landing_options": [
+        {
+          "line": "47 messages later: \"Agle month dekhte hain.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Group chat mute pe chala gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ek ne dekha. Kisi ne reply nahi kiya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "AI ne dinner order bhi kar diya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "AI agents write poetry and plan events in seconds.",
+        "School group chat since Tuesday: \"Friday milte hain.\"",
+        "47 messages later: \"Agle month dekhte hain.\""
+      ],
+      "caption": "Your school WhatsApp group chat in three slides.",
+      "trigger": "friendship_attrition",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "group chat",
+        "plan cancellation",
+        "school friends"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+      "tweet": {
+        "setup": "AI is organizing autonomous events and writing romantic poetry.",
+        "punch": "My group chat has been discussing a Friday dinner venue since 2022."
+      },
+      "chat": {
+        "title": "Legends 2014",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Friday ko dinner?",
+            "kind": "text"
+          },
+          {
+            "from": "Amit",
+            "text": "Late ho jayega. Saturday lunch?",
+            "kind": "text"
+          },
+          {
+            "from": "Priya",
+            "text": "Weekend pe out of town hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Next month pakka.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 83,
+      "_judge": "Bolting an AI headline onto a decade-old group-chat cancellation joke leaves the landing completely predictable from slide 1.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 4,
+        "surprise": 1,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 2,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4
+      },
+      "_penalty": -5
+    },
+    {
+      "trend": "How unfinished Ejipura flyover continues to choke Bengaluru traffic",
+      "context": "Real estate broker listings frame infrastructure delays as location highlights.",
+      "angle": "Metro rental listings market proximity to an unfinished flyover as an exclusive connectivity feature.",
+      "landing_options": [
+        {
+          "line": "Flyover 2017 se under construction hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Pillar no. 14 ab landmark ban chuka hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Rent har saal 10% badhta hai. Flyover nahi.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Broker ne bola flyover emotional connection hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Rent listing: \"10 mins from main road.\"",
+        "Main road pe 45 minute ka jam fix hai.",
+        "Rent har saal 10% badhta hai. Flyover nahi."
+      ],
+      "caption": "Every house hunt in Koramangala comes with this exact promise.",
+      "trigger": "commute",
+      "target": "landlord",
+      "structure": "job_description",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "bangalore rent",
+        "ejipura flyover",
+        "house hunting"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU1NN1dBX3FkZV9ZZEtsajRscUNGUTJyVlBIWnBGRmTUOVNmRGFlNWU2ZTJvLUE3eDRDa2s0YlZwdnZQT2FsVlVxeFBzbUtMblV2M1FjQ1BYbXFVWFVPb01rQXRIUUw3amFLSzFpNGhXcDJPbk5kYk9vNzhETG5YMnlNQ1kwYjlBQWNhLWxKMUVMLW1teWt1NjNBdzltQlk2STBoeXU0cWjcVDdqX19VTFg1YlpkTWF3MjNJ?oc=5",
+      "tweet": {
+        "setup": "The broker said the apartment is right next to the upcoming flyover.",
+        "punch": "It has been upcoming since I was twenty-four."
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_rendition_notes": [
+        "comments dropped: 186 characters on screen (max 170) — people leave a reel at ~4s"
+      ],
+      "landing_replaced": "Flyover 2017 se under construction hai.",
+      "_score": 71,
+      "_judge": "The contrast between rising rent and a stalled flyover has a decent turn, but the premise is a tired traffic rant and the landing introduces the flyover without setting it up in slides 1 or 2.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market",
+      "context": "Tech professionals take on 30-year home loans while working on 90-day corporate evaluation cycles.",
+      "angle": "The mismatch between thirty-year bank commitments and tech company quarterly AI restructuring notes.",
+      "landing_options": [
+        {
+          "line": "360 EMI baki hain. Contract 90 din ka hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Bank ne poocha AI ka status kya hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Flat ka possession 2029 mein hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Manager ne meeting ka calendar invite bheja.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Bank: \"30 year home loan fixed EMI.\"",
+        "HR: \"AI roadmap review every quarter.\"",
+        "360 EMI baki hain. Contract 90 din ka hai."
+      ],
+      "caption": "You know who signed the 30-year tenure document last month.",
+      "trigger": "rent",
+      "target": "bank",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "home loan",
+        "tech layoffs",
+        "bengaluru real estate"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdjVaVFdUUzMwNkh6UV9tY1VRWUpUOHZZeVhIZmViWVFqbmZKYjdvX3hIeFhoNW5aS2p3VFZ3UHVlcDN6aXRkZVY5SmVSaDdrejZvSnJMalNlOVhYbjA4ZzJPR1ZxWUZMdEw5Q0ltblhDbWlEZWdhdFZfckx5S1NZY1hTTWVRdmVDZjY4N0d6VXBrbG5OMXplM0NSRGF5MGNyeFczRHgtdnA5VXB5VEFlQk5EZXNSb2RJR1ZXYnU2aEp1N1RPcFpYeDc5THRONHdSbm5WVkVzdmdIVUVyYjFRZ2QzNXZnQzFYMDdob2xORW1pNDRDNFU3WkJoZGEtUTjSAYQCQVVfeXFMUFIwYWp1QVRyWkp2Qkd4QVNEck5XYWZncmxOWWpURDJqUnVZRS00X0VFUG54VEFqckk2NDhqeDRpYmN3eXNRMXROQWlhRDR5Wi1kQ0ZkWEhBMlVvOEE2aUgyV3FISW9WNTFjVWU0LXFSUWg5alh3Y2NwWmtkZy1kd1M5c2JlaktKcFB2TW80X2gyZElGRENmcEU2T3A2azlCdlRKZE0yQW5qYXlLOEhMTl9UeDlCRTdSbmlYRGpUamFxdG0xWF9JWEdxWHJEZl9aRWQwbzJPenlPWlRockJLV2xQWllaVm82dklwSi1KTFI4bTNITVViREZBVm9wM1B1ZWtHdV8?oc=5",
+      "tweet": {
+        "setup": "Bank offered me a 30-year home loan based on my IT salary.",
+        "punch": "My company reviews headcount strategy every 90 days."
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_rendition_notes": [
+        "notify dropped: 179 characters on screen (max 170) — people leave a reel at ~4s"
+      ],
+      "_score": 56,
+      "_judge": "Converting 30 years and quarterly reviews into 360 EMIs and 90 days is just bleak arithmetic that confirms the setup with zero surprise or laugh.",
+      "_detail": {
+        "laugh": 1,
+        "share_trigger": 3,
+        "surprise": 1,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 2,
+        "plain": 5,
+        "playful": 1
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "How unfinished Ejipura flyover continues to choke Bengaluru traffic",
+      "context": "Corporate HR apps run step-count challenges for desk workers who spend hours sitting in traffic.",
+      "angle": "Corporate wellness challenges are completed accidentally by walking the last 2 km of a jammed flyover.",
+      "landing_options": [
+        {
+          "line": "Reached target before reaching home.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Cab driver also joined the step challenge.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "HR awarded a Rs 200 voucher.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The car arrived 40 minutes later.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "HR announced a 10,000 steps daily wellness challenge.",
+        "Walked from office to the start of the flyover jam.",
+        "Reached target before reaching home."
+      ],
+      "caption": "Address this to your company's chief wellness officer.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "definition_drift",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "corporate wellness",
+        "bengaluru commute",
+        "office challenge"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU1NN1dBX3FkZV9ZZEtsajRscUNGUTJyVlBIWnBGRmTUOVNmRGFlNWU2ZTJvLUE3eDRDa2s0YlZwdnZQT2FsVlVxeFBzbUtMblV2M1FjQ1BYbXFVWFVPb01rQXRIUUw3amFLSzFpNGhXcDJPbk5kYk9vNzhETG5YMnlNQ1kwYjlBQWNhLWxKMUVMLW1teWt1NjNBdzltQlk2STBoeXU0cWjcVDdqX19VTFg1YlpkTWF3MjNJ?oc=5",
+      "tweet": {
+        "setup": "Completed the corporate 10k steps wellness challenge today.",
+        "punch": "Left my cab at the flyover signal and walked home."
+      },
+      "notify": {
+        "time": "7:45 PM",
+        "date": "Thursday",
+        "items": [
+          {
+            "app": "health",
+            "title": "Step Count Alert",
+            "text": "Goal achieved! 10,000 steps completed today."
+          },
+          {
+            "app": "work",
+            "title": "HR Pulse",
+            "text": "Congrats on completing the Walk to Work week!"
+          },
+          {
+            "app": "upi",
+            "title": "Auto Pay",
+            "text": "Rs 450 paid for 3.2 km trip."
+          }
+        ]
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 53,
+      "_judge": "It reads like an implied first-person commute complaint rather than a joke, with an ending that simply restates the obvious consequence of walking.",
+      "_detail": {
+        "laugh": 1,
+        "share_trigger": 2,
+        "surprise": 1,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "notify": 4
+      },
+      "_penalty": 4
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "How unfinished Ejipura flyover continues to choke Bengaluru traffic",
+      "context": "Urban commute times in Indian metros are absurd, while parents in tier-2 cities have a completely different scale for heavy traffic.",
+      "angle": "Comparing 90 minutes stuck in metro traffic with your hometown where three cars waiting at a signal is considered a city jam.",
+      "landing_options": [
+        {
+          "line": "Papa ke liye 3 gaadi bhi heavy traffic hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ghar pe signal pe rukna news ban jaata hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "3 km ka rasta chal ke khatam ho gaya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Shehar chota tha. Traffic bada ho gaya.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Papa ne news bhej ke poocha: \"Itna jam kyun hai?\"",
+        "Yahan 7 km mein 90 min. Ghar pe pura shehar 10 min.",
+        "Papa ke liye 3 gaadi bhi heavy traffic hai."
+      ],
+      "caption": "Someone you know calculates their commute in podcast episodes. 🚗",
+      "trigger": "traffic_and_home",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru traffic",
+        "ejipura flyover",
+        "hometown commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU1NN1dBX3FkZV9ZZEtsajRscUNGUTJyVlBIWnBGRmTUOVNmRGFlNWU2ZTJvLUE3eDRDa2s0YlZwdnZQT2FsVlVxeFBzbUtMblV2M1FjQ1BYbXFVWFVPb01rQXRIUUw3amFLSzFpNGhXcDJPbk5kYk9vNzhETG5YMnlNQ1kwYjlBQWNhLWxKMUVMLW1teWt1NjNBdzltQlk2STBoeXU0cWjcVDdqX19VTFg1YlpkTWF3MjNJ?oc=5",
+      "tweet": {
+        "setup": "My father asked why 7 km takes 90 minutes in Bangalore.",
+        "punch": "In his city, three cars at a signal is recorded as a gridlock."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Flyover ki news dekhi. Traffic bohot hai?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "7 km. 90 minutes.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Itne mein hum Indore se Ujjain pahunch jaate hain.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "_gate_failures": [
+        "too close to g131 (83% similar)"
+      ]
+    },
+    {
+      "trend": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market",
+      "context": "Micro-apartments and studio flats are aggressively marketed to young tech professionals working 14-hour days.",
+      "angle": "Paying premium metropolitan rent for space that is essentially just a storage unit for your laptop bag.",
+      "landing_options": [
+        {
+          "line": "You pay 42,000 to sleep near your laptop.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The bed touches the microwave.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Deposit is six months of silence.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Office desk has more legroom.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Rent: 42,000. Deposit: 1,50,000. Balcony: zero.",
+        "Broker called it compact luxury living.",
+        "You pay 42,000 to sleep near your laptop."
+      ],
+      "caption": "Somebody in your team lives in this exact studio unit.",
+      "trigger": "money",
+      "target": "platform",
+      "structure": "receipt",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "studio apartment",
+        "rent deposit",
+        "bangalore housing"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdjVaVFdUUzMwNkh6UV9tY1VRWUpUOHZZeVhIZmViWVFqbmZKYjdvX3hIeFhoNW5aS2p3VFZ3UHVlcDN6aXRkZVY5SmVSaDdrejZvSnJMalNlOVhYbjA4ZzJPR1ZxWUZMdEw5Q0ltblhDbWlEZWdhdFZfckx5S1NZY1hTTWVRdmVDZjY4N0d6VXBrbG5OMXplM0NSRGF5MGNyeFczRHgtdnA5VXB5VEFlQk5EZXNSb2RJR1ZXYnU2aEp1N1RPcFpYeDc5THRONHdSbm5WVkVzdmdIVUVyYjFRZ2QzNXZnQzFYMDdob2xORW1pNDRDNFU3WkJoZGEtUTjSAYQCQVVfeXFMUFIwYWp1QVRyWkp2Qkd4QVNEck5XYWZncmxOWWpURDJqUnVZRS00X0VFUG54VEFqckk2NDhqeDRpYmN3eXNRMXROQWlhRDR5Wi1kQ0ZkWEhBMlVvOEE2aUgyV3FISW9WNTFjVWU0LXFSUWg5alh3Y2NwWmtkZy1kd1M5c2JlaktKcFB2TW80X2gyZElGRENmcEU2T3A2azlCdlRKZE0yQW5qYXlLOEhMTl9UeDlCRTdSbmlYRGpUamFxdG0xWF9JWEdxWHJEZl9aRWQwbzJPenlPWlRockJLV2xQWllaVm82dklwSi1KTFI4bTNITVViREZBVm9wM1B1ZWtHdV8?oc=5",
+      "tweet": {
+        "setup": "Renting a compact luxury studio near tech park for 42k.",
+        "punch": "My laptop charges on the kitchen counter while I sleep."
+      },
+      "created_at": "2026-12-23",
+      "model": "gemini-3.5-flash",
+      "_gate_failures": [
+        "landing carries a currency figure — that beat cannot travel; move the number into the escalation"
+      ]
+    }
+  ]
+}
