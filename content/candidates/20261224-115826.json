@@ -1,0 +1,1359 @@
+{
+  "generated_at": "20261224-115826",
+  "model": "gemini-3.5-flash",
+  "accepted": [
+    {
+      "trend": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
+      "context": "Family financial commentary at weddings.",
+      "angle": "Uncles pitching beer IPOs as stable long-term investments while scolding you for drinking beer.",
+      "landing_options": [
+        {
+          "line": "Uncle: Stock le lo. Tum mat peena.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "SIP in beer company is not wellness.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Uncle ka tip: Dividend high hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Shaadi mein tips. Home pe lectures.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Uncle at wedding: \"Beer company ka IPO aa raha hai, solid buy hai.\"",
+        "Me: \"Uncle aap toh bolte the daaru kharab hai?\"",
+        "Uncle: Stock le lo. Tum mat peena."
+      ],
+      "caption": "Tag the uncle who gives stock tips on consumer goods he disapproves of. 📈",
+      "trigger": "stock_market",
+      "target": "society uncle",
+      "structure": "dialogue",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock tips",
+        "wedding uncles",
+        "ipo investment"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjN0aXpQdURuX0I0cHdTbkh5cjNxN3Vzc0lsVnRSTXJWZ0c5dnhaMUVhMHpIYl8wb2hULWliMnFPWTIxTmNYaUl5NDlxcVNvaXhxUGJ4T2gtXzBObTJ3TkhGVlJpQW90Z1hsS2ZjRHRuaVVKYXpUVDRlLXlqS1gxWFBfcVl0cE9lWVZYUk5Td29FWXZZYmtWUWZ1a2UwVXdJRWtKNEx2bTdvMk54UTNjM29rUkVfOFdiMHcyQkxkMXh1X0xERk15NHRubEJnSVFTNlhRatIB2gFBVV95cUxPaUpHbURqY3FQN0J3c3p3RkZIMHh6c3EyamJjZ0FGYmVaN041MWNIOGYwd3d0SEt3X1Fvc1F0a1JFSmF5RF9XS2hOUzVaTUNOeXpycncyU0dlanFRSGhYSnRZTDFKcUxuc2dIbE13Z2VpQWxvUnBEMnhqRVUwYVNfaVNLSjh6dWVNSzhnNXhnODdQQmM5UlVOZ2tHUm5YeWZsVXRKZjJ5QWtLV1pUNTN3cjFSX1RzOE5qQTJ1ZDNKNU1tS0xOVWFzNTVVcTRxLWY5dTNoWEo5ZDc0Zw?oc=5",
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_rendition_notes": [
+        "tweet dropped: punch 92 chars (max 90)"
+      ],
+      "_score": 112,
+      "_judge": "Perfect deadpan family dialogue landing on a noun without explaining the hypocrisy.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 5
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "High-flying tech hits potholes in India’s Silicon Valley",
+      "context": "Going back home to parents where traffic scale is completely different.",
+      "angle": "Parents at home view a 15-minute commute as heavy traffic, while tech workers view 90 minutes as smooth.",
+      "landing_options": [
+        {
+          "line": "Papa ke liye 3 gaadi bhi jam hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ghar pe pura shehar 10 minute door hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Shehar badla, traffic ki definition nahi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa ne auto cancel kar diya.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Papa called from home: \"Bohot traffic hai aaj.\"",
+        "Crossings crossed: 1. Cars waiting: 4.",
+        "Papa ke liye 3 gaadi bhi jam hai."
+      ],
+      "caption": "Send this to anyone whose father thinks waiting for two traffic lights is a civic failure. 🚦",
+      "trigger": "home",
+      "target": "parents",
+      "structure": "whatsapp_forward",
+      "move": "flat_restatement",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "home traffic",
+        "small town life",
+        "city commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc0d2a2oyWHNjVjVCWkVBVVN1ekxCamxwbDFHU3BvNXNZQWRvUWRTdmFHVm5makswd29iNm9PWUFjWllJRnU1VGJEYTZxWjNQcWpPdDZrME5MY3BMQm0tZjJBaTROUy1jd2pFVHl2dmhUVjNBUXhDamZwR2Faa2twbUdVRQ?oc=5",
+      "tweet": {
+        "setup": "Called Papa while stuck at Outer Ring Road for 80 minutes.",
+        "punch": "He told me traffic in our hometown is terrible because 5 scooters blocked the square."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 107,
+      "_judge": "Accurate character comedy about Indian parents with a strong, highly shareable setup.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Mumbai is India’s least affordable housing market, while Ahmedabad is the most affordable",
+      "context": "Extremely high rent and deposit demands in metro cities.",
+      "angle": "Paying 60% of monthly income as rent for a 1BHK in Mumbai where balcony means standing near a window.",
+      "landing_options": [
+        {
+          "line": "Balcony: one window with a grill.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Deposit 2 lakh. Room size 100 sq ft.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Rent paid. Sun light extra.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Landlord called it cozy.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Mumbai 1BHK Rent breakdown:",
+        "Rent: Rs 45,000. Deposit: Rs 2,00,000.",
+        "Balcony: one window with a grill."
+      ],
+      "caption": "Send this to anyone paying half their salary for a matchbox in Bandra or Lower Parel. 🏠",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "mumbai rent",
+        "affordable housing",
+        "brokerage deposit"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTdaWktjWUNMQ2ctOTZocVhFQ0c0X2RGZ241Wm9JbWRlR1RpYWhlSzJmVUtIbGdrMmRRUlFpTFVGbGh1bURfT3dyeEQyODd6am5Pd3N5cDVfenE5dXRkVjctdzJkVnZ3NnVuOGV3dC1CU0JyanJqbVhxbWVFVmtPNzBodUpzakZVM0d3LVo3eUFLSjRIcEFYN3VUZ3J2akpxSklZS2E5TG05SGhtQVUybHlTRFU0a0NRdDlEVQ?oc=5",
+      "tweet": {
+        "setup": "Mumbai housing affordability report released today.",
+        "punch": "Rent is 60% of CTC and balcony is defined as opening a sliding glass pane."
+      },
+      "chat": {
+        "title": "Bandra Flat Hunt",
+        "messages": [
+          {
+            "from": "Broker",
+            "text": "Sir 1BHK available in prime location.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Rent and deposit?",
+            "kind": "text"
+          },
+          {
+            "from": "Broker",
+            "text": "Rent 55k, deposit 3 lakh. Ventilation natural.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Windows hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Broker",
+            "text": "Window ke liye premium model hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 104,
+      "_judge": "Sharp urban housing satire that nails the absurdity of city rent specs.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
+      "context": "Alcohol IPO launch buzz among young urban retail investors.",
+      "angle": "30-year-olds buying alcohol IPO shares to hedge the money they spend on beer over weekends.",
+      "landing_options": [
+        {
+          "line": "Portfolio red hai, bar tab green hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Beer bill: Rs 3,000. IPO allotment: 0 shares.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Hedge funding your own weekend.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Company earnings from your group chat.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Alcohol company IPO pitch deck:",
+        "Main revenue driver: Friday night group chat in Indiranagar.",
+        "Portfolio red hai, bar tab green hai."
+      ],
+      "caption": "Tag the friend who claims buying liquor stocks is financial planning because your weekend bills fund the revenue. 🍺",
+      "trigger": "stock_market",
+      "target": "marketing",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "liquor ipo",
+        "stock market tips",
+        "weekend spending"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjN0aXpQdURuX0I0cHdTbkh5cjNxN3Vzc0lsVnRSTXJWZ0c5dnhaMUVhMHpIYl8wb2hULWliMnFPWTIxTmNYaUl5NDlxcVNvaXhxUGJ4T2gtXzBObTJ3TkhGVlJpQW90Z1hsS2ZjRHRuaVVKYXpUVDRlLXlqS1gxWFBfcVl0cE9lWVZYUk5Td29FWXZZYmtWUWZ1a2UwVXdJRWtKNEx2bTdvMk54UTNjM29rUkVfOFdiMHcyQkxkMXh1X0xERk15NHRubEJnSVFTNlhRatIB2gFBVV95cUxPaUpHbURqY3FQN0J3c3p3RkZIMHh6c3EyamJjZ0FGYmVaN041MWNIOGYwd3d0SEt3X1Fvc1F0a1JFSmF5RF9XS2hOUzVaTUNOeXpycncyU0dlanFRSGhYSnRZTDFKcUxuc2dIbE13Z2VpQWxvUnBEMnhqRVUwYVNfaVNLSjh6dWVNSzhnNXhnODdQQmM5UlVOZ2tHUm5YeWZsVXRKZjJ5QWtLV1pUNTN3cjFSX1RzOE5qQTJ1ZDNKNU1tS0xOVWFzNTVVcTRxLWY5dTNoWEo5ZDc0Zw?oc=5",
+      "tweet": {
+        "setup": "Applied for alcohol company IPO to hedge my weekend expenses.",
+        "punch": "Didn't get allotment, but funded 0.001% of their Q3 revenue at the pub."
+      },
+      "chat": {
+        "title": "Weekend Plans & Stocks",
+        "messages": [
+          {
+            "from": "Friend",
+            "text": "Bro liquor company ka IPO aa raha hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Apply karein?",
+            "kind": "text"
+          },
+          {
+            "from": "Friend",
+            "text": "Hamare Friday bills se profit chal raha hai unka.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Toh discount milna chahiye.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 99,
+      "_judge": "Great satire on retail investor behavior contrasting personal vices against portfolios.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
+      "context": "Market euphoria on alcohol stocks vs physical recovery at 30.",
+      "angle": "Investing in alcohol stocks at 30 while your body takes three business days to recover from two light beers.",
+      "landing_options": [
+        {
+          "line": "Stock margin up. Acidity level also up.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "2 beer ke baad 3 din recovery.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Eno packet: Rs 10. Stock price: Rs 450.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Body is an invoice for weekend plans.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Alcohol stock analysis at 30:",
+        "Buying 10 shares: Easy decision.\nDrinking 2 beers: 3 days recovery time.",
+        "Stock margin up. Acidity level also up."
+      ],
+      "caption": "Send this to the person whose portfolio has liquor stocks but whose kitchen shelf has antacids. 💊",
+      "trigger": "health",
+      "target": "self",
+      "structure": "definition_drift",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "alcohol ipo",
+        "hangover recovery",
+        "stock investment"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjN0aXpQdURuX0I0cHdTbkh5cjNxN3Vzc0lsVnRSTXJWZ0c5dnhaMUVhMHpIYl8wb2hULWliMnFPWTIxTmNYaUl5NDlxcVNvaXhxUGJ4T2gtXzBObTJ3TkhGVlJpQW90Z1hsS2ZjRHRuaVVKYXpUVDRlLXlqS1gxWFBfcVl0cE9lWVZYUk5Td29FWXZZYmtWUWZ1a2UwVXdJRWtKNEx2bTdvMk54UTNjM29rUkVfOFdiMHcyQkxkMXh1X0xERk15NHRubEJnSVFTNlhRatIB2gFBVV95cUxPaUpHbURqY3FQN0J3c3p3RkZIMHh6c3EyamJjZ0FGYmVaN041MWNIOGYwd3d0SEt3X1Fvc1F0a1JFSmF5RF9XS2hOUzVaTUNOeXpycncyU0dlanFRSGhYSnRZTDFKcUxuc2dIbE13Z2VpQWxvUnBEMnhqRVUwYVNfaVNLSjh6dWVNSzhnNXhnODdQQmM5UlVOZ2tHUm5YeWZsVXRKZjJ5QWtLV1pUNTN3cjFSX1RzOE5qQTJ1ZDNKNU1tS0xOVWFzNTVVcTRxLWY5dTNoWEo5ZDc0Zw?oc=5",
+      "tweet": {
+        "setup": "Analyzing liquor IPO prospectuses at 32.",
+        "punch": "The stock financials look strong, but my hangover recovery time is currently 72 hours."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 88,
+      "_judge": "Solid 30-something hangover observation, though the acidity angle is familiar territory.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "India's IT workforce is getting older as fresher hiring loses ground to AI-era demand",
+      "context": "Family perceptions of mid-career tech jobs.",
+      "angle": "Bua still thinks IT job means sitting in AC and going to US, while you are prompting AI at 11 PM.",
+      "landing_options": [
+        {
+          "line": "US onsite 2018 mein band ho gaya.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Bua ko lagta hai computer pe baithna aaram hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "AI ne ticket resolve kar diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Sarkari form ka link bhej diya.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Bua at family function: \"IT mein toh mast life hai.\"",
+        "You: 11 years experience, reviewing 40 AI tickets a day.",
+        "US onsite 2018 mein band ho gaya."
+      ],
+      "caption": "Whose relative still asks when the company is sending them to America? ✈️",
+      "trigger": "parents",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "it sector jobs",
+        "family expectations",
+        "corporate life"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb2JPUzE3eUNrS0tYMU9EWUN1dmloN3p4aE1zVkhhVWJ3Y3VtdFJNMmVSSXVwSWJUbzAwRVkxODRfYlFubmhVdGxtNEdhWjNTd3dFTFJtbHV6aWZVUW9URmVTTGlobHcza1RjTk9SbnI5VFBGa3dPOGNHS1dmZjJvYnRhSzhmWFdlcTdYcEp3MUp4MHpqbkR1V1dzaWk0MWRiVDNlaHZfWV9ad04tYTc4RlBtMVFzSWZzMzlieTgzR2ZYQ2hsdC0xRmZnMTJpcW5EMWs4enROTGM5c3ExeVdEazVITnI4am0wNHJBNTZR0gHzAUFVX3lxTFBDTDdvZllIclRaNldSYXlnQl92X1hhYlhuYTZjSzJoVVFsLXNrZUtBVktELU1aZ0hXTnhCeERhRG1zOGVoY2xvaXV0RDcxX3JaWHhJWkE5bExsVWxKaExxN0pJTUVVOGJPMjdPS3NZZXMwclpkS0JHNlkyZlFDaS1lVHdzNDdoMHgtWW96S2d0MGs0dUJhVEctVGtXbFZMbExJRklQakU0N05nSUZVc2hwX2stUk1HZ3NRVDVuXzVJUDdGeFdiU1oxRjRTNmNSZFl1TlVaQ2wzY1k3S2JCOXpJYUk1djJLYllwVk9sUEZjVWtNaw?oc=5",
+      "tweet": {
+        "setup": "Relative asked me when my IT company is sending me to US on project.",
+        "punch": "I explained my current project is prompting an AI bot from my living room in Pune."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 84,
+      "_judge": "Relatable family conversation dynamic, though the landing beat drops the momentum.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Mumbai is India’s least affordable housing market, while Ahmedabad is the most affordable",
+      "context": "City comparison articles vs office location mandates.",
+      "angle": "Moving to an affordable city is recommended by financial advisers until you realize your job is only in the expensive city.",
+      "landing_options": [
+        {
+          "line": "Remote work policy cancelled last month.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ahmedabad mein ghar sasta hai. Office Mumbai mein hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "CTC Mumbai walla chahiye, rent Ahmedabad walla.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Fintech post ne relocation bol diya.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Finance post: \"Move to Ahmedabad to buy cheap flat.\"",
+        "Your company: 5 days in office compulsory in BKC.",
+        "Remote work policy cancelled last month."
+      ],
+      "caption": "Send this to the LinkedIn finance influencer who tells people to move cities without asking HR. 💼",
+      "trigger": "money",
+      "target": "LinkedIn",
+      "structure": "juxtaposition",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "city rent",
+        "housing affordability",
+        "office relocation"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTdaWktjWUNMQ2ctOTZocVhFQ0c0X2RGZ241Wm9JbWRlR1RpYWhlSzJmVUtIbGdrMmRRUlFpTFVGbGh1bURfT3dyeEQyODd6am5Pd3N5cDVfenE5dXRkVjctdzJkVnZ3NnVuOGV3dC1CU0JyanJqbVhxbWVFVmtPNzBodUpzakZVM0d3LVo3eUFLSjRIcEFYN3VUZ3J2akpxSklZS2E5TG05SGhtQVUybHlTRFU0a0NRdDlEVQ?oc=5",
+      "tweet": {
+        "setup": "Financial influencers say buy a house in cheaper cities.",
+        "punch": "My manager said be at the desk in Lower Parel by 9 AM tomorrow."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 83,
+      "_judge": "Good collision of finfluencer advice and corporate reality, but needs a punchier finish.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "High-flying tech hits potholes in India’s Silicon Valley",
+      "context": "Tech hub infrastructure struggles vs daily commute realities.",
+      "angle": "Commuting 8 kilometers in Bengaluru takes longer than flying across two states.",
+      "landing_options": [
+        {
+          "line": "Flight landed. You are still at Silk Board.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Flyover pending since 2019.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Office desk is just a resting stop.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The road owns the rest.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Bangalore to Delhi flight: 2.5 hours.",
+        "Indiranagar to Marathahalli: 2.8 hours.",
+        "Flight landed. You are still at Silk Board."
+      ],
+      "caption": "Every tech worker in East Bangalore has this exact route saved in Google Maps with zero progress. 🚗",
+      "trigger": "commute",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru traffic",
+        "silk board",
+        "tech park commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc0d2a2oyWHNjVjVCWkVBVVN1ekxCamxwbDFHU3BvNXNZQWRvUWRTdmFHVm5makswd29iNm9PWUFjWllJRnU1VGJEYTZxWjNQcWpPdDZrME5MY3BMQm0tZjJBaTROUy1jd2pFVHl2dmhUVjNBUXhDamZwR2Faa2twbUdVRQ?oc=5",
+      "tweet": {
+        "setup": "Landed in Bangalore after a quick 2 hour flight.",
+        "punch": "Spent the next 3 hours traveling 9 km to my apartment."
+      },
+      "chat": {
+        "title": "Team Standup Chat",
+        "messages": [
+          {
+            "from": "Manager",
+            "text": "Status update for today?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "3 km away from office.",
+            "kind": "text"
+          },
+          {
+            "from": "Manager",
+            "text": "Kab tak pahunchega?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Next standup tak.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 79,
+      "_judge": "Hyper-local Bangalore traffic trivia that completely fails the thumb test outside India.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 2,
+        "specificity": 5,
+        "voice": 3,
+        "travels": 1,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Flipkart doubles platform fee to Rs 10 per order, twice Amazon’s charge",
+      "context": "Corporate tech engineering fee structures to extract revenue from simple user clicks.",
+      "angle": "Tech startups built an entire economic model around charging ten rupees for automated database updates.",
+      "landing_options": [
+        {
+          "line": "You are paying for the button.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The database query costs Rs 10.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Software engineering is just fee generation.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The server clicked pay for you.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "App engineering target for Q1:",
+        "Add Rs 2 handling fee. Rename it digital surcharge.",
+        "You are paying for the button."
+      ],
+      "caption": "Send this to your friend in product management who calls price hikes user delight. 💻",
+      "trigger": "corporate",
+      "target": "platform",
+      "structure": "job_description",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "platform charges",
+        "checkout fee",
+        "app pricing"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa3lJTkZ1dWFBb0xUc1pmQWlaY2czSDQ4ZVliT0Q5Y2txSUhKZWttY0ItSkFFTURlbUZVVll5WG5zT1JZb01TQUM0V2pQRTV3STJIOWprSmhMSC1PeGJ4QmdRd2lHU2l0VHpNQ3FxN1NWS2NMejl0TVg4U3VqMWJ2VjUxRVFTSU0xNUdiVUNraGFtclRzOV9VREpfTG9ZS0wtUGZBbTdXYmxCRU5nQTUtemNSYjgyNHRzZ2ZSMjVvbHBvQUs3b3fSAcYBQVVfeXFMT2t5SU5GdXVhQW9MVHNaZkFpWmNnM0g0OGVZYk9EOWNrcUlISmVrbWNCLUpBRU1EZW1GVVZZeVhuc09SWW9NU0FDNFdqUEU1d0kySDlqa0poTEgtT3hieEJnUXdpR1NpdFR6TUNxcTdTVktjTHo5dE1YOFN1ajFidlY1MUVRU0lNMTVHYlVDa2hhbXJUczlfVURKX0xvWUtMLVBmQW03V2JsQkVOZ0E1LXpjUmI4MjR0c2dmUjI1b2xwb0FLN293?oc=5",
+      "tweet": {
+        "setup": "Tech companies explaining fee hikes is my favorite comedy.",
+        "punch": "They called adding a Rs 10 charge a digital infrastructure improvement."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 77,
+      "_judge": "Corporate tech satire that feels like a LinkedIn rant converted into cards.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 3,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "India's IT workforce is getting older as fresher hiring loses ground to AI-era demand",
+      "context": "Shift from team leadership to tool monitoring.",
+      "angle": "You survived 8 years of appraisal cycles only to compete with a tool that works 24 hours without tea breaks.",
+      "landing_options": [
+        {
+          "line": "The tool does not ask for appraisal.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Tea break: 15 mins. Server downtime: 0.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "You are senior. The bot is faster.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Company saved budget on freshers and tea.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "2018: Senior dev mentored 4 freshers.",
+        "2026: Senior dev monitors 4 AI accounts.",
+        "The tool does not ask for appraisal."
+      ],
+      "caption": "Send this to your senior colleague who remembers when teams had actual people sitting next to each other. 🖥️",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "then_now",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "corporate hiring",
+        "tech career",
+        "ai automation"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb2JPUzE3eUNrS0tYMU9EWUN1dmloN3p4aE1zVkhhVWJ3Y3VtdFJNMmVSSXVwSWJUbzAwRVkxODRfYlFubmhVdGxtNEdhWjNTd3dFTFJtbHV6aWZVUW9URmVTTGlobHcza1RjTk9SbnI5VFBGa3dPOGNHS1dmZjJvYnRhSzhmWFdlcTdYcEp3MUp4MHpqbkR1V1dzaWk0MWRiVDNlaHZfWV9ad04tYTc4RlBtMVFzSWZzMzlieTgzR2ZYQ2hsdC0xRmZnMTJpcW5EMWs4enROTGM5c3ExeVdEazVITnI4am0wNHJBNTZR0gHzAUFVX3lxTFBDTDdvZllIclRaNldSYXlnQl92X1hhYlhuYTZjSzJoVVFsLXNrZUtBVktELU1aZ0hXTnhCeERhRG1zOGVoY2xvaXV0RDcxX3JaWHhJWkE5bExsVWxKaExxN0pJTUVVOGJPMjdPS3NZZXMwclpkS0JHNlkyZlFDaS1lVHdzNDdoMHgtWW96S2d0MGs0dUJhVEctVGtXbFZMbExJRklQakU0N05nSUZVc2hwX2stUk1HZ3NRVDVuXzVJUDdGeFdiU1oxRjRTNmNSZFl1TlVaQ2wzY1k3S2JCOXpJYUk1djJLYllwVk9sUEZjVWtNaw?oc=5",
+      "tweet": {
+        "setup": "Managed 5 junior developers in 2020.",
+        "punch": "In 2026 I manage 5 AI prompts and one very tired tech lead."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 77,
+      "_judge": "Accurate modern office commentary that remains slightly too intellectual to trigger a share.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 3,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Petrol, sleep and salary among India's most unusual Zepto searches in 2026",
+      "context": "10-minute quick commerce apps becoming life support for exhausted 30-year-olds.",
+      "angle": "Searching for sleep and salary on quick commerce apps at 2am is adulting in one search bar.",
+      "landing_options": [
+        {
+          "line": "10 minute mein neend nahi aati.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Zepto delivered melatonin. Salary pending.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "App search bar is now a wishing well.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Cart total: 0 sleep.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Search at 2 AM on delivery app:",
+        "Green tea. Back pain belt. Sleep. Salary.",
+        "10 minute mein neend nahi aati."
+      ],
+      "caption": "Somebody you know has typed an existential prayer into the search bar of a grocery app. 🛒",
+      "trigger": "health",
+      "target": "self",
+      "structure": "list_collapse",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "delivery app",
+        "quick commerce",
+        "late night search"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjQtWEk2SVViQzU1ZWZYMmN1SzhNOWJCNnpmclVCa2VNaTBpc1N4cnowUlVLUlBCZ2NWbkZOTFF4VkU5ZWxRZW5iLUtwNHhhazFrRkE2UWJzLWVrQndSVW90TG1TYVgzZVNLVi12bHJFeVdMU2pYN0pTWlBocklaUmw1XzBaazZBdUZHUmNPWHRsVDdxcllaRl9PZzh4T0hDNDFmMi1Ca0U4SU9qZnpzN2RULXV0dFdLSkQwTzMwWQ?oc=5",
+      "tweet": {
+        "setup": "Checked top search terms on quick delivery apps at 2 AM.",
+        "punch": "People are trying to order 8 hours of uninterrupted sleep with instant delivery."
+      },
+      "notify": {
+        "items": [
+          {
+            "app": "food",
+            "title": "Quick Commerce App",
+            "text": "Out of stock: 8 hours sleep."
+          },
+          {
+            "app": "delivery",
+            "title": "Item delivered",
+            "text": "Pain relief spray delivered in 8 mins."
+          },
+          {
+            "app": "reminder",
+            "title": "Alarm set",
+            "text": "Alarm ringing in 3 hours 20 mins."
+          }
+        ]
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 74,
+      "_judge": "Relatable 2 AM insomnia concept, though delivery app jokes are starting to overlap.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "notify": 4
+      },
+      "_penalty": 11
+    },
+    {
+      "trend": "Flipkart doubles platform fee to Rs 10 per order, twice Amazon’s charge",
+      "context": "E-commerce fees multiplying before the item even ships.",
+      "angle": "Modern commerce is paying three separate micro-taxes before your soap leaves the warehouse.",
+      "landing_options": [
+        {
+          "line": "Cart value double. Item price same.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Packing charge extra.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Warehouse visit is cheaper.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The box costs more than the soap.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Soap price: Rs 40.",
+        "Platform fee: Rs 10. Rain fee: Rs 15. Small order fee: Rs 20.",
+        "The box costs more than the soap."
+      ],
+      "caption": "Somebody you know checks the final price breakdown four times before hitting pay. 🛒",
+      "trigger": "money",
+      "target": "platform",
+      "structure": "terms_and_conditions",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "ecommerce fees",
+        "online orders",
+        "delivery extra"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa3lJTkZ1dWFBb0xUc1pmQWlaY2czSDQ4ZVliT0Q5Y2txSUhKZWttY0ItSkFFTURlbUZVVll5WG5zT1JZb01TQUM0V2pQRTV3STJIOWprSmhMSC1PeGJ4QmdRd2lHU2l0VHpNQ3FxN1NWS2NMejl0TVg4U3VqMWJ2VjUxRVFTSU0xNUdiVUNraGFtclRzOV9VREpfTG9ZS0wtUGZBbTdXYmxCRU5nQTUtemNSYjgyNHRzZ2ZSMjVvbHBvQUs3b3fSAcYBQVVfeXFMT2t5SU5GdXVhQW9MVHNaZkFpWmNnM0g0OGVZYk9EOWNrcUlISmVrbWNCLUpBRU1EZW1GVVZZeVhuc09SWW9NU0FDNFdqUEU1d0kySDlqa0poTEgtT3hieEJnUXdpR1NpdFR6TUNxcTdTVktjTHo5dE1YOFN1ajFidlY1MUVRU0lNMTVHYlVDa2hhbXJUczlfVURKX0xvWUtMLVBmQW03V2JsQkVOZ0E1LXpjUmI4MjR0c2dmUjI1b2xwb0FLN293?oc=5",
+      "tweet": {
+        "setup": "Bought a Rs 40 soap on an app today.",
+        "punch": "Paid Rs 45 in convenience and platform fees for the soap."
+      },
+      "comments": {
+        "source": "E-Commerce Updates",
+        "post": "Platform fee increased to Rs 10 for better experience.",
+        "items": [
+          {
+            "user": "rahul_30",
+            "text": "Experience is same. Fee doubled."
+          },
+          {
+            "user": "sneha_m",
+            "text": "Next year app download fee bhi aayega."
+          },
+          {
+            "user": "amrit_k",
+            "text": "Dukan jaake lana sasta pad raha hai."
+          }
+        ]
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "landing_replaced": "Cart value double. Item price same.",
+      "_score": 72,
+      "_judge": "Another fee-stacking observation where the landing just calculates the total.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "High-flying tech hits potholes in India’s Silicon Valley",
+      "context": "Corporate tech offices advertising wellness while employees spend hours in road dust.",
+      "angle": "Offices offer indoor air purifiers and ergonomics for employees who just inhaled 2 hours of road dust.",
+      "landing_options": [
+        {
+          "line": "Your spine left the building at 5 PM.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The office air purifier cleans 8 hours. The road gets 4.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ergonomic chair at desk. Potholes on road.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Wellness perk: desk standing option.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Office perk: HEPA filtered desk air.",
+        "Commute reality: 14 km of unpaved flyover dust.",
+        "The office air purifier cleans 8 hours. The road gets 4."
+      ],
+      "caption": "HR announced a wellness week while the office bus route takes two hours each way. 🏢",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "office perks",
+        "tech park",
+        "workplace wellness"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc0d2a2oyWHNjVjVCWkVBVVN1ekxCamxwbDFHU3BvNXNZQWRvUWRTdmFHVm5makswd29iNm9PWUFjWllJRnU1VGJEYTZxWjNQcWpPdDZrME5MY3BMQm0tZjJBaTROUy1jd2pFVHl2dmhUVjNBUXhDamZwR2Faa2twbUdVRQ?oc=5",
+      "tweet": {
+        "setup": "Office has posture correction chairs and clean air filters.",
+        "punch": "My commute home compressed three vertebrae before I reached the main gate."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "landing_replaced": "Your spine left the building at 5 PM.",
+      "_score": 72,
+      "_judge": "The office perk vs commute reality contrast is valid but too predictable.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 3,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Petrol, sleep and salary among India's most unusual Zepto searches in 2026",
+      "context": "The urge to solve complex physical fatigue with quick delivery products.",
+      "angle": "Buying quick fixes for adult fatigue in 10 minutes because actual rest takes planning.",
+      "landing_options": [
+        {
+          "line": "Recovery time not included in 10 minutes.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The app delivered energy drink. Spine remains 32.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Instant delivery cannot refund 2022.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Order total: Rs 450. Energy: 0.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Quick delivery promise: 10 mins.",
+        "What you ordered: Electrolytes, eye drops, heat pad.",
+        "The app delivered energy drink. Spine remains 32."
+      ],
+      "caption": "Send this to the friend who thinks ordering electrolyte packets fixes working until 3 AM. 🔋",
+      "trigger": "health",
+      "target": "marketing",
+      "structure": "terms_and_conditions",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "instant delivery",
+        "quick commerce app",
+        "fatigue fix"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjQtWEk2SVViQzU1ZWZYMmN1SzhNOWJCNnpmclVCa2VNaTBpc1N4cnowUlVLUlBCZ2NWbkZOTFF4VkU5ZWxRZW5iLUtwNHhhazFrRkE2UWJzLWVrQndSVW90TG1TYVgzZVNLVi12bHJFeVdMU2pYN0pTWlBocklaUmw1XzBaazZBdUZHUmNPWHRsVDdxcllaRl9PZzh4T0hDNDFmMi1Ca0U4SU9qZnpzN2RULXV0dFdLSkQwTzMwWQ?oc=5",
+      "tweet": {
+        "setup": "Delivery app promised full recovery in 10 minutes.",
+        "punch": "The heat pad arrived fast, but my back is still 32 years old."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "landing_replaced": "Recovery time not included in 10 minutes.",
+      "_score": 71,
+      "_judge": "The setup shopping list is concrete, but the punchline explains the joke.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Flipkart doubles platform fee to Rs 10 per order, twice Amazon’s charge",
+      "context": "E-commerce platforms quietly add micro-fees under new names while total cart prices creep up.",
+      "angle": "Apps now charge a convenience fee for the privilege of opening the app to buy something you didn't need.",
+      "landing_options": [
+        {
+          "line": "Delivery free. App usage Rs 10.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Platform fee for opening the app coming next.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Handling fee per item click.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Checkout is now a tax collection counter.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Item cost: Rs 200. Delivery fee: free.",
+        "Platform fee: Rs 10. Convenience fee: Rs 5.",
+        "Platform fee for opening the app coming next."
+      ],
+      "caption": "Give this to the person who spent twenty minutes comparing platform fees on two apps to save four rupees. 📱",
+      "trigger": "upi",
+      "target": "app",
+      "structure": "receipt",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "platform fee",
+        "online shopping",
+        "delivery charges"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa3lJTkZ1dWFBb0xUc1pmQWlaY2czSDQ4ZVliT0Q5Y2txSUhKZWttY0ItSkFFTURlbUZVVll5WG5zT1JZb01TQUM0V2pQRTV3STJIOWprSmhMSC1PeGJ4QmdRd2lHU2l0VHpNQ3FxN1NWS2NMejl0TVg4U3VqMWJ2VjUxRVFTSU0xNUdiVUNraGFtclRzOV9VREpfTG9ZS0wtUGZBbTdXYmxCRU5nQTUtemNSYjgyNHRzZ2ZSMjVvbHBvQUs3b3fSAcYBQVVfeXFMT2t5SU5GdXVhQW9MVHNaZkFpWmNnM0g0OGVZYk9EOWNrcUlISmVrbWNCLUpBRU1EZW1GVVZZeVhuc09SWW9NU0FDNFdqUEU1d0kySDlqa0poTEgtT3hieEJnUXdpR1NpdFR6TUNxcTdTVktjTHo5dE1YOFN1ajFidlY1MUVRU0lNMTVHYlVDa2hhbXJUczlfVURKX0xvWUtMLVBmQW03V2JsQkVOZ0E1LXpjUmI4MjR0c2dmUjI1b2xwb0FLN293?oc=5",
+      "tweet": {
+        "setup": "Flipkart added another Rs 10 platform fee.",
+        "punch": "At this rate opening the app will require a cover charge."
+      },
+      "chat": {
+        "title": "Flatmate Shopping",
+        "messages": [
+          {
+            "from": "Roommate",
+            "text": "Rs 10 platform fee kaun deta hai?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Free delivery tag tha isliye.",
+            "kind": "text"
+          },
+          {
+            "from": "Roommate",
+            "text": "Delivery free hai. App kholne ka charge hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "notify": {
+        "items": [
+          {
+            "app": "delivery",
+            "title": "Order summary",
+            "text": "Item Rs 199. Delivery Rs 0."
+          },
+          {
+            "app": "upi",
+            "title": "Platform fee added",
+            "text": "Convenience charge Rs 10 added at payment."
+          },
+          {
+            "app": "bank",
+            "title": "Payment successful",
+            "text": "Rs 209 debited."
+          }
+        ]
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "landing_replaced": "Delivery free. App usage Rs 10.",
+      "_score": 66,
+      "_judge": "Reads like an itemized invoice breakdown rather than a joke with a landing.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 2,
+        "notify": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Mumbai is India’s least affordable housing market, while Ahmedabad is the most affordable",
+      "context": "Real estate math and 30-year housing loan commitments.",
+      "angle": "Real estate logic in metro cities requires 30-year commitments to buy 500 square feet of air.",
+      "landing_options": [
+        {
+          "line": "Bank owns the keys. You own the EMI.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "You bought 450 square feet of air.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Possession delayed to 2031.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "EMI runs longer than your career history.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Age 25: Flat is a place to sleep.",
+        "Age 30: Flat is a 30-year home loan for a drawing of a building.",
+        "Bank owns the keys. You own the EMI."
+      ],
+      "caption": "Give this to the friend who has been visiting property expos every Sunday for two years. 🏗️",
+      "trigger": "home",
+      "target": "bank",
+      "structure": "definition_drift",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "home loan emi",
+        "housing market",
+        "real estate india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTdaWktjWUNMQ2ctOTZocVhFQ0c0X2RGZ241Wm9JbWRlR1RpYWhlSzJmVUtIbGdrMmRRUlFpTFVGbGh1bURfT3dyeEQyODd6am5Pd3N5cDVfenE5dXRkVjctdzJkVnZ3NnVuOGV3dC1CU0JyanJqbVhxbWVFVmtPNzBodUpzakZVM0d3LVo3eUFLSjRIcEFYN3VUZ3J2akpxSklZS2E5TG05SGhtQVUybHlTRFU0a0NRdDlEVQ?oc=5",
+      "tweet": {
+        "setup": "Signed a 20-year housing loan commitment today.",
+        "punch": "I now pay Rs 80,000 a month to own a blueprint scheduled for 2029."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 65,
+      "_judge": "Leans heavily into bleak financial dread without delivering an actual laugh.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 2,
+        "plain": 3,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "India's IT workforce is getting older as fresher hiring loses ground to AI-era demand",
+      "context": "Mid-level corporate seniors navigating AI tools while paying long home loans.",
+      "angle": "Being senior in IT means managing AI tools while praying the AI doesn't learn your job before your EMI ends.",
+      "landing_options": [
+        {
+          "line": "EMI till 2045. Tech stack obsolete 2026.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "AI code likhega. Tum status meeting loge.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Fresher nahi aaya. AI ne seat le li.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Manager ne prompt engineering bol diya.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Mid-level IT job description 2026:",
+        "Review AI code. Fix AI bugs. Explain to client why AI broke.",
+        "EMI till 2045. Tech stack obsolete 2026."
+      ],
+      "caption": "Tag the senior engineer who spent ten years mastering a framework that an AI bot now generates in three seconds. 💻",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "it jobs india",
+        "mid career crisis",
+        "tech workforce"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb2JPUzE3eUNrS0tYMU9EWUN1dmloN3p4aE1zVkhhVWJ3Y3VtdFJNMmVSSXVwSWJUbzAwRVkxODRfYlFubmhVdGxtNEdhWjNTd3dFTFJtbHV6aWZVUW9URmVTTGlobHcza1RjTk9SbnI5VFBGa3dPOGNHS1dmZjJvYnRhSzhmWFdlcTdYcEp3MUp4MHpqbkR1V1dzaWk0MWRiVDNlaHZfWV9ad04tYTc4RlBtMVFzSWZzMzlieTgzR2ZYQ2hsdC0xRmZnMTJpcW5EMWs4enROTGM5c3ExeVdEazVITnI4am0wNHJBNTZR0gHzAUFVX3lxTFBDTDdvZllIclRaNldSYXlnQl92X1hhYlhuYTZjSzJoVVFsLXNrZUtBVktELU1aZ0hXTnhCeERhRG1zOGVoY2xvaXV0RDcxX3JaWHhJWkE5bExsVWxKaExxN0pJTUVVOGJPMjdPS3NZZXMwclpkS0JHNlkyZlFDaS1lVHdzNDdoMHgtWW96S2d0MGs0dUJhVEctVGtXbFZMbExJRklQakU0N05nSUZVc2hwX2stUk1HZ3NRVDVuXzVJUDdGeFdiU1oxRjRTNmNSZFl1TlVaQ2wzY1k3S2JCOXpJYUk1djJLYllwVk9sUEZjVWtNaw?oc=5",
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_rendition_notes": [
+        "tweet dropped: setup 74 chars (max 70)",
+        "comments dropped: 196 characters on screen (max 170) — people leave a reel at ~4s"
+      ],
+      "_score": 63,
+      "_judge": "Reads like a depressed tech industry status update instead of a comedy card.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 3,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Petrol, sleep and salary among India's most unusual Zepto searches in 2026",
+      "context": "Late night app searches revealing corporate burnout.",
+      "angle": "Exhausted urbanites treating grocery apps like a customer support desk for life.",
+      "landing_options": [
+        {
+          "line": "Rider arrived. Problems stay.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "App reply: Delivery executive assigned. Sleep out of stock.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Salary 1st ko aayegi. App bas grocery dega.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Cart size: 3 items. Tension: unlimited.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Search: \"Salary increase 10 mins\"",
+        "App result: Did you mean \"Maggi 2-pack\"?",
+        "Rider arrived. Problems stay."
+      ],
+      "caption": "Every group chat has someone who orders quick commerce snacks when work stress hits at midnight. 📦",
+      "trigger": "admin",
+      "target": "app",
+      "structure": "customer_support",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "late night delivery",
+        "grocery app",
+        "work stress"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjQtWEk2SVViQzU1ZWZYMmN1SzhNOWJCNnpmclVCa2VNaTBpc1N4cnowUlVLUlBCZ2NWbkZOTFF4VkU5ZWxRZW5iLUtwNHhhazFrRkE2UWJzLWVrQndSVW90TG1TYVgzZVNLVi12bHJFeVdMU2pYN0pTWlBocklaUmw1XzBaazZBdUZHUmNPWHRsVDdxcllaRl9PZzh4T0hDNDFmMi1Ca0U4SU9qZnpzN2RULXV0dFdLSkQwTzMwWQ?oc=5",
+      "tweet": {
+        "setup": "Tried searching for peace of mind on a 10-minute grocery app.",
+        "punch": "It suggested instant coffee and a packet of biscuits."
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "draft",
+      "_score": 61,
+      "_judge": "The search query premise feels artificial rather than like a real human behavior.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 3
+    }
+  ],
+  "rejected": []
+}

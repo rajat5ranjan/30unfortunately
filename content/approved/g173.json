@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
+      "context": "Alcohol IPO launch buzz among young urban retail investors.",
+      "angle": "30-year-olds buying alcohol IPO shares to hedge the money they spend on beer over weekends.",
+      "landing_options": [
+        {
+          "line": "Portfolio red hai, bar tab green hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Beer bill: Rs 3,000. IPO allotment: 0 shares.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Hedge funding your own weekend.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Company earnings from your group chat.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Alcohol company IPO pitch deck:",
+        "Main revenue driver: Friday night group chat in Indiranagar.",
+        "Portfolio red hai, bar tab green hai."
+      ],
+      "caption": "Tag the friend who claims buying liquor stocks is financial planning because your weekend bills fund the revenue. 🍺",
+      "trigger": "stock_market",
+      "target": "marketing",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "liquor ipo",
+        "stock market tips",
+        "weekend spending"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjN0aXpQdURuX0I0cHdTbkh5cjNxN3Vzc0lsVnRSTXJWZ0c5dnhaMUVhMHpIYl8wb2hULWliMnFPWTIxTmNYaUl5NDlxcVNvaXhxUGJ4T2gtXzBObTJ3TkhGVlJpQW90Z1hsS2ZjRHRuaVVKYXpUVDRlLXlqS1gxWFBfcVl0cE9lWVZYUk5Td29FWXZZYmtWUWZ1a2UwVXdJRWtKNEx2bTdvMk54UTNjM29rUkVfOFdiMHcyQkxkMXh1X0xERk15NHRubEJnSVFTNlhRatIB2gFBVV95cUxPaUpHbURqY3FQN0J3c3p3RkZIMHh6c3EyamJjZ0FGYmVaN041MWNIOGYwd3d0SEt3X1Fvc1F0a1JFSmF5RF9XS2hOUzVaTUNOeXpycncyU0dlanFRSGhYSnRZTDFKcUxuc2dIbE13Z2VpQWxvUnBEMnhqRVUwYVNfaVNLSjh6dWVNSzhnNXhnODdQQmM5UlVOZ2tHUm5YeWZsVXRKZjJ5QWtLV1pUNTN3cjFSX1RzOE5qQTJ1ZDNKNU1tS0xOVWFzNTVVcTRxLWY5dTNoWEo5ZDc0Zw?oc=5",
+      "tweet": {
+        "setup": "Applied for alcohol company IPO to hedge my weekend expenses.",
+        "punch": "Didn't get allotment, but funded 0.001% of their Q3 revenue at the pub."
+      },
+      "chat": {
+        "title": "Weekend Plans & Stocks",
+        "messages": [
+          {
+            "from": "Friend",
+            "text": "Bro liquor company ka IPO aa raha hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Apply karein?",
+            "kind": "text"
+          },
+          {
+            "from": "Friend",
+            "text": "Hamare Friday bills se profit chal raha hai unka.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Toh discount milna chahiye.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g173",
+      "rank_score": 99,
+      "rank_verdict": "Great satire on retail investor behavior contrasting personal vices against portfolios.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 8 of last 30; over card 3.2, tweet 3.1"
+    }
+  ]
+}

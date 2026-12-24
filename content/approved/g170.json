@@ -1,0 +1,57 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
+      "context": "Family financial commentary at weddings.",
+      "angle": "Uncles pitching beer IPOs as stable long-term investments while scolding you for drinking beer.",
+      "landing_options": [
+        {
+          "line": "Uncle: Stock le lo. Tum mat peena.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "SIP in beer company is not wellness.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Uncle ka tip: Dividend high hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Shaadi mein tips. Home pe lectures.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Uncle at wedding: \"Beer company ka IPO aa raha hai, solid buy hai.\"",
+        "Me: \"Uncle aap toh bolte the daaru kharab hai?\"",
+        "Uncle: Stock le lo. Tum mat peena."
+      ],
+      "caption": "Tag the uncle who gives stock tips on consumer goods he disapproves of. 📈",
+      "trigger": "stock_market",
+      "target": "society uncle",
+      "structure": "dialogue",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock tips",
+        "wedding uncles",
+        "ipo investment"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjN0aXpQdURuX0I0cHdTbkh5cjNxN3Vzc0lsVnRSTXJWZ0c5dnhaMUVhMHpIYl8wb2hULWliMnFPWTIxTmNYaUl5NDlxcVNvaXhxUGJ4T2gtXzBObTJ3TkhGVlJpQW90Z1hsS2ZjRHRuaVVKYXpUVDRlLXlqS1gxWFBfcVl0cE9lWVZYUk5Td29FWXZZYmtWUWZ1a2UwVXdJRWtKNEx2bTdvMk54UTNjM29rUkVfOFdiMHcyQkxkMXh1X0xERk15NHRubEJnSVFTNlhRatIB2gFBVV95cUxPaUpHbURqY3FQN0J3c3p3RkZIMHh6c3EyamJjZ0FGYmVaN041MWNIOGYwd3d0SEt3X1Fvc1F0a1JFSmF5RF9XS2hOUzVaTUNOeXpycncyU0dlanFRSGhYSnRZTDFKcUxuc2dIbE13Z2VpQWxvUnBEMnhqRVUwYVNfaVNLSjh6dWVNSzhnNXhnODdQQmM5UlVOZ2tHUm5YeWZsVXRKZjJ5QWtLV1pUNTN3cjFSX1RzOE5qQTJ1ZDNKNU1tS0xOVWFzNTVVcTRxLWY5dTNoWEo5ZDc0Zw?oc=5",
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g170",
+      "rank_score": 112,
+      "rank_verdict": "Perfect deadpan family dialogue landing on a noun without explaining the hypocrisy.",
+      "style_fit": {
+        "card": 5
+      },
+      "style": "card",
+      "style_why": "fit 5, 9 of last 30; only option"
+    }
+  ]
+}

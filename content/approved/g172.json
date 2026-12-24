@@ -1,0 +1,93 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Mumbai is India’s least affordable housing market, while Ahmedabad is the most affordable",
+      "context": "Extremely high rent and deposit demands in metro cities.",
+      "angle": "Paying 60% of monthly income as rent for a 1BHK in Mumbai where balcony means standing near a window.",
+      "landing_options": [
+        {
+          "line": "Balcony: one window with a grill.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Deposit 2 lakh. Room size 100 sq ft.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Rent paid. Sun light extra.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Landlord called it cozy.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Mumbai 1BHK Rent breakdown:",
+        "Rent: Rs 45,000. Deposit: Rs 2,00,000.",
+        "Balcony: one window with a grill."
+      ],
+      "caption": "Send this to anyone paying half their salary for a matchbox in Bandra or Lower Parel. 🏠",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "mumbai rent",
+        "affordable housing",
+        "brokerage deposit"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTdaWktjWUNMQ2ctOTZocVhFQ0c0X2RGZ241Wm9JbWRlR1RpYWhlSzJmVUtIbGdrMmRRUlFpTFVGbGh1bURfT3dyeEQyODd6am5Pd3N5cDVfenE5dXRkVjctdzJkVnZ3NnVuOGV3dC1CU0JyanJqbVhxbWVFVmtPNzBodUpzakZVM0d3LVo3eUFLSjRIcEFYN3VUZ3J2akpxSklZS2E5TG05SGhtQVUybHlTRFU0a0NRdDlEVQ?oc=5",
+      "tweet": {
+        "setup": "Mumbai housing affordability report released today.",
+        "punch": "Rent is 60% of CTC and balcony is defined as opening a sliding glass pane."
+      },
+      "chat": {
+        "title": "Bandra Flat Hunt",
+        "messages": [
+          {
+            "from": "Broker",
+            "text": "Sir 1BHK available in prime location.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Rent and deposit?",
+            "kind": "text"
+          },
+          {
+            "from": "Broker",
+            "text": "Rent 55k, deposit 3 lakh. Ventilation natural.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Windows hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Broker",
+            "text": "Window ke liye premium model hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-24",
+      "model": "gemini-3.5-flash",
+      "status": "approved",
+      "id": "g172",
+      "rank_score": 104,
+      "rank_verdict": "Sharp urban housing satire that nails the absurdity of city rent specs.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 7 of last 30; over card 3.2, tweet 3.1"
+    }
+  ]
+}
