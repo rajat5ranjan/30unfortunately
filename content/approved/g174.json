@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "ISN Exclusive: Flipkart doubles platform fee to Rs 10 per order, twice Amazon’s charge",
+      "context": "Urban 30-year-olds earn decent salaries yet still coordinate group orders over small app fees.",
+      "angle": "Senior corporate employees spend half an hour pooling an online cart just to save a ₹10 platform fee.",
+      "landing_options": [
+        {
+          "line": "Sab 32 saal ke managers hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Free delivery ab group project hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "35 minute mein ₹10 bache.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ek charger ke liye panch log baithe hain.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Flat group: \"Kisi ko kuch mangwana hai?\"",
+        "Ek ₹10 platform fee bachane ko 4 log mil ke order kar rahe.",
+        "Sab 32 saal ke managers hain."
+      ],
+      "caption": "Every flat has one guy who refuses to check out until everyone adds a toothpaste 🪥",
+      "trigger": "money",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "flipkart platform fee",
+        "flatmate group chat",
+        "online shopping india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa3lJTkZ1dWFBb0xUc1pmQWlaY2czSDQ4ZVliT0Q5Y2txSUhKZWttY0ItSkFFTURlbUZVVll5WG5zT1JZb01TQUM0V2pQRTV3STJIOWprSmhMSC1PeGJ4QmdRd2lHU2l0VHpNQ3FxN1NWS2NMejl0TVg4U3VqMWJ2VjUxRVFTSU0xNUdiVUNraGFtclRzOV9VREpfTG9ZS0wtUGZBbTdXYmxCRU5nQTUtemNSYjgyNHRzZ2ZSMjVvbHBvQUs3b3fSAcYBQVVfeXFMT2t5SU5GdXVhQW9MVHNaZkFpWmNnM0g0OGVZYk9EOWNrcUlISmVrbWNCLUpBRU1EZW1GVVZZeVhuc09SWW9NU0FDNFdqUEU1d0kySDlqa0poTEgtT3hieEJnUXdpR1NpdFR6TUNxcTdTVktjTHo5dE1YOFN1ajFidlY1MUVRU0lNMTVHYlVDa2hhbXJUczlfVURKX0xvWUtMLVBmQW03V2JsQkVOZ0E1LXpjUmI4MjR0c2dmUjI1b2xwb0FLN293?oc=5",
+      "tweet": {
+        "setup": "Flatmates spent 25 minutes pooling an online order.",
+        "punch": "All four of us are senior team leads."
+      },
+      "chat": {
+        "title": "Flat 402 Boys",
+        "messages": [
+          {
+            "from": "Rohit",
+            "text": "Ordering phone cable, need anything?",
+            "kind": "text"
+          },
+          {
+            "from": "Vikram",
+            "text": "Wait adding shampoo, split fee",
+            "kind": "text"
+          },
+          {
+            "from": "Aman",
+            "text": "10 rupaye bacha ke kya karoge",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Add my toothpaste too.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g174",
+      "rank_score": 107,
+      "rank_verdict": "Written in third person instead of the account's second-person voice, even though the contrast hits well.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 8 of last 30; over card 3.2, tweet 3.1"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Amazon founder is building AI parenting app to help parents raise smarter children",
+      "context": "Billionaires are packaging parenting advice into AI subscriptions while Indian mothers have run the same system verbally for decades.",
+      "angle": "Tech founders think parents need a paid AI app for daily prompts when Indian mothers do it for free.",
+      "landing_options": [
+        {
+          "line": "Free mein Mummy din bhar prompt deti hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mummy ka algorithm abhi bhi chappal hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Subah 6 baje utho, AI ki zaroorat nahi.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Smart bachhe ke liye bas Sharma ji ka beta kaafi hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Family group pe AI parenting app ki news aayi.",
+        "Uncle: \"Isse bachhe smart honge.\" Mummy: \"Phone rakh.\"",
+        "Free mein Mummy din bhar prompt deti hain."
+      ],
+      "caption": "Whose mother can out-prompt a billion-dollar AI model before breakfast?",
+      "trigger": "the_advice_industry",
+      "target": "app",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "ai parenting app",
+        "indian mom prompts",
+        "desi family group"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDV0eU5jcHBiWHVjb09SMkk3N2dPVV8zUkd3VDgxQlZvS25mLXMwbzdlZmg4aTBiSVFtdDk0N0stLTdnb2NYR2puU0M3TDJScDdNeXo2YXNDR3RqSWszb0h2YzN0VTlDdlY5OVJhRXdNYzVfMThhemVmWGM2ZlExY3RodDRJNy1aYTJwRlBoUVljbkg0aUhQcXNhRzF6TkY3WVBqb3dhWXBPZkJ2QkFyQlgyOWhNMTNoSG9RQkRKdmJnUW9RWlFxbmk3a2s4VzU5NUJuY3VaUTVfZ0tHcUJka1EtLXZrRkdy?oc=5",
+      "tweet": {
+        "setup": "A billionaire is building an AI app to raise smarter kids.",
+        "punch": "Indian mothers have been giving daily prompts for free."
+      },
+      "chat": {
+        "title": "Sharma Parivaar",
+        "messages": [
+          {
+            "from": "Chachu",
+            "text": "New AI app helps raise smarter children.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Isme subscription kitne ka hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Subah 6 baje uthao, free mein smart ho jayega.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g175",
+      "rank_score": 88,
+      "rank_verdict": "The 'prompt' pun is cute and warm, though 'Free mein' feels unmotivated because the card never mentions the app's price.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 3
+      },
+      "style": "tweet",
+      "style_why": "fit 3, 6 of last 30; over card 2.2, chat 2.7"
+    }
+  ]
+}

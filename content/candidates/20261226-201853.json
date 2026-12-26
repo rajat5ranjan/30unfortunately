@@ -1,0 +1,1316 @@
+{
+  "generated_at": "20261226-201853",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "ISN Exclusive: Flipkart doubles platform fee to Rs 10 per order, twice Amazon’s charge",
+      "context": "Urban 30-year-olds earn decent salaries yet still coordinate group orders over small app fees.",
+      "angle": "Senior corporate employees spend half an hour pooling an online cart just to save a ₹10 platform fee.",
+      "landing_options": [
+        {
+          "line": "Sab 32 saal ke managers hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Free delivery ab group project hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "35 minute mein ₹10 bache.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ek charger ke liye panch log baithe hain.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Flat group: \"Kisi ko kuch mangwana hai?\"",
+        "Ek ₹10 platform fee bachane ko 4 log mil ke order kar rahe.",
+        "Sab 32 saal ke managers hain."
+      ],
+      "caption": "Every flat has one guy who refuses to check out until everyone adds a toothpaste 🪥",
+      "trigger": "money",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "flipkart platform fee",
+        "flatmate group chat",
+        "online shopping india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa3lJTkZ1dWFBb0xUc1pmQWlaY2czSDQ4ZVliT0Q5Y2txSUhKZWttY0ItSkFFTURlbUZVVll5WG5zT1JZb01TQUM0V2pQRTV3STJIOWprSmhMSC1PeGJ4QmdRd2lHU2l0VHpNQ3FxN1NWS2NMejl0TVg4U3VqMWJ2VjUxRVFTSU0xNUdiVUNraGFtclRzOV9VREpfTG9ZS0wtUGZBbTdXYmxCRU5nQTUtemNSYjgyNHRzZ2ZSMjVvbHBvQUs3b3fSAcYBQVVfeXFMT2t5SU5GdXVhQW9MVHNaZkFpWmNnM0g0OGVZYk9EOWNrcUlISmVrbWNCLUpBRU1EZW1GVVZZeVhuc09SWW9NU0FDNFdqUEU1d0kySDlqa0poTEgtT3hieEJnUXdpR1NpdFR6TUNxcTdTVktjTHo5dE1YOFN1ajFidlY1MUVRU0lNMTVHYlVDa2hhbXJUczlfVURKX0xvWUtMLVBmQW03V2JsQkVOZ0E1LXpjUmI4MjR0c2dmUjI1b2xwb0FLN293?oc=5",
+      "tweet": {
+        "setup": "Flatmates spent 25 minutes pooling an online order.",
+        "punch": "All four of us are senior team leads."
+      },
+      "chat": {
+        "title": "Flat 402 Boys",
+        "messages": [
+          {
+            "from": "Rohit",
+            "text": "Ordering phone cable, need anything?",
+            "kind": "text"
+          },
+          {
+            "from": "Vikram",
+            "text": "Wait adding shampoo, split fee",
+            "kind": "text"
+          },
+          {
+            "from": "Aman",
+            "text": "10 rupaye bacha ke kya karoge",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Add my toothpaste too.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 107,
+      "_judge": "Written in third person instead of the account's second-person voice, even though the contrast hits well.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "Amazon founder is building AI parenting app to help parents raise smarter children",
+      "context": "Billionaires are packaging parenting advice into AI subscriptions while Indian mothers have run the same system verbally for decades.",
+      "angle": "Tech founders think parents need a paid AI app for daily prompts when Indian mothers do it for free.",
+      "landing_options": [
+        {
+          "line": "Free mein Mummy din bhar prompt deti hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Mummy ka algorithm abhi bhi chappal hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Subah 6 baje utho, AI ki zaroorat nahi.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Smart bachhe ke liye bas Sharma ji ka beta kaafi hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Family group pe AI parenting app ki news aayi.",
+        "Uncle: \"Isse bachhe smart honge.\" Mummy: \"Phone rakh.\"",
+        "Free mein Mummy din bhar prompt deti hain."
+      ],
+      "caption": "Whose mother can out-prompt a billion-dollar AI model before breakfast?",
+      "trigger": "the_advice_industry",
+      "target": "app",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "ai parenting app",
+        "indian mom prompts",
+        "desi family group"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDV0eU5jcHBiWHVjb09SMkk3N2dPVV8zUkd3VDgxQlZvS25mLXMwbzdlZmg4aTBiSVFtdDk0N0stLTdnb2NYR2puU0M3TDJScDdNeXo2YXNDR3RqSWszb0h2YzN0VTlDdlY5OVJhRXdNYzVfMThhemVmWGM2ZlExY3RodDRJNy1aYTJwRlBoUVljbkg0aUhQcXNhRzF6TkY3WVBqb3dhWXBPZkJ2QkFyQlgyOWhNMTNoSG9RQkRKdmJnUW9RWlFxbmk3a2s4VzU5NUJuY3VaUTVfZ0tHcUJka1EtLXZrRkdy?oc=5",
+      "tweet": {
+        "setup": "A billionaire is building an AI app to raise smarter kids.",
+        "punch": "Indian mothers have been giving daily prompts for free."
+      },
+      "chat": {
+        "title": "Sharma Parivaar",
+        "messages": [
+          {
+            "from": "Chachu",
+            "text": "New AI app helps raise smarter children.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Isme subscription kitne ka hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Subah 6 baje uthao, free mein smart ho jayega.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 88,
+      "_judge": "The 'prompt' pun is cute and warm, though 'Free mein' feels unmotivated because the card never mentions the app's price.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 3
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Petrol, sleep and salary among India's most unusual Zepto searches in 2026",
+      "context": "In your thirties you buy sleep aids on instant delivery apps instead of going to bed.",
+      "angle": "Ordering chamomile tea at 1 AM for better sleep keeps you awake till 2 AM waiting for the delivery rider.",
+      "landing_options": [
+        {
+          "line": "Gate kholne ke chakkar mein neend aur udd gayi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Rider 4 minute door hai, neend 4 ghante.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Chamomile tea aa gayi, subah 7 baj gaye.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Order delivered. Neend pending.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Raat 1 baje app pe \"sleep\" search kar rahe ho.",
+        "Support: \"Chamomile tea arriving in 10 minutes.\"",
+        "Rider 4 minute door hai, neend 4 ghante."
+      ],
+      "caption": "You know who orders herbal tea at midnight and still wakes up tired for the 9 AM standup 🍵",
+      "trigger": "the_body_learning_new_words",
+      "target": "the wellness industry",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "midnight delivery order",
+        "sleep tea fix",
+        "insomnia thirties india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjQtWEk2SVViQzU1ZWZYMmN1SzhNOWJCNnpmclVCa2VNaTBpc1N4cnowUlVLUlBCZ2NWbkZOTFF4VkU5ZWxRZW5iLUtwNHhhazFrRkE2UWJzLWVrQndSVW90TG1TYVgzZVNLVi12bHJFeVdMU2pYN0pTWlBocklaUmw1XzBaazZBdUZHUmNPWHRsVDdxcllaRl9PZzh4T0hDNDFmMi1Ca0U4SU9qZnpzN2RULXV0dFdLSkQwTzMwWQ?oc=5",
+      "tweet": {
+        "setup": "Ordered chamomile tea at 1 AM to fix my sleep.",
+        "punch": "Stayed awake till 2 AM waiting for the gate bell."
+      },
+      "notify": {
+        "time": "2:05",
+        "date": "Wednesday, 3 December",
+        "items": [
+          {
+            "app": "delivery",
+            "title": "Order placed",
+            "text": "Chamomile tea and eye mask arriving in 10 mins.",
+            "time": "1:04 AM"
+          },
+          {
+            "app": "delivery",
+            "title": "Rider delayed",
+            "text": "Looking for your tower. 15 mins away.",
+            "time": "1:32 AM"
+          },
+          {
+            "app": "reminder",
+            "title": "Morning alarm",
+            "text": "Wake up for office in 4 hours.",
+            "time": "2:05 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Gate kholne ke chakkar mein neend aur udd gayi.",
+      "_score": 85,
+      "_judge": "The premise is mild and predictable on a card, while the morning alarm notification actually delivers the comedic turn.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Rs 45,000 Rent, 400 AQI And 25-Minute Commute: Gurugram Resident's 'Luxury Living' Rant Goes Viral",
+      "context": "Brokers rebrand high-rent pollution pockets with resort vocabulary.",
+      "angle": "Calling a 400 AQI balcony good ventilation is just selling free smoky flavour at ₹45,000 a month.",
+      "landing_options": [
+        {
+          "line": "Khidki kholte hi free smoky flavour.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Broker ne isko open ventilation bola tha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar ke andar purifier ka alag rent.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "View mein sirf agla tower aur dhundh hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Broker ne isko \"luxury living\" bola tha.",
+        "₹45,000 rent. 400 AQI. 25 min sirf gate tak.",
+        "Khidki kholte hi free smoky flavour."
+      ],
+      "caption": "Every Gurugram broker describes fog and smog with the exact same voice.",
+      "trigger": "home",
+      "target": "landlord",
+      "structure": "list_collapse",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "gurugram broker rant",
+        "400 aqi living",
+        "ncr flat rent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUV3TWt3VWtGOU95NTFHYlUxeE5CNDc4d0NZQ0xtSzFxRDZOcVlJTFBCY2k0U0FvRFpDcUNtR2JBNW1RZmdnSElvWEVLUFN5cEtGZUtVeTJwZE1BWVlPclBBRDBWVmluWVBHSUw5N0EtUC1NWVhVMzFxMllXNzUtV1ZHSGxESHF5VnFlWFYyMkVkb1JpZXF3VDVURHJ3UmQxdTZSRTBZZERKeUtCUm5HNl9laTRLVkdmXzA0UkJhdGNodTFFTktuV0hjdzNGaUc4U096czR5MmRHX0J2SUE?oc=5",
+      "tweet": {
+        "setup": "Paid Rs 45,000 for a luxury flat with balcony.",
+        "punch": "Opened the window and got free smoky flavour."
+      },
+      "comments": {
+        "source": "NCR Rent Watch",
+        "post": "Rs 45,000 rent, 400 AQI, 25 min just to reach the main road.",
+        "items": [
+          {
+            "user": "kabir.s_92",
+            "text": "Broker calls this open ventilation",
+            "reply": false
+          },
+          {
+            "user": "priya_31",
+            "text": "Ghar mein bonfire bina lakdi ke",
+            "reply": false
+          },
+          {
+            "user": "sid_gurgaon",
+            "text": "Main road tak jaane ka alag rent do",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 83,
+      "_judge": "The 25-minute gate commute in slide 2 goes nowhere and feels orphaned from the air-pollution punchline.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Rs 45,000 Rent, 400 AQI And 25-Minute Commute: Gurugram Resident's 'Luxury Living' Rant Goes Viral",
+      "context": "Parents and aunts back home admire gated high-rises while residents pay premium rents for hazardous air.",
+      "angle": "Relatives call ₹45,000 rent luxury living because there is a boom barrier, even though the air inside is 400 AQI.",
+      "landing_options": [
+        {
+          "line": "Hawa same hai, bas gate pe barrier hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Khansi ko yahan weather bolte hain.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "400 AQI pe bhi society maintenance alag.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Salute ka ₹45,000 har mahine jaata hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "\"Beta Gurugram ki luxury society mein rehta hai.\"",
+        "₹45,000 rent. 400 AQI. Guard har cab ko salute karta hai.",
+        "Hawa same hai, bas gate pe barrier hai."
+      ],
+      "caption": "Send this to the friend paying for a clubhouse they have entered twice.",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "two_aunties",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "gurugram rent 45000",
+        "luxury society living",
+        "delhi ncr aqi"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUV3TWt3VWtGOU95NTFHYlUxeE5CNDc4d0NZQ0xtSzFxRDZOcVlJTFBCY2k0U0FvRFpDcUNtR2JBNW1RZmdnSElvWEVLUFN5cEtGZUtVeTJwZE1BWVlPclBBRDBWVmluWVBHSUw5N0EtUC1NWVhVMzFxMllXNzUtV1ZHSGxESHF5VnFlWFYyMkVkb1JpZXF3VDVURHJ3UmQxdTZSRTBZZERKeUtCUm5HNl9laTRLVkdmXzA0UkJhdGNodTFFTktuV0hjdzNGaUc4U096czR5MmRHX0J2SUE?oc=5",
+      "tweet": {
+        "setup": "My rent is Rs 45,000 in 400 AQI Gurugram.",
+        "punch": "My relatives still call it luxury living because there is a guard."
+      },
+      "chat": {
+        "title": "Sharma Parivaar",
+        "messages": [
+          {
+            "from": "Mausi",
+            "text": "Beta luxury society mein shift ho gaya?",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Haan, clubhouse aur guard sab hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bahar 400 AQI hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Accha hai, thand aa gayi.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 82,
+      "_judge": "Putting the rupee figure back into the best landing breaks the travels rule and makes the card feel weaker than the family chat.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 5,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "TCS to Wipro: Big IT firms saw hiring stall, added only 17 employees in nine months - People Matters",
+      "context": "Tech giants keep posting urgent hiring banners while adding fewer staff than a neighbourhood tea shop.",
+      "angle": "Giant IT companies adding 17 people in nine months makes the neighbourhood tea stall look like a booming employer.",
+      "landing_options": [
+        {
+          "line": "The local tea stall hired more people.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "HR still posted fifty openings on LinkedIn.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "You are still waiting for your 2024 hike.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "There are 400 managers for those 17 people.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Big IT firms added 17 people in nine months.",
+        "Job post: \"Urgent hiring! Fast-paced team! Apply now!\"",
+        "The local tea stall hired more people."
+      ],
+      "caption": "Send this to the friend still refreshing the job portal for an urgent opening from 2024.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "absurd_comparative",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "it job market",
+        "tech hiring freeze",
+        "urgent hiring post"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWkVSUzVKcE5EaG9NRi1DTDZxbVBvSEltSWJvbk1UYzFmRi1CMmlwWDBMZkhLWGtXMHRsd0RvSEJOaFBreU8zNThnLWVEVmdzTEVPTjdjV3BGamY0QlV3cUdmTk1iYzNicE12RzVrQlhlWk5Cc1hqUkpCX3YxYWxnLW95bDdPOW4xZnI5R1RxYVlIeTFBR3pZTWJuUUVUekFGN3hRZTY0R0liRnh1U0d3ckM2TFNzck9WOXltUVh1RXladllHLXcweTNhNDZoTTJMZ3RXbkln?oc=5",
+      "tweet": {
+        "setup": "Top IT giants added 17 employees in nine months.",
+        "punch": "My neighbourhood tea stall had a bigger hiring drive."
+      },
+      "comments": {
+        "source": "IT Career Updates",
+        "post": "Major IT firms added just 17 net employees in nine months.",
+        "items": [
+          {
+            "user": "vikram_codes",
+            "text": "17 log ya cricket squad",
+            "reply": false
+          },
+          {
+            "user": "sanya.hr",
+            "text": "Still posting urgent hiring on LinkedIn",
+            "reply": false
+          },
+          {
+            "user": "deepak_93",
+            "text": "Mera appraisal bhi inhi 17 mein phansa hai",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 82,
+      "_judge": "More of a wry LinkedIn observation than a gut laugh, and slide 2's urgent-hiring bit doesn't connect to the tea stall.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "ISN Exclusive: Flipkart doubles platform fee to Rs 10 per order, twice Amazon’s charge",
+      "context": "Shoppers routinely buy extra items they do not need to unlock free delivery, only to get billed a fee anyway.",
+      "angle": "You spend extra money to qualify for free delivery and still pay ₹10 for the privilege.",
+      "landing_options": [
+        {
+          "line": "\"Bachat karne mein loss ho gaya.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Free delivery ke ₹10 alag lag gaye.\"",
+          "mechanism": "callback"
+        },
+        {
+          "line": "\"Ab return karne pe bhi fee lagegi.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Extra soap bhi nahi chahiye tha.\"",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "\"Bhai, free delivery mein bhi ₹10 lag rahe hain.\"",
+        "42-second voice note mein poora checkout gussa.",
+        "\"Bachat karne mein loss ho gaya.\""
+      ],
+      "caption": "You know someone who adds random socks to every order just to skip delivery charges.",
+      "trigger": "upi",
+      "target": "app",
+      "structure": "voice_note",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "free delivery trap",
+        "checkout platform fee",
+        "online shopping rant"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa3lJTkZ1dWFBb0xUc1pmQWlaY2czSDQ4ZVliT0Q5Y2txSUhKZWttY0ItSkFFTURlbUZVVll5WG5zT1JZb01TQUM0V2pQRTV3STJIOWprSmhMSC1PeGJ4QmdRd2lHU2l0VHpNQ3FxN1NWS2NMejl0TVg4U3VqMWJ2VjUxRVFTSU0xNUdiVUNraGFtclRzOV9VREpfTG9ZS0wtUGZBbTdXYmxCRU5nQTUtemNSYjgyNHRzZ2ZSMjVvbHBvQUs3b3fSAcYBQVVfeXFMT2t5SU5GdXVhQW9MVHNaZkFpWmNnM0g0OGVZYk9EOWNrcUlISmVrbWNCLUpBRU1EZW1GVVZZeVhuc09SWW9NU0FDNFdqUEU1d0kySDlqa0poTEgtT3hieEJnUXdpR1NpdFR6TUNxcTdTVktjTHo5dE1YOFN1ajFidlY1MUVRU0lNMTVHYlVDa2hhbXJUczlfVURKX0xvWUtMLVBmQW03V2JsQkVOZ0E1LXpjUmI4MjR0c2dmUjI1b2xwb0FLN293?oc=5",
+      "tweet": {
+        "setup": "Added two extra soaps just to unlock free delivery.",
+        "punch": "Checkout still charged me a platform fee."
+      },
+      "chat": {
+        "title": "Karan",
+        "messages": [
+          {
+            "from": "Karan",
+            "text": "0:42",
+            "kind": "voice"
+          },
+          {
+            "from": "Karan",
+            "text": "Free delivery ke liye faltu soap add kiya",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Phir bhi Rs 10 platform fee kaat li",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bachat mein loss ho gaya.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 80,
+      "_judge": "The card leaves out the extra soap setup from the chat rendition, so the punchline makes little sense on its own.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "TCS to Wipro: Big IT firms saw hiring stall, added only 17 employees in nine months - People Matters",
+      "context": "When firms stop hiring, existing 30-year-old staff absorb three jobs on one paycheck.",
+      "angle": "With only 17 new hires across big IT, your manager asking if you have bandwidth means you are replacing three people.",
+      "landing_options": [
+        {
+          "line": "Teen logon ka kaam ek salary mein.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "17 logon mein apna replacement nahi tha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Naya banda nahi aaya, title badal diya.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Appraisal pe bola: team lean hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Manager ne poocha: \"Ek aur project le loge?\"",
+        "IT firms ne 9 mahine mein sirf 17 log hire kiye hain.",
+        "Appraisal pe bola: team lean hai."
+      ],
+      "caption": "Somebody on your team has been doing three people's jobs since May and still says managing sir.",
+      "trigger": "competence_theatre",
+      "target": "HR",
+      "structure": "interview",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "manager bandwidth check",
+        "it company workload",
+        "hiring freeze workload"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWkVSUzVKcE5EaG9NRi1DTDZxbVBvSEltSWJvbk1UYzFmRi1CMmlwWDBMZkhLWGtXMHRsd0RvSEJOaFBreU8zNThnLWVEVmdzTEVPTjdjV3BGamY0QlV3cUdmTk1iYzNicE12RzVrQlhlWk5Cc1hqUkpCX3YxYWxnLW95bDdPOW4xZnI5R1RxYVlIeTFBR3pZTWJuUUVUekFGN3hRZTY0R0liRnh1U0d3ckM2TFNzck9WOXltUVh1RXladllHLXcweTNhNDZoTTJMZ3RXbkln?oc=5",
+      "tweet": {
+        "setup": "My manager asked if I have bandwidth for one more project.",
+        "punch": "His firm hired 17 people in 9 months so I am the whole team."
+      },
+      "chat": {
+        "title": "Rakesh Sir",
+        "messages": [
+          {
+            "from": "Rakesh Sir",
+            "text": "Quick check, do you have bandwidth?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Yes sir, managing.",
+            "kind": "text"
+          },
+          {
+            "from": "Rakesh Sir",
+            "text": "Great, handle Rahul's accounts too.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Rahul resigned in May.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Teen logon ka kaam ek salary mein.",
+      "_score": 74,
+      "_judge": "The card lands on a tired, bitter summary of being overworked instead of using the sharper chat twist.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 5,
+        "lands": 2,
+        "plain": 5,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Rs 45,000 Rent, 400 AQI And 25-Minute Commute: Gurugram Resident's 'Luxury Living' Rant Goes Viral",
+      "context": "Return-to-office mandates force people to pay huge city rents only to sit on video calls from an office desk.",
+      "angle": "You pay ₹45,000 rent and survive 400 AQI to reach office for collaboration, and the whole meeting is still on Zoom.",
+      "landing_options": [
+        {
+          "line": "Team abhi bhi Zoom pe hi milti hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Collaboration sirf parking ke guard se hoti hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Headphones laga ke wahi kaam office mein.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "400 AQI mein sirf badge swipe karne gaye.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Company HR: \"Office aao, collaboration badhegi.\"",
+        "₹45,000 rent. 400 AQI. 25 minute sirf U-turn pe.",
+        "Collaboration sirf parking ke guard se hoti hai."
+      ],
+      "caption": "Send this to the colleague sitting next to you on the exact same video call.",
+      "trigger": "parents",
+      "target": "HR",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "return to office",
+        "gurugram traffic commute",
+        "hr office mandate"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUV3TWt3VWtGOU95NTFHYlUxeE5CNDc4d0NZQ0xtSzFxRDZOcVlJTFBCY2k0U0FvRFpDcUNtR2JBNW1RZmdnSElvWEVLUFN5cEtGZUtVeTJwZE1BWVlPclBBRDBWVmluWVBHSUw5N0EtUC1NWVhVMzFxMllXNzUtV1ZHSGxESHF5VnFlWFYyMkVkb1JpZXF3VDVURHJ3UmQxdTZSRTBZZERKeUtCUm5HNl9laTRLVkdmXzA0UkJhdGNodTFFTktuV0hjdzNGaUc4U096czR5MmRHX0J2SUE?oc=5",
+      "tweet": {
+        "setup": "Paid Rs 45,000 rent to live near office in 400 AQI.",
+        "punch": "Joined my morning standup on a video call from my desk."
+      },
+      "notify": {
+        "time": "9:55",
+        "date": "Monday, 1 December",
+        "items": [
+          {
+            "app": "landlord",
+            "title": "Rent Due",
+            "text": "Rs 45,000 for 2BHK near office.",
+            "time": "9:00 AM"
+          },
+          {
+            "app": "news",
+            "title": "AQI Alert",
+            "text": "AQI at 400. Stay indoors.",
+            "time": "9:10 AM"
+          },
+          {
+            "app": "work",
+            "title": "HR - Ananya",
+            "text": "Mandatory office today. Join Zoom from desk.",
+            "time": "9:50 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Team abhi bhi Zoom pe hi milti hai.",
+      "_score": 73,
+      "_judge": "Relying on the stale Zoom-from-office joke in the card misses the much sharper notification sequence.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 15
+    },
+    {
+      "trend": "TCS to Wipro: Big IT firms saw hiring stall, added only 17 employees in nine months - People Matters",
+      "context": "Relatives still believe big IT companies hire every engineering graduate in the family on sight.",
+      "angle": "All the biggest IT firms combined hired just 17 people in nine months, yet your aunt still sent her nephew's CV for a referral.",
+      "landing_options": [
+        {
+          "line": "17 log poore desh mein, Bua.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Bua ke hisaab se sab software mein set hain.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "17 mein se 16 shayad security guard hain.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Bua ne phir bhi CV maang liya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Badi IT companies ne 9 mahine mein sirf 17 log hire kiye.",
+        "Bua ne kal hi cousin ka resume bheja: \"Refer kar de.\"",
+        "17 log poore desh mein, Bua."
+      ],
+      "caption": "Every family has one aunty who thinks a referral overrides a national hiring freeze.",
+      "trigger": "relatives",
+      "target": "relatives",
+      "structure": "whatsapp_forward",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "it hiring stall",
+        "job referral bua",
+        "tcs wipro hiring"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWkVSUzVKcE5EaG9NRi1DTDZxbVBvSEltSWJvbk1UYzFmRi1CMmlwWDBMZkhLWGtXMHRsd0RvSEJOaFBreU8zNThnLWVEVmdzTEVPTjdjV3BGamY0QlV3cUdmTk1iYzNicE12RzVrQlhlWk5Cc1hqUkpCX3YxYWxnLW95bDdPOW4xZnI5R1RxYVlIeTFBR3pZTWJuUUVUekFGN3hRZTY0R0liRnh1U0d3ckM2TFNzck9WOXltUVh1RXladllHLXcweTNhNDZoTTJMZ3RXbkln?oc=5",
+      "tweet": {
+        "setup": "Big IT firms added just 17 people in nine months.",
+        "punch": "My aunt still sent her son's resume asking me to refer him."
+      },
+      "chat": {
+        "title": "Bua Ji",
+        "messages": [
+          {
+            "from": "Bua Ji",
+            "text": "Beta, Sonu ka BTech ho gaya. Refer karwa do.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bua, sab firms mila ke 17 log liye hain.",
+            "kind": "text"
+          },
+          {
+            "from": "Bua Ji",
+            "text": "Toh 18va Sonu ko le lenge.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 72,
+      "_judge": "The card landing just repeats slide 1, whereas the chat ending ('Toh 18va Sonu ko le lenge') is an actual punchline.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 2,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 16
+    },
+    {
+      "trend": "Petrol, sleep and salary among India's most unusual Zepto searches in 2026",
+      "context": "Exhausted 30-year-olds treat 10-minute delivery apps like late-night wishes.",
+      "angle": "Indians typing sleep and salary into a quick-commerce search bar proves both have been out of stock for years.",
+      "landing_options": [
+        {
+          "line": "Out of stock since 2019.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Expected delivery: never.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Even 10 minutes feels too slow.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Both are out of stock at 2 AM.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "People actually searched \"sleep\" and \"salary\" on Zepto.",
+        "10 minutes for milk. 10 minutes for a miracle.",
+        "Out of stock since 2019."
+      ],
+      "caption": "Someone in your contacts definitely opened a delivery app at 2 AM just to feel something.",
+      "trigger": "decision_fatigue",
+      "target": "self",
+      "structure": "escalating_list",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "zepto unusual searches",
+        "quick commerce india",
+        "late night delivery"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjQtWEk2SVViQzU1ZWZYMmN1SzhNOWJCNnpmclVCa2VNaTBpc1N4cnowUlVLUlBCZ2NWbkZOTFF4VkU5ZWxRZW5iLUtwNHhhazFrRkE2UWJzLWVrQndSVW90TG1TYVgzZVNLVi12bHJFeVdMU2pYN0pTWlBocklaUmw1XzBaazZBdUZHUmNPWHRsVDdxcllaRl9PZzh4T0hDNDFmMi1Ca0U4SU9qZnpzN2RULXV0dFdLSkQwTzMwWQ?oc=5",
+      "tweet": {
+        "setup": "People searched sleep and salary on 10-minute delivery apps.",
+        "punch": "Both have been out of stock since 2019."
+      },
+      "comments": {
+        "source": "City News Daily",
+        "post": "Sleep and salary were among top unusual quick-delivery searches in 2026.",
+        "items": [
+          {
+            "user": "arjun_94",
+            "text": "Add to cart ka option toh do",
+            "reply": false
+          },
+          {
+            "user": "meera.k",
+            "text": "Free delivery at 1 AM please",
+            "reply": false
+          },
+          {
+            "user": "varun_32",
+            "text": "Ek ghante ki neend ₹49 mein chahiye",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 70,
+      "_judge": "Reads like a sad-funny news aggregator tweet rather than an actual second-person joke.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 2
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "ISN Exclusive: Flipkart doubles platform fee to Rs 10 per order, twice Amazon’s charge",
+      "context": "Apps that used discounts to build habits now charge a fee just to open the checkout page.",
+      "angle": "Calling a checkout surcharge a platform fee is just charging rent to walk into a website.",
+      "landing_options": [
+        {
+          "line": "The website charges you for visiting.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Next year the search bar costs extra.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "You still scroll for forty minutes.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Free delivery now has an entry ticket.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Shopping apps doubled the platform fee to ₹10.",
+        "Free delivery. Free returns. Just pay to enter the app.",
+        "Next year the search bar costs extra."
+      ],
+      "caption": "Send this to the person whose cart has 19 items waiting for a sale.",
+      "trigger": "money",
+      "target": "platform",
+      "structure": "definition_drift",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "platform fee hike",
+        "shopping app charges",
+        "checkout fees india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa3lJTkZ1dWFBb0xUc1pmQWlaY2czSDQ4ZVliT0Q5Y2txSUhKZWttY0ItSkFFTURlbUZVVll5WG5zT1JZb01TQUM0V2pQRTV3STJIOWprSmhMSC1PeGJ4QmdRd2lHU2l0VHpNQ3FxN1NWS2NMejl0TVg4U3VqMWJ2VjUxRVFTSU0xNUdiVUNraGFtclRzOV9VREpfTG9ZS0wtUGZBbTdXYmxCRU5nQTUtemNSYjgyNHRzZ2ZSMjVvbHBvQUs3b3fSAcYBQVVfeXFMT2t5SU5GdXVhQW9MVHNaZkFpWmNnM0g0OGVZYk9EOWNrcUlISmVrbWNCLUpBRU1EZW1GVVZZeVhuc09SWW9NU0FDNFdqUEU1d0kySDlqa0poTEgtT3hieEJnUXdpR1NpdFR6TUNxcTdTVktjTHo5dE1YOFN1ajFidlY1MUVRU0lNMTVHYlVDa2hhbXJUczlfVURKX0xvWUtMLVBmQW03V2JsQkVOZ0E1LXpjUmI4MjR0c2dmUjI1b2xwb0FLN293?oc=5",
+      "tweet": {
+        "setup": "Apps doubled the platform fee to Rs 10.",
+        "punch": "They charge rent just to open the front door."
+      },
+      "comments": {
+        "source": "Online Shopping India",
+        "post": "Platform fee doubled to Rs 10 per order from today.",
+        "items": [
+          {
+            "user": "rohan.m_93",
+            "text": "Free delivery ke baad naya rent",
+            "reply": false
+          },
+          {
+            "user": "neha_sharma",
+            "text": "Next they will charge for scrolling",
+            "reply": false
+          },
+          {
+            "user": "ankit_dev",
+            "text": "Mera hi phone use karne ka kiraya",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "The website charges you for visiting.",
+      "_score": 68,
+      "_judge": "Predictable internet complaint about fees where every ending just repeats the same obvious joke.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Petrol, sleep and salary among India's most unusual Zepto searches in 2026",
+      "context": "The last five days of the month turn every salaried Indian into a person looking for instant cash.",
+      "angle": "People searched salary on a 10-minute delivery app because HR makes you wait till the 1st.",
+      "landing_options": [
+        {
+          "line": "Salary out of stock till 1st.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "10-minute delivery sirf khane ki hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "HR ne bola 5 din aur adjust kar lo.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "App 10 minute mein de deta.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "\"Bhai, 10-minute app pe salary milti hai kya?\"",
+        "26 tareekh. HR bol rahi hai 1st ka wait karo.",
+        "Salary out of stock till 1st."
+      ],
+      "caption": "Month-end bank balance energy, delivered to the friend currently surviving on UPI lite.",
+      "trigger": "salary",
+      "target": "employer",
+      "structure": "phone_call",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "salary wait 1st",
+        "month end broke",
+        "hr salary policy"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjQtWEk2SVViQzU1ZWZYMmN1SzhNOWJCNnpmclVCa2VNaTBpc1N4cnowUlVLUlBCZ2NWbkZOTFF4VkU5ZWxRZW5iLUtwNHhhazFrRkE2UWJzLWVrQndSVW90TG1TYVgzZVNLVi12bHJFeVdMU2pYN0pTWlBocklaUmw1XzBaazZBdUZHUmNPWHRsVDdxcllaRl9PZzh4T0hDNDFmMi1Ca0U4SU9qZnpzN2RULXV0dFdLSkQwTzMwWQ?oc=5",
+      "tweet": {
+        "setup": "People searched salary on 10-minute delivery apps.",
+        "punch": "Honestly faster than waiting for HR on the 1st."
+      },
+      "chat": {
+        "title": "HR - Priya",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Hi Priya, any chance salary comes early this month?",
+            "kind": "text"
+          },
+          {
+            "from": "HR - Priya",
+            "text": "It will be credited on 1st as per policy.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Checking the 10-min delivery app then.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 68,
+      "_judge": "Stretches a one-note payday pun across three lines with zero surprise in the landing.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 1,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 4,
+        "lands": 2,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 3
+      },
+      "_penalty": 0
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "Amazon founder is building AI parenting app to help parents raise smarter children",
+      "context": "Tech billionaires build IQ-boosting software while real 30-year-old parents just negotiate dinner.",
+      "angle": "An AI app promises early cognitive optimization while actual parents just want the kid to finish one roti without a screen.",
+      "landing_options": [
+        {
+          "line": "The real test is eating one roti without a cartoon.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Nobody needs AI to say finish your milk.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The kid already knows how to unlock the phone.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "At 33, you just want twenty minutes of silence.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "A billionaire is building an AI app for smarter kids.",
+        "AI lessons. IQ tracking. Early coding.",
+        "The real test is eating one roti without a cartoon."
+      ],
+      "caption": "Send this to the parent negotiating dinner with a three-year-old using three phones 🍽️",
+      "trigger": "parents",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "smart kids app",
+        "toddler screen dinner",
+        "modern parents india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDV0eU5jcHBiWHVjb09SMkk3N2dPVV8zUkd3VDgxQlZvS25mLXMwbzdlZmg4aTBiSVFtdDk0N0stLTdnb2NYR2puU0M3TDJScDdNeXo2YXNDR3RqSWszb0h2YzN0VTlDdlY5OVJhRXdNYzVfMThhemVmWGM2ZlExY3RodDRJNy1aYTJwRlBoUVljbkg0aUhQcXNhRzF6TkY3WVBqb3dhWXBPZkJ2QkFyQlgyOWhNMTNoSG9RQkRKdmJnUW9RWlFxbmk3a2s4VzU5NUJuY3VaUTVfZ0tHcUJka1EtLXZrRkdy?oc=5",
+      "tweet": {
+        "setup": "Tech billionaires are making AI apps to raise smarter kids.",
+        "punch": "Parents just want an app that feeds them without a cartoon."
+      },
+      "comments": {
+        "source": "Tech News Daily",
+        "post": "Tech founder building AI parenting app to raise smarter children.",
+        "items": [
+          {
+            "user": "neha.p_91",
+            "text": "Can it make my toddler eat dal",
+            "reply": false
+          },
+          {
+            "user": "rohit_dad",
+            "text": "Already smarter than me with the iPad",
+            "reply": false
+          },
+          {
+            "user": "kavita_33",
+            "text": "App chhodo, 20 min ki neend de do",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic"
+      ]
+    },
+    {
+      "trend": "Amazon founder is building AI parenting app to help parents raise smarter children",
+      "context": "Every adult milestone in your thirties gets turned into a paid subscription and a dashboard.",
+      "angle": "After nursery admission fees and playgroup lotteries, an AI parenting app turns raising a toddler into a quarterly appraisal.",
+      "landing_options": [
+        {
+          "line": "Ab bacche ka bhi quarterly appraisal.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Pehle nursery lottery, ab parenting ka subscription.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Hamare waqt sirf chappal aur tuition thi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "32 ki umar mein ghar pe bhi KPI.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "\"Ab bacche smart banane ke liye bhi AI app?\"",
+        "Nursery fees kam thi, ab parenting ka subscription.",
+        "Ab bacche ka bhi quarterly appraisal."
+      ],
+      "caption": "The college batch group chat is one subscription away from tracking toddler KPIs.",
+      "trigger": "the_timeline",
+      "target": "marketing",
+      "structure": "group_chat",
+      "move": "escalation",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "parenting subscription app",
+        "nursery fees india",
+        "thirties parents chat"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDV0eU5jcHBiWHVjb09SMkk3N2dPVV8zUkd3VDgxQlZvS25mLXMwbzdlZmg4aTBiSVFtdDk0N0stLTdnb2NYR2puU0M3TDJScDdNeXo2YXNDR3RqSWszb0h2YzN0VTlDdlY5OVJhRXdNYzVfMThhemVmWGM2ZlExY3RodDRJNy1aYTJwRlBoUVljbkg0aUhQcXNhRzF6TkY3WVBqb3dhWXBPZkJ2QkFyQlgyOWhNMTNoSG9RQkRKdmJnUW9RWlFxbmk3a2s4VzU5NUJuY3VaUTVfZ0tHcUJka1EtLXZrRkdy?oc=5",
+      "tweet": {
+        "setup": "A tech founder is building an AI app to raise smarter kids.",
+        "punch": "Soon toddlers will get a quarterly performance review."
+      },
+      "chat": {
+        "title": "School Batch 2012",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Saw that new AI parenting app?",
+            "kind": "text"
+          },
+          {
+            "from": "Sneha",
+            "text": "Ab diaper ke saath dashboard bhi aayega",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bacche ka quarterly appraisal mat kar dena.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "unknown move 'escalation' — one of: absurd_comparative, compression, flat_restatement, literalisation, the_banal_true_answer, the_institutional_frame, the_question_with_one_answer, the_turn_in_the_last_words"
+      ]
+    }
+  ]
+}

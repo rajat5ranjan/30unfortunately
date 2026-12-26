@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Petrol, sleep and salary among India's most unusual Zepto searches in 2026",
+      "context": "In your thirties you buy sleep aids on instant delivery apps instead of going to bed.",
+      "angle": "Ordering chamomile tea at 1 AM for better sleep keeps you awake till 2 AM waiting for the delivery rider.",
+      "landing_options": [
+        {
+          "line": "Gate kholne ke chakkar mein neend aur udd gayi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Rider 4 minute door hai, neend 4 ghante.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Chamomile tea aa gayi, subah 7 baj gaye.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Order delivered. Neend pending.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Raat 1 baje app pe \"sleep\" search kar rahe ho.",
+        "Support: \"Chamomile tea arriving in 10 minutes.\"",
+        "Rider 4 minute door hai, neend 4 ghante."
+      ],
+      "caption": "You know who orders herbal tea at midnight and still wakes up tired for the 9 AM standup 🍵",
+      "trigger": "the_body_learning_new_words",
+      "target": "the wellness industry",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "midnight delivery order",
+        "sleep tea fix",
+        "insomnia thirties india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjQtWEk2SVViQzU1ZWZYMmN1SzhNOWJCNnpmclVCa2VNaTBpc1N4cnowUlVLUlBCZ2NWbkZOTFF4VkU5ZWxRZW5iLUtwNHhhazFrRkE2UWJzLWVrQndSVW90TG1TYVgzZVNLVi12bHJFeVdMU2pYN0pTWlBocklaUmw1XzBaazZBdUZHUmNPWHRsVDdxcllaRl9PZzh4T0hDNDFmMi1Ca0U4SU9qZnpzN2RULXV0dFdLSkQwTzMwWQ?oc=5",
+      "tweet": {
+        "setup": "Ordered chamomile tea at 1 AM to fix my sleep.",
+        "punch": "Stayed awake till 2 AM waiting for the gate bell."
+      },
+      "notify": {
+        "time": "2:05",
+        "date": "Wednesday, 3 December",
+        "items": [
+          {
+            "app": "delivery",
+            "title": "Order placed",
+            "text": "Chamomile tea and eye mask arriving in 10 mins.",
+            "time": "1:04 AM"
+          },
+          {
+            "app": "delivery",
+            "title": "Rider delayed",
+            "text": "Looking for your tower. 15 mins away.",
+            "time": "1:32 AM"
+          },
+          {
+            "app": "reminder",
+            "title": "Morning alarm",
+            "text": "Wake up for office in 4 hours.",
+            "time": "2:05 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "landing_replaced": "Gate kholne ke chakkar mein neend aur udd gayi.",
+      "id": "g176",
+      "rank_score": 85,
+      "rank_verdict": "The premise is mild and predictable on a card, while the morning alarm notification actually delivers the comedic turn.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "style": "notify",
+      "style_why": "fit 4, 1 of last 30; over card 2.2, tweet 3.1"
+    }
+  ]
+}

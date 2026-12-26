@@ -1,0 +1,84 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Rs 45,000 Rent, 400 AQI And 25-Minute Commute: Gurugram Resident's 'Luxury Living' Rant Goes Viral",
+      "context": "Brokers rebrand high-rent pollution pockets with resort vocabulary.",
+      "angle": "Calling a 400 AQI balcony good ventilation is just selling free smoky flavour at ₹45,000 a month.",
+      "landing_options": [
+        {
+          "line": "Khidki kholte hi free smoky flavour.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Broker ne isko open ventilation bola tha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar ke andar purifier ka alag rent.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "View mein sirf agla tower aur dhundh hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Broker ne isko \"luxury living\" bola tha.",
+        "₹45,000 rent. 400 AQI. 25 min sirf gate tak.",
+        "Khidki kholte hi free smoky flavour."
+      ],
+      "caption": "Every Gurugram broker describes fog and smog with the exact same voice.",
+      "trigger": "home",
+      "target": "landlord",
+      "structure": "list_collapse",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "gurugram broker rant",
+        "400 aqi living",
+        "ncr flat rent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUV3TWt3VWtGOU95NTFHYlUxeE5CNDc4d0NZQ0xtSzFxRDZOcVlJTFBCY2k0U0FvRFpDcUNtR2JBNW1RZmdnSElvWEVLUFN5cEtGZUtVeTJwZE1BWVlPclBBRDBWVmluWVBHSUw5N0EtUC1NWVhVMzFxMllXNzUtV1ZHSGxESHF5VnFlWFYyMkVkb1JpZXF3VDVURHJ3UmQxdTZSRTBZZERKeUtCUm5HNl9laTRLVkdmXzA0UkJhdGNodTFFTktuV0hjdzNGaUc4U096czR5MmRHX0J2SUE?oc=5",
+      "tweet": {
+        "setup": "Paid Rs 45,000 for a luxury flat with balcony.",
+        "punch": "Opened the window and got free smoky flavour."
+      },
+      "comments": {
+        "source": "NCR Rent Watch",
+        "post": "Rs 45,000 rent, 400 AQI, 25 min just to reach the main road.",
+        "items": [
+          {
+            "user": "kabir.s_92",
+            "text": "Broker calls this open ventilation",
+            "reply": false
+          },
+          {
+            "user": "priya_31",
+            "text": "Ghar mein bonfire bina lakdi ke",
+            "reply": false
+          },
+          {
+            "user": "sid_gurgaon",
+            "text": "Main road tak jaane ka alag rent do",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g177",
+      "rank_score": 83,
+      "rank_verdict": "The 25-minute gate commute in slide 2 goes nowhere and feels orphaned from the air-pollution punchline.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 3
+      },
+      "style": "comments",
+      "style_why": "fit 3, 4 of last 30; over card 2.3, tweet 3.1"
+    }
+  ]
+}
