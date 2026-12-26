@@ -1,0 +1,411 @@
+{
+  "generated_at": "20261226-150601",
+  "model": "gemini-3.5-flash-lite",
+  "accepted": [],
+  "rejected": [
+    {
+      "trend": "ISN Exclusive: Flipkart doubles platform fee to Rs 10 per order, twice Amazon’s charge",
+      "context": "Every small transaction now carries an administrative toll that adds up silently over a month.",
+      "angle": "Every platform fee collects its own tiny toll until checking out costs more than the item.",
+      "landing_options": [
+        {
+          "line": "Convenience fee.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Platform fee for letting you buy things.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Cart value: ₹299. Delivery: ₹40. Platform fee: ₹10. Sanity: gone.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Baaki sab theek hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Cart value: ₹299.",
+        "Delivery fee — ₹40.\nPlatform fee — ₹10.\nHandling fee — ₹5.",
+        "Convenience fee."
+      ],
+      "caption": "Every family has one person who calculates the shipping charge down to the last rupee.",
+      "trigger": "upi",
+      "target": "app",
+      "structure": "escalating_list",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "platform fee",
+        "online shopping",
+        "india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa3lJTkZ1dWFBb0xUc1pmQWlaY2czSDQ4ZVliT0Q5Y2txSUhKZWttY0ItSkFFTURlbUZVVll5WG5zT1JZb01TQUM0V2pQRTV3STJIOWprSmhMSC1PeGJ4QmdRd2lHU2l0VHpNQ3FxN1NWS2NMejl0TVg4U3VqMWJ2VjUxRVFTSU0xNUdiVUNraGFtclRzOV9VREpfTG9ZS0wtUGZBbTdXYmxCRU5nQTUtemNSYjgyNHRzZ2ZSMjVvbHBvQUs3b3fSAcYBQVVfeXFMT2t5SU5GdXVhQW9MVHNaZkFpWmNnM0g0OGVZYk9EOWNrcUlISmVrbWNCLUpBRU1EZW1GVVZZeVhuc09SWW9NU0FDNFdqUEU1d0kySDlqa0poTEgtT3hieEJnUXdpR1NpdFR6TUNxcTdTVktjTHo5dE1YOFN1ajFidlY1MUVRU0lNMTVHYlVDa2hhbXJUczlfVURKX0xvWUtMLVBmQW03V2JsQkVOZ0E1LXpjUmI4MjR0c2dmUjI1b2xwb0FLN293?oc=5",
+      "tweet": {
+        "setup": "Cart value: ₹299. Platform fee: ₹10.",
+        "punch": "Convenience fee."
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-3.5-flash-lite",
+      "_gate_failures": [
+        "4 prices in one post (₹299, ₹40, ₹10, ₹5) — the reader has to do arithmetic to reach the joke. One figure, alone, does the work",
+        "keywords must be at least 2 words — a one-word tag is a head term this account cannot rank in: 'india'"
+      ]
+    },
+    {
+      "trend": "Rs 45,000 Rent, 400 AQI And 25-Minute Commute: Gurugram Resident's 'Luxury Living' Rant Goes Viral",
+      "context": "Urban rent and air quality have reached levels where basic survival is marketed as luxury.",
+      "angle": "Paying high rent for bad air is treated as a premium lifestyle choice.",
+      "landing_options": [
+        {
+          "line": "Luxury living.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Deposit non-refundable.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Balcony views of the expressway.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Thoda adjust kar lo.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Rent: ₹45,000.\nAQI: 400.\nBalcony: one.",
+        "Air purifier running at max speed 24 hours.",
+        "Luxury living."
+      ],
+      "caption": "Whose flatmate sends screenshots of the air quality index every morning?",
+      "trigger": "rent",
+      "target": "landlord",
+      "structure": "receipt",
+      "move": "absurd_comparative",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "real estate",
+        "middle class",
+        "gurugram rent"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUV3TWt3VWtGOU95NTFHYlUxeE5CNDc4d0NZQ0xtSzFxRDZOcVlJTFBCY2k0U0FvRFpDcUNtR2JBNW1RZmdnSElvWEVLUFN5cEtGZUtVeTJwZE1BWVlPclBBRDBWVmluWVBHSUw5N0EtUC1NWVhVMzFxMllXNzUtV1ZHSGxESHF5VnFlWFYyMkVkb1JpZXF3VDVURHJ3UmQxdTZSRTBZZERKeUtCUm5HNl9laTRLVkdmXzA0UkJhdGNodTFFTktuV0hjdzNGaUc4U096czR5MmRHX0J2SUE?oc=5",
+      "tweet": {
+        "setup": "Rent ₹45,000. AQI 400. Balcony one.",
+        "punch": "Luxury living."
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-3.5-flash-lite",
+      "_gate_failures": [
+        "keywords are banned head terms, too broad to reach anybody from: 'real estate', 'middle class'"
+      ]
+    },
+    {
+      "trend": "Petrol, sleep and salary among India's most unusual Zepto searches in 2026",
+      "context": "Quick commerce apps are now used to search for things that cannot possibly be delivered in 10 minutes.",
+      "angle": "When you need sleep or a salary update so desperately you try adding it to cart.",
+      "landing_options": [
+        {
+          "line": "Delivery in 10 minutes.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Out of stock.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Item not deliverable in your location.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Settle ho ja.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Searching quick delivery app for sleep and salary.",
+        "Riders dispatched with emotional support.",
+        "Out of stock."
+      ],
+      "caption": "Tag someone who would check if mental peace is available for instant delivery.",
+      "trigger": "corporate",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "office humor",
+        "mental health",
+        "lifestyle"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjQtWEk2SVViQzU1ZWZYMmN1SzhNOWJCNnpmclVCa2VNaTBpc1N4cnowUlVLUlBCZ2NWbkZOTFF4VkU5ZWxRZW5iLUtwNHhhazFrRkE2UWJzLWVrQndSVW90TG1TYVgzZVNLVi12bHJFeVdMU2pYN0pTWlBocklaUmw1XzBaazZBdUZHUmNPWHRsVDdxcllaRl9PZzh4T0hDNDFmMi1Ca0U4SU9qZnpzN2RULXV0dFdLSkQwTzMwWQ?oc=5",
+      "tweet": {
+        "setup": "Searching quick delivery app for sleep and salary.",
+        "punch": "Out of stock."
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-3.5-flash-lite",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic",
+        "keywords must be at least 2 words — a one-word tag is a head term this account cannot rank in: 'lifestyle'"
+      ]
+    },
+    {
+      "trend": "India's IT workforce is getting older as fresher hiring loses ground to AI-era demand",
+      "context": "The junior roles are shrinking while senior engineers watch AI tools write basic loops.",
+      "angle": "Companies replace juniors with algorithms while expecting seniors to manage the fallout.",
+      "landing_options": [
+        {
+          "line": "Digital transformation.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Client escalation.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Experience counts.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Sab chalta hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Freshers hired in 2021 now called senior mentors.",
+        "AI writing the code.\nManager scheduling the sync.",
+        "Digital transformation."
+      ],
+      "caption": "Every office has one tech lead who has not written a clean line of code since 2019.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "artificial intelligence",
+        "career advice",
+        "office humor"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb2JPUzE3eUNrS0tYMU9EWUN1dmloN3p4aE1zVkhhVWJ3Y3VtdFJNMmVSSXVwSWJUbzAwRVkxODRfYlFubmhVdGxtNEdhWjNTd3dFTFJtbHV6aWZVUW9URmVTTGlobHcza1RjTk9SbnI5VFBGa3dPOGNHS1dmZjJvYnRhSzhmWFdlcTdYcEp3MUp4MHpqbkR1V1dzaWk0MWRiVDNlaHZfWV9ad04tYTc4RlBtMVFzSWZzMzlieTgzR2ZYQ2hsdC0xRmZnMTJpcW5EMWs4enROTGM5c3ExeVdEazVITnI4am0wNHJBNTZR0gHzAUFVX3lxTFBDTDdvZllIclRaNldSYXlnQl92X1hhYlhuYTZjSzJoVVFsLXNrZUtBVktELU1aZ0hXTnhCeERhRG1zOGVoY2xvaXV0RDcxX3JaWHhJWkE5bExsVWxKaExxN0pJTUVVOGJPMjdPS3NZZXMwclpkS0JHNlkyZlFDaS1lVHdzNDdoMHgtWW96S2d0MGs0dUJhVEctVGtXbFZMbExJRklQakU0N05nSUZVc2hwX2stUk1HZ3NRVDVuXzVJUDdGeFdiU1oxRjRTNmNSZFl1TlVaQ2wzY1k3S2JCOXpJYUk1djJLYllwVk9sUEZjVWtNaw?oc=5",
+      "tweet": {
+        "setup": "AI writing the code. Manager scheduling the sync.",
+        "punch": "Digital transformation."
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-3.5-flash-lite",
+      "_gate_failures": [
+        "keywords are banned head terms, too broad to reach anybody from: 'artificial intelligence', 'career advice', 'office humor'"
+      ]
+    },
+    {
+      "trend": "Amazon founder is building AI parenting app to help parents raise smarter children",
+      "context": "Tech billionaires who automated commerce now want to algorithmically optimize toddler upbringing.",
+      "angle": "Parenting is now treated as a software product requiring constant feature updates.",
+      "landing_options": [
+        {
+          "line": "Beta testing.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Please check your network connection.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Update available.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Log kya kahenge.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "AI app for raising smarter children launched.",
+        "Child asking for juice.\nApp suggesting cognitive behavioural alignment.",
+        "Beta testing."
+      ],
+      "caption": "Every family has a relative who forwards unsolicited parenting advice from tech billionaires.",
+      "trigger": "parents",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "parenting",
+        "artificial intelligence",
+        "family pressure"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDV0eU5jcHBiWHVjb09SMkk3N2dPVV8zUkd3VDgxQlZvS25mLXMwbzdlZmg4aTBiSVFtdDk0N0stLTdnb2NYR2puU0M3TDJScDdNeXo2YXNDR3RqSWszb0h2YzN0VTlDdlY5OVJhRXdNYzVfMThhemVmWGM2ZlExY3RodDRJNy1aYTJwRlBoUVljbkg0aUhQcXNhRzF6TkY3WVBqb3dhWXBPZkJ2QkFyQlgyOWhNMTNoSG9RQkRKdmJnUW9RWlFxbmk3a2s4VzU5NUJuY3VaUTVfZ0tHcUJka1EtLXZrRkdy?oc=5",
+      "tweet": {
+        "setup": "AI app for raising smarter children launched.",
+        "punch": "Beta testing."
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-3.5-flash-lite",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic",
+        "keywords must be at least 2 words — a one-word tag is a head term this account cannot rank in: 'parenting'"
+      ]
+    },
+    {
+      "trend": "Carlsberg India IPO Listing to Set the Stage for Alcohol Industry IPO Wave Amid Premiumisation Boom",
+      "context": "Even weekend relaxation is financialised through public market listings and consumer trends.",
+      "angle": "Drinking away corporate stress is now classified as supporting consumer premiumisation.",
+      "landing_options": [
+        {
+          "line": "Long-term investment.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Quarterly earnings report.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Institutional holding.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Thoda compromise karna padta hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Friday night plan classified as consumer premiumisation.",
+        "Checking portfolio while waiting for the bill.",
+        "Long-term investment."
+      ],
+      "caption": "Send this to someone whose entire investment thesis is based on weekend plans.",
+      "trigger": "upi",
+      "target": "market",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "middle class",
+        "lifestyle",
+        "humor"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHI1TmY0dnFOLVhEY19UbmRjaGtUN1Bzd1lvcTgyaHRINzVNNXJxZmZMcHNsQUtYSk1RRkRpYTA0U281S3RDS1BReVhKcHBHbnd5dXBrVjZZUU5xWFZDTFlPU196M2c0X2pESzVmZk5tSDNTZTVPR3ZTeHNta2RIWGRJcksyS1BnSTI4NTRLcjEwTnE4OVJLem42RXU4TmdrbW9NbWpjNFVxN1Ju?oc=5",
+      "tweet": {
+        "setup": "Friday plan classified as consumer premiumisation.",
+        "punch": "Long-term investment."
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-3.5-flash-lite",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic",
+        "keywords must be at least 2 words — a one-word tag is a head term this account cannot rank in: 'lifestyle', 'humor'"
+      ]
+    },
+    {
+      "trend": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
+      "context": "Every market correction makes people pretend they understand long-term semiconductor supply chains.",
+      "angle": "Opening the portfolio 14 times on a red day does not change the ticker.",
+      "landing_options": [
+        {
+          "line": "Long-term investor.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Market sentiment update.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Portfolio down 8%.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Settle ho ja.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Market red. Opened portfolio 14 times today.",
+        "Reading semiconductor analysis on LinkedIn.",
+        "Long-term investor."
+      ],
+      "caption": "Every group chat has one person giving unsolicited stock advice after a 2% market drop.",
+      "trigger": "corporate",
+      "target": "self",
+      "structure": "list_collapse",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": false,
+      "keywords": [
+        "middle class",
+        "lifestyle",
+        "humor"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1NESFNlbV9KZGdncDdLNVVwNFBsQXdwN1c4NUVEWk0waFI1UEIydTNWYUhNQ1podXJJZGZCRU16ZFk1eGxDX2c0WmJCZVJRVWJNUjhMZTBqeXNFc2xUS2Rxd0VRYU9rR05xc1VyMVJwaWNZcWZoQWNvdDFKUlp4ZENyNloyUk9sazZudHFRd25QMm4wTmQyYVF6TWlZMUptcUxEano0OA?oc=5",
+      "tweet": {
+        "setup": "Market red. Opened portfolio 14 times today.",
+        "punch": "Long-term investor."
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-3.5-flash-lite",
+      "_gate_failures": [
+        "keywords must be at least 2 words — a one-word tag is a head term this account cannot rank in: 'lifestyle', 'humor'"
+      ]
+    },
+    {
+      "trend": "Fintech stocks decline as govt says proposed UPI MDR rollout remains deferred",
+      "context": "Regulatory announcements about merchant discount rates send fintech shares into a spiral.",
+      "angle": "Free UPI transactions remain free while everyone panics about imaginary fees.",
+      "landing_options": [
+        {
+          "line": "System update.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Transaction successful.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Zero charges apply.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Sab chalta hai.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Fintech stocks drop 4% on policy update.",
+        "Transferring ₹40 via UPI for a cup of tea.",
+        "System update."
+      ],
+      "caption": "Tag someone who checks payment gateway news before buying a roadside samosa.",
+      "trigger": "upi",
+      "target": "bank",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "middle class",
+        "upi",
+        "humor"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZk9LUkF0UkNOT2hwS2MwU1FQOWdHOWlSMktITTNIelZpaEJpd2lwV3pPdXV3RTZjT1RrZ0RGTG5VQ2twSXB1b2ctbEJlbjZyTzFzVzQtVUxCaXVBMmFMUXBlSEdNV2pydml1NmJTX1k1SUU2dWI4WjcxTzhpZ19XdWM2Wnhkd2NVcnFFZmpYQk04ODdpci16WXVOY2NabTNHZzN3NGtzZ2d5VVZvai15eHM5MjE1MVliNDAyOXJvU21NaTZPejJhcFVNRl83cEJaaEx1a05LOHBvZ9IB2gFBVV95cUxQZk9LUkF0UkNOT2hwS2MwU1FQOWdHOWlSMktITTNIelZpaEJpd2lwV3pPdXV3RTZjT1RrZ0RGTG5VQ2twSXB1b2ctbEJlbjZyTzFzVzQtVUxCaXVBMmFMUXBlSEdNV2pydml1NmJTX1k1SUU2dWI4WjcxTzhpZ19XdWM2Wnhkd2NVcnFFZmpYQk04ODdpci16WXVOY2NabTNHZzN3NGtzZ2d5VVZvai15eHM5MjE1MVliNDAyOXJvU21NaTZPejJhcFVNRl83cEJaaEx1a05LOHBvZw?oc=5",
+      "tweet": {
+        "setup": "Fintech stocks drop 4% on policy update.",
+        "punch": "System update."
+      },
+      "created_at": "2026-12-26",
+      "model": "gemini-3.5-flash-lite",
+      "_gate_failures": [
+        "keywords must be at least 2 words — a one-word tag is a head term this account cannot rank in: 'upi', 'humor'"
+      ]
+    }
+  ]
+}
