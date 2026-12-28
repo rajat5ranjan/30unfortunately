@@ -1,0 +1,83 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Zepto sees 70 per cent year-on-year growth in Christmas product sales, says CEO Aadit Palicha",
+      "context": "Quick-commerce festive spikes are powered by 30-year-olds ordering emergency Secret Santa mugs twelve minutes before the office party.",
+      "angle": "Ten-minute delivery has turned Christmas shopping into a panicked elevator-lobby transaction before an HR event.",
+      "landing_options": [
+        {
+          "line": "Santa bhi ab 10 minute mein aa raha hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Tera gift abhi bhi traffic mein hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "10 minute mein mug aur candle dono aa gaye.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Gift se zyada toh surge fee lag gayi.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "HR: Aaj 11 baje Secret Santa gift exchange hai.",
+        "10:48 AM: Delivery app pe coffee mug order kiya.",
+        "Santa bhi ab 10 minute mein aa raha hai."
+      ],
+      "caption": "Every office has three people receiving the exact same scented candle from a 10-minute delivery bag. 🎅",
+      "trigger": "festivals",
+      "target": "HR",
+      "structure": "dialogue",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "secret santa",
+        "office christmas",
+        "quick commerce"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySdIBhwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySQ?oc=5",
+      "tweet": {
+        "setup": "HR scheduled Secret Santa at 11 AM.",
+        "punch": "At 10:48 AM half the office ordered coffee mugs on 10-minute delivery."
+      },
+      "chat": {
+        "title": "Team Phoenix - Official",
+        "messages": [
+          {
+            "from": "HR - Priya",
+            "text": "Reminder: Secret Santa exchange starts in 15 mins!",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Bhai koi lobby se mera brown bag le aana",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Same bag mein mera scented candle bhi hoga",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g181",
+      "rank_score": 89,
+      "rank_verdict": "Great specific setup, but the card ending only summarizes the premise while the chat rendition delivers the actual laugh.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 7 of last 30; over card 2.3, tweet 3.0"
+    }
+  ]
+}

@@ -1,0 +1,1236 @@
+{
+  "generated_at": "20261228-190258",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "Sensex Today Trades Lower | Nifty Below 25,200 | HDFC Bank & TCS Top Losers",
+      "context": "A single trading session compresses an entire decade of financial ambition into six hours of silent regret.",
+      "angle": "By 3:30 PM on a red day, every speculative bet is suddenly reclassified as retirement money for 2040.",
+      "landing_options": [
+        {
+          "line": "3:30 PM: Yeh paisa 2040 ke liye tha.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "3:30 PM: Papa ke FD wale paper dhoondh raha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Raat 9 baje: Gold hi sahi tha, Mummy.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "3:30 PM: Main paisa dekhta hi nahi hoon.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "9:15 AM: Aaj ₹10,000 double karenge.",
+        "1:00 PM: Hold karna seekhna padega.",
+        "3:30 PM: Yeh paisa 2040 ke liye tha."
+      ],
+      "caption": "You know who paused their SIP this week and unpaused it twice before Friday.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "definition_drift",
+      "move": "compression",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "intraday trading",
+        "fixed deposit",
+        "stock market"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHhjWFp4c0V1SmdLbF9Nc3lUNWRJOGl5YU5BaG5yM2VQalc2UGU1alNKQTY4WThZcjdxY0wxQlU4MUloU3U1cDNuX3pJdXl0UkNUUHpkQjFOLTdBX2FUVThDUDNya2ZHYS1CUmJLWWljTHNsWEFQUVJTcTR3UnNCd1FHbnVBTTJwWXNkMF9wLWU1YXdhZVdJdGhBTUcxckVIclVWR2dSblUtczZPajdmMjBCdEpzNEpqbU9DOUFlZWlhVVc0NXlabWdHTDI?oc=5",
+      "tweet": {
+        "setup": "9:15 AM: Today I am going to double Rs 10,000.",
+        "punch": "3:30 PM: This money was always meant for 2040."
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "comments dropped: 188 characters on screen (max 170) — people leave a reel at ~4s"
+      ],
+      "_score": 108,
+      "_judge": "Much tighter than post 10 with real market-hour timestamps, though it still leans on a familiar finance trope.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 5,
+        "voice": 3,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Infosys salary hike: How much increment can employees expect in January?",
+      "context": "Every newspaper headline about an IT increment makes extended family assume you are suddenly rich enough to buy property and throw a party.",
+      "angle": "Your aunts read about a single-digit January increment and start planning your 3 BHK down payment and celebratory sweets.",
+      "landing_options": [
+        {
+          "line": "Hike 5% hai, par mithai sabko chahiye.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Mausi ko lagta hai ab flat khareed lunga.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Increment se zyada society maintenance badh gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Itne mein toh sirf ek Goa cancel hoga.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Bua: Paper mein aaya January mein hike milega.",
+        "Mausi: Ab toh 3 BHK le hi lo, beta.",
+        "Hike 5% hai, par mithai sabko chahiye."
+      ],
+      "caption": "Send this to the cousin whose aunts track their company's appraisal news closer than HR does.",
+      "trigger": "relatives",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "salary hike",
+        "january appraisal",
+        "indian relatives"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck93MVZza3loMmdwc01QX2ZlMlJadHdzNGZ1aWlmejNfY3p1cm00dFU4WnpsZ2hXNWpDUU81aVdYMGh3SlQyeXRjZ05ScGE1WmQ4cGFfblZhaGpwRnhaSDR5RUltRFpDRnYyTzI1bWJyaFdVSG1TX1FlYnBiMW1vQnJPTU9jVDR6VW44czExeWY2elRCODZtMy1INk1DZU92U1R2SVk2SWp6SElVekotWHVPZFl6REdianJ6ZXZ1akUzWDJSVG9xQXA4bEF0a3VOdWpTZmhVUk11Mm_SAdsBQVVfeXFMTnJPdzFWc2t5aDJncHNNUF9mZTJSWnR3czRmdWlpZnozX2N6dXJtNHRVOFp6bGdoVzVqQ1FPNWlXWDBod0pUMnl0Y2dOUnBhNVpkOHBhX25WYWhqcEZ4Wkg0eUVJbURaQ0Z2Mk8yNW1icmhXVUhtU19RZWJwYjFtb0JyT01PY1Q0elVuOHMxMXlmNnpUQjg2bTMtSDZNQ2VPdlNUdklZNklqekhJVXpKLVh1T2RZekRHYmpyemV2dWpFM1gyUlRvcUFwOGxBdGt1TnVqU2ZoVVJNdTJv?oc=5",
+      "tweet": {
+        "setup": "News articles predicted a January IT salary hike.",
+        "punch": "My aunt called asking when I am buying a 3 BHK with my 5% raise."
+      },
+      "chat": {
+        "title": "Sharma Parivaar",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "Beta news dekhi, January mein salary badh rahi hai!",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Mausi",
+            "text": "Party kab de rahe ho?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mausi 5% hike hai, rent 10% badh chuka",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 94,
+      "_judge": "Slide two's 3 BHK escalation is funnier than the ending, and the opening line is too flat to hook a swipe.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "P2P Crypto Trading in India: Income Tax, 1% TDS and GST Rules",
+      "context": "Parents see one cryptic bank SMS about TDS on an online transfer and immediately assume their child is under federal investigation.",
+      "angle": "Explaining peer-to-peer tax deductions to your father turns every future UPI transfer into a household audit.",
+      "landing_options": [
+        {
+          "line": "Ab har UPI pe Papa audit karte hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Papa ko lagta hai main smuggling kar raha hoon.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Papa bole: Chup chaap FD kara le.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ghar pe sabko lagta hai raid padne wali hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "\"Beta, yeh 1% TDS kis cheez ka kata hai?\"",
+        "\"Papa woh P2P trade tha, online wala.\"",
+        "Ab har UPI pe Papa audit karte hain."
+      ],
+      "caption": "Somebody you know still hides their trading app folder whenever Papa asks to see the phone. 😅",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "upi audit",
+        "crypto tax",
+        "indian parents"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEJvSzNtRUJaQmFPbUs1dkk0U2hVZXExcm1pOTFnN3J0NHdFZWNVeFRpbFd3Wld1TFptN2o3Uk9FazlaRXZmRlFESFVtZGZ0Mm1kd0NTOFZ1Vi12cGpUeFRza2hBNC1ENXM0TzhudUtSenJsLS1VU3ZTR3lnWnJlQWQwTVBhaHJ5aHVueWotcTY2VmdUaUE?oc=5",
+      "tweet": {
+        "setup": "Tried explaining 1% P2P TDS to my father over dinner.",
+        "punch": "Now he inspects every Rs 40 tea payment like an auditor."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Yeh 1% TDS ka SMS kis cheez ka aaya hai?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa woh chhota P2P trade tha, rule hai",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Kal se sab paisa mummy ke account mein rakho",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 89,
+      "_judge": "The card ending is merely pleasant while the chat rendition actually has the funnier dad punchline.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Zepto sees 70 per cent year-on-year growth in Christmas product sales, says CEO Aadit Palicha",
+      "context": "Quick-commerce festive spikes are powered by 30-year-olds ordering emergency Secret Santa mugs twelve minutes before the office party.",
+      "angle": "Ten-minute delivery has turned Christmas shopping into a panicked elevator-lobby transaction before an HR event.",
+      "landing_options": [
+        {
+          "line": "Santa bhi ab 10 minute mein aa raha hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Tera gift abhi bhi traffic mein hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "10 minute mein mug aur candle dono aa gaye.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Gift se zyada toh surge fee lag gayi.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "HR: Aaj 11 baje Secret Santa gift exchange hai.",
+        "10:48 AM: Delivery app pe coffee mug order kiya.",
+        "Santa bhi ab 10 minute mein aa raha hai."
+      ],
+      "caption": "Every office has three people receiving the exact same scented candle from a 10-minute delivery bag. 🎅",
+      "trigger": "festivals",
+      "target": "HR",
+      "structure": "dialogue",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "secret santa",
+        "office christmas",
+        "quick commerce"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySdIBhwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySQ?oc=5",
+      "tweet": {
+        "setup": "HR scheduled Secret Santa at 11 AM.",
+        "punch": "At 10:48 AM half the office ordered coffee mugs on 10-minute delivery."
+      },
+      "chat": {
+        "title": "Team Phoenix - Official",
+        "messages": [
+          {
+            "from": "HR - Priya",
+            "text": "Reminder: Secret Santa exchange starts in 15 mins!",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Bhai koi lobby se mera brown bag le aana",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Same bag mein mera scented candle bhi hoga",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 89,
+      "_judge": "Great specific setup, but the card ending only summarizes the premise while the chat rendition delivers the actual laugh.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "context": "Thirty-year-olds in corporate India are watching teams shrink quietly while the same workload returns with an AI job title.",
+      "angle": "Companies fire four salaried staff and hire one AI specialist to do all four jobs under a shinier title.",
+      "landing_options": [
+        {
+          "line": "Reporting to: the bot you trained.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "You are the entire department now.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Salary: still the 2022 band.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Notice period: replaced by a prompt.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Company fired four people to hire one 'AI specialist.'",
+        "Job duties: do the work of all four.",
+        "Reporting to: the bot you trained."
+      ],
+      "caption": "You know who is currently doing the job of an entire six-person team from 2023.",
+      "trigger": "work",
+      "target": "HR",
+      "structure": "job_description",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "ai hiring",
+        "corporate layoffs",
+        "job market"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXBzWmQyWHBTcGRsdzRXMy1ackJvZVplTmVPR0c3dmtHMkdmRlJLbXB4N01xcTdSeGI5bGxhOEdQX0pMLW5KMWVXZ3FqRHJWUEFITXdwd1JweFA0WWx1eUZzVkFQM3ZXR2oxZEZtV3MtVTI2NXlNeU1LT2NJUVJyMEpkWDZDNG1hd0VLN245eS11OS10TEpOclUyaUVfT2dHTmY3WjlCRlZZekZLVG8xbWE0Ym9ZMmpGU0EtQlF0OUpGTXZXV2x0aDhMcm9PUdIB1gFBVV95cUxQekpQdFo1RHNyQ3YwTE5uUHJyU2NOSzBYdGZyRHo0WlRkbHJOT29WYW4zbGxtMUpqMzZxNFdDVzA4QlBCNzROZ09pQlBvc3oyN25SNGZFWkFxZ01ROG5JQlA4bzV3b1o5LTZvbl9EZXNzT3ZDbUl3WEZlSi1RU0Z2bEcyU3F2aFgxV1M3LXhNaFZ5TjI4UnVrcGpUa0RKa1IwWmx6NC1mSFQ5RS1wREduS0hjQ3cyLUZXQjBTczliMWp6SXRnc3docmF6c2RLSmJHN2tXUV93?oc=5",
+      "tweet": {
+        "setup": "My company froze hiring and opened one 'AI transformation' role.",
+        "punch": "It is literally the four jobs they quietly removed in April."
+      },
+      "comments": {
+        "source": "Tech Careers Daily",
+        "post": "Traditional hiring is flat, but AI roles are booming in 2026.",
+        "items": [
+          {
+            "user": "arjun_dev94",
+            "text": "1 AI role = 4 laid off teammates",
+            "reply": false
+          },
+          {
+            "user": "neha.product",
+            "text": "Same salary, three extra dashboards",
+            "reply": true
+          },
+          {
+            "user": "rohit_blr",
+            "text": "Booming means one guy prompting all night",
+            "reply": false
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 86,
+      "_judge": "Completely generic with zero Indian specificity, and the middle line states the obvious before the twist.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 2,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 2
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Zepto sees 70 per cent year-on-year growth in Christmas product sales, says CEO Aadit Palicha",
+      "context": "In your twenties festive shopping meant hours at a crowded market; in your thirties it is tapping buy from under a blanket.",
+      "angle": "At thirty-two even holiday magic arrives at the apartment gate asking for a four-digit OTP.",
+      "landing_options": [
+        {
+          "line": "Ab toh Santa bhi gate pe OTP maangta hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "8 minute mein aaya, par khane ka mann nahi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "32 pe festive shopping bhi ek chore hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Tree chhota ho gaya, delivery fee badi.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "22 pe Christmas: 4 ghante mall mein ghoomna.",
+        "32 pe: bistar se 10-minute app pe cake mangwana.",
+        "Ab toh Santa bhi gate pe OTP maangta hai."
+      ],
+      "caption": "You know who you are if your entire holiday shopping happened horizontally on a Sunday night.",
+      "trigger": "festivals",
+      "target": "self",
+      "structure": "then_now",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "christmas shopping",
+        "10 minute delivery",
+        "thirties life"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySdIBhwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySQ?oc=5",
+      "tweet": {
+        "setup": "At 22 I spent four hours at the mall for Christmas shopping.",
+        "punch": "At 32 even Santa calls from the gate asking for an OTP."
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 86,
+      "_judge": "Charming visual on the OTP line, though the 22-vs-32 framing is worn out and 'OTP' gets buried before 'maangta hai'.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Sensex Today Trades Lower | Nifty Below 25,200 | HDFC Bank & TCS Top Losers",
+      "context": "On a red market day, every 30-year-old checks their portfolio app 14 times and suddenly discovers a lifelong commitment to long-term investing.",
+      "angle": "People are aggressive daily traders at 9:30 AM and serene long-term investors by 3:30 PM on a red day.",
+      "landing_options": [
+        {
+          "line": "Shaam ko status: I am a long-term investor.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "App delete kar diya. Ab loss nahi dikhta.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Aaj se yeh paisa 2045 ke liye hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Subah trader tha, shaam ko philosopher.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Market 500 points gira. 14 baar app khol liya.",
+        "Subah group mein likha: aaj buy on dips.",
+        "Shaam ko status: I am a long-term investor."
+      ],
+      "caption": "Somebody in your friend circle quietly went from intraday genius to 'I don't even look at the app' today. 📉",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "whatsapp_forward",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock market crash",
+        "long term investor",
+        "portfolio app"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHhjWFp4c0V1SmdLbF9Nc3lUNWRJOGl5YU5BaG5yM2VQalc2UGU1alNKQTY4WThZcjdxY0wxQlU4MUloU3U1cDNuX3pJdXl0UkNUUHpkQjFOLTdBX2FUVThDUDNya2ZHYS1CUmJLWWljTHNsWEFQUVJTcTR3UnNCd1FHbnVBTTJwWXNkMF9wLWU1YXdhZVdJdGhBTUcxckVIclVWR2dSblUtczZPajdmMjBCdEpzNEpqbU9DOUFlZWlhVVc0NXlabWdHTDI?oc=5",
+      "tweet": {
+        "setup": "Checked my stock app 14 times on a red market day.",
+        "punch": "By 3 PM I suddenly became a long-term investor."
+      },
+      "chat": {
+        "title": "Bull Run Boys",
+        "messages": [
+          {
+            "from": "Aman",
+            "text": "Bhai aaj dip pe sab khareed lo",
+            "kind": "text"
+          },
+          {
+            "from": "Aman",
+            "text": "Aur gir gaya kya?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Tu toh short term tha na subah?",
+            "kind": "text"
+          },
+          {
+            "from": "Aman",
+            "text": "Nahi bhai, main 2040 ke liye khel raha hoon",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 85,
+      "_judge": "Relatable retail-trader coping, though the suddenly-a-long-term-investor punchline is a tired internet cliché.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "context": "With regular IT hiring stalled and only AI roles open, every 30-year-old engineer has quietly rebranded eight years of spreadsheets.",
+      "angle": "Both the candidate and the hiring manager know the AI experience on the resume is just an old spreadsheet with a new buzzword.",
+      "landing_options": [
+        {
+          "line": "Dono ko pata hai andar sirf Excel hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "2018 ka formula ab AI pipeline hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Offer letter mein bas 'Prompt' add hua hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "8 saal ka kaam bas rename ho gaya.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "HR: Aapke paas AI ka kitna experience hai?",
+        "Main: 8 saal se automation kar raha hoon.",
+        "Dono ko pata hai andar sirf Excel hai."
+      ],
+      "caption": "Send this to the colleague who added 'AI Strategy' to their profile this morning. 💼",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "interview",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "it jobs india",
+        "ai resume",
+        "tech interview"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXBzWmQyWHBTcGRsdzRXMy1ackJvZVplTmVPR0c3dmtHMkdmRlJLbXB4N01xcTdSeGI5bGxhOEdQX0pMLW5KMWVXZ3FqRHJWUEFITXdwd1JweFA0WWx1eUZzVkFQM3ZXR2oxZEZtV3MtVTI2NXlNeU1LT2NJUVJyMEpkWDZDNG1hd0VLN245eS11OS10TEpOclUyaUVfT2dHTmY3WjlCRlZZekZLVG8xbWE0Ym9ZMmpGU0EtQlF0OUpGTXZXV2x0aDhMcm9PUdIB1gFBVV95cUxQekpQdFo1RHNyQ3YwTE5uUHJyU2NOSzBYdGZyRHo0WlRkbHJOT29WYW4zbGxtMUpqMzZxNFdDVzA4QlBCNzROZ09pQlBvc3oyN25SNGZFWkFxZ01ROG5JQlA4bzV3b1o5LTZvbl9EZXNzT3ZDbUl3WEZlSi1RU0Z2bEcyU3F2aFgxV1M3LXhNaFZ5TjI4UnVrcGpUa0RKa1IwWmx6NC1mSFQ5RS1wREduS0hjQ3cyLUZXQjBTczliMWp6SXRnc3docmF6c2RLSmJHN2tXUV93?oc=5",
+      "tweet": {
+        "setup": "Interviewer asked if I have 5 years of AI workflow experience.",
+        "punch": "We both smiled and pretended my 2019 spreadsheet counts."
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 83,
+      "_judge": "Breaks the second-person rule with first-person dialogue and relies on an overused everything-is-Excel joke.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Infosys salary hike: How much increment can employees expect in January?",
+      "context": "Asking HR for an actual appraisal number gets you the same ticket-style non-answer as a delayed food order.",
+      "angle": "They promise the hike in January without ever specifying which year's January.",
+      "landing_options": [
+        {
+          "line": "January kis saal ka, yeh nahi likha.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ticket closed. Hike still under review.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mail ke neeche likha tha: Happy New Year.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Feedback mein mila: Be a team player.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "HR se poocha: January hike kitna aayega?",
+        "'Market conditions dekh ke email aayega.'",
+        "January kis saal ka, yeh nahi likha."
+      ],
+      "caption": "Send this to the teammate still refreshing their inbox for the appraisal mail. 📩",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "hr email",
+        "appraisal cycle",
+        "salary hike"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck93MVZza3loMmdwc01QX2ZlMlJadHdzNGZ1aWlmejNfY3p1cm00dFU4WnpsZ2hXNWpDUU81aVdYMGh3SlQyeXRjZ05ScGE1WmQ4cGFfblZhaGpwRnhaSDR5RUltRFpDRnYyTzI1bWJyaFdVSG1TX1FlYnBiMW1vQnJPTU9jVDR6VW44czExeWY2elRCODZtMy1INk1DZU92U1R2SVk2SWp6SElVekotWHVPZFl6REdianJ6ZXZ1akUzWDJSVG9xQXA4bEF0a3VOdWpTZmhVUk11Mm_SAdsBQVVfeXFMTnJPdzFWc2t5aDJncHNNUF9mZTJSWnR3czRmdWlpZnozX2N6dXJtNHRVOFp6bGdoVzVqQ1FPNWlXWDBod0pUMnl0Y2dOUnBhNVpkOHBhX25WYWhqcEZ4Wkg0eUVJbURaQ0Z2Mk8yNW1icmhXVUhtU19RZWJwYjFtb0JyT01PY1Q0elVuOHMxMXlmNnpUQjg2bTMtSDZNQ2VPdlNUdklZNklqekhJVXpKLVh1T2RZekRHYmpyemV2dWpFM1gyUlRvcUFwOGxBdGt1TnVqU2ZoVVJNdTJv?oc=5",
+      "tweet": {
+        "setup": "Asked HR when the January salary hike gets credited.",
+        "punch": "They replied with 'Soon' and never mentioned which year."
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "comments dropped: 186 characters on screen (max 170) — people leave a reel at ~4s"
+      ],
+      "_score": 81,
+      "_judge": "Decent corporate cynicism, but putting filler words last blunts the punch of 'kis saal ka'.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 3,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Sensex Today Trades Lower | Nifty Below 25,200 | HDFC Bank & TCS Top Losers",
+      "context": "Whenever the market drops, trading apps send calm philosophical messages to keep users from pulling out money.",
+      "angle": "The trading app preaches Zen patience during a crash because it earns brokerage whether you are green or red.",
+      "landing_options": [
+        {
+          "line": "The app is calm because it keeps the fee.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Your SIP is still due tomorrow morning.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Time to open the app a fifteenth time.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Nobody panics when it is somebody else's money.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Sensex is down and your portfolio app turns therapist.",
+        "'Stay calm. Think long term. Do not panic.'",
+        "The app is calm because it keeps the fee."
+      ],
+      "caption": "Send this to the friend getting daily mindfulness notifications from their brokerage app.",
+      "trigger": "stock_market",
+      "target": "app",
+      "structure": "list_collapse",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "red market day",
+        "trading app",
+        "sip investing"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHhjWFp4c0V1SmdLbF9Nc3lUNWRJOGl5YU5BaG5yM2VQalc2UGU1alNKQTY4WThZcjdxY0wxQlU4MUloU3U1cDNuX3pJdXl0UkNUUHpkQjFOLTdBX2FUVThDUDNya2ZHYS1CUmJLWWljTHNsWEFQUVJTcTR3UnNCd1FHbnVBTTJwWXNkMF9wLWU1YXdhZVdJdGhBTUcxckVIclVWR2dSblUtczZPajdmMjBCdEpzNEpqbU9DOUFlZWlhVVc0NXlabWdHTDI?oc=5",
+      "tweet": {
+        "setup": "Market crashed and my investment app sent a Zen quote.",
+        "punch": "Easy to preach patience when you charge fees on every click."
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "notify dropped: 172 characters on screen (max 170) — people leave a reel at ~4s"
+      ],
+      "_score": 70,
+      "_judge": "True and sharp, but reads like an explanatory observation with zero concrete numbers or brand texture.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 3,
+        "specificity": 2,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "context": "Silent layoffs rarely come with a memo anymore; they arrive as a long, friendly voice note from a manager blaming industry shifts.",
+      "angle": "Corporate jargon lets a manager deliver a four-minute layoff speech without ever saying the word layoff.",
+      "landing_options": [
+        {
+          "line": "4 minute baad samjha: layoff ko AI bolte hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Laptop Tuesday ko wapas lena tha.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "LinkedIn pe likhna padega: Exploring new chapters.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "240 second mein sirf tera role AI hua.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Manager ka 4 min voice note: 'Bro, sunn.'",
+        "'AI boom hai. Restructuring ho rahi hai.'",
+        "Laptop Tuesday ko wapas lena tha."
+      ],
+      "caption": "Anybody who gets a 'Quick 5 min sync?' invite on a Thursday afternoon knows this cold sweat.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "voice_note",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "silent layoffs",
+        "corporate voice note",
+        "indian it"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXBzWmQyWHBTcGRsdzRXMy1ackJvZVplTmVPR0c3dmtHMkdmRlJLbXB4N01xcTdSeGI5bGxhOEdQX0pMLW5KMWVXZ3FqRHJWUEFITXdwd1JweFA0WWx1eUZzVkFQM3ZXR2oxZEZtV3MtVTI2NXlNeU1LT2NJUVJyMEpkWDZDNG1hd0VLN245eS11OS10TEpOclUyaUVfT2dHTmY3WjlCRlZZekZLVG8xbWE0Ym9ZMmpGU0EtQlF0OUpGTXZXV2x0aDhMcm9PUdIB1gFBVV95cUxQekpQdFo1RHNyQ3YwTE5uUHJyU2NOSzBYdGZyRHo0WlRkbHJOT29WYW4zbGxtMUpqMzZxNFdDVzA4QlBCNzROZ09pQlBvc3oyN25SNGZFWkFxZ01ROG5JQlA4bzV3b1o5LTZvbl9EZXNzT3ZDbUl3WEZlSi1RU0Z2bEcyU3F2aFgxV1M3LXhNaFZ5TjI4UnVrcGpUa0RKa1IwWmx6NC1mSFQ5RS1wREduS0hjQ3cyLUZXQjBTczliMWp6SXRnc3docmF6c2RLSmJHN2tXUV93?oc=5",
+      "tweet": {
+        "setup": "My manager sent a 4-minute voice note about AI transformation.",
+        "punch": "By minute three I realised he was firing me."
+      },
+      "chat": {
+        "title": "Rakesh Sir",
+        "messages": [
+          {
+            "from": "Rakesh Sir",
+            "text": "4:18",
+            "kind": "voice"
+          },
+          {
+            "from": "Rakesh Sir",
+            "text": "Bro tough market, AI pivot hai, hope you understand",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sir laptop courier karu ya drop karu?",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "4 minute baad samjha: layoff ko AI bolte hain.",
+      "_score": 67,
+      "_judge": "The main card ending literally explains the joke instead of letting the chat laptop line land it.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 2,
+        "travels": 5,
+        "lands": 3,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Zepto sees 70 per cent year-on-year growth in Christmas product sales, says CEO Aadit Palicha",
+      "context": "Apps celebrate massive holiday sales growth built on late-night impulse orders by lonely or tired thirty-somethings.",
+      "angle": "Ten-minute delivery gets a holiday cake to your door in the middle of the night faster than your own friends ever show up.",
+      "landing_options": [
+        {
+          "line": "The rider arrived faster than your friends.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Twelve minutes later, you still feel 32.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Convenience costs more than the celebration.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "You paid for speed to eat cake alone.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "You ordered a Christmas cake in 10 minutes at midnight.",
+        "₹40 handling fee, 14 notifications, zero plans.",
+        "The rider arrived faster than your friends."
+      ],
+      "caption": "Send this to the friend who says 'on my way' while your midnight dessert order is already at the gate.",
+      "trigger": "friends",
+      "target": "platform",
+      "structure": "juxtaposition",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "midnight delivery",
+        "christmas cake",
+        "handling fee"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySdIBhwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySQ?oc=5",
+      "tweet": {
+        "setup": "Paid Rs 40 extra for 10-minute Christmas cake delivery.",
+        "punch": "The rider arrived two hours before my friends replied."
+      },
+      "notify": {
+        "time": "23:48",
+        "date": "Thursday, 24 December",
+        "items": [
+          {
+            "app": "delivery",
+            "title": "Order Confirmed",
+            "text": "Plum cake arriving in 9 mins. Rs 40 handling fee.",
+            "time": "11:39 PM"
+          },
+          {
+            "app": "delivery",
+            "title": "Rider at gate",
+            "text": "Your holiday order has arrived.",
+            "time": "11:48 PM"
+          },
+          {
+            "app": "messages",
+            "title": "Rohan",
+            "text": "Bro just leaving now, 40 mins max.",
+            "time": "11:48 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 62,
+      "_judge": "More bleak and sad than funny, and 'zero plans' in slide two contradicts having friends on the way in slide three.",
+      "_detail": {
+        "laugh": 1,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 2,
+        "plain": 4,
+        "playful": 1
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 3,
+        "notify": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "P2P Crypto Trading in India: Income Tax, 1% TDS and GST Rules",
+      "context": "Every 30-year-old has that one friend who preached crypto retirement in 2021 and now deals with compliance rules on every tiny trade.",
+      "angle": "The friend who promised generational wealth from digital coins now quietly sends bank fixed-deposit rates in the group chat.",
+      "landing_options": [
+        {
+          "line": "Rohan aaj: FD ka rate dekh, safe hai.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Ab woh sirf tax bachane ki tips deta hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "2021 mein millionaire tha, 2026 mein CA dhoondh raha hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Profit zero hai, par forms chaar bharne hain.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Rohan 2021: Bhai crypto le le, 30 pe retire.",
+        "2026: Har P2P trade pe 1% TDS aur GST.",
+        "Rohan aaj: FD ka rate dekh, safe hai."
+      ],
+      "caption": "Every group chat has one former crypto bro who now discusses senior citizen FD rates. 📊",
+      "trigger": "money",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "crypto tax india",
+        "p2p trading",
+        "tds rules"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEJvSzNtRUJaQmFPbUs1dkk0U2hVZXExcm1pOTFnN3J0NHdFZWNVeFRpbFd3Wld1TFptN2o3Uk9FazlaRXZmRlFESFVtZGZ0Mm1kd0NTOFZ1Vi12cGpUeFRza2hBNC1ENXM0TzhudUtSenJsLS1VU3ZTR3lnWnJlQWQwTVBhaHJ5aHVueWotcTY2VmdUaUE?oc=5",
+      "tweet": {
+        "setup": "My friend who promised crypto retirement in 2021 just texted me.",
+        "punch": "He asked if my bank is giving 7.2% on fixed deposits."
+      },
+      "chat": {
+        "title": "College Boys (Official)",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Bhai 1% TDS aur GST ke baad kuch bachta hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Vikram",
+            "text": "Tu toh 30 pe retire hone wala tha",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Woh chhod, post office scheme ka form dekha?",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 60,
+      "_judge": "Predictable crypto-to-FD arc written in third person instead of second person, with the punchline visible from slide one.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 2,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "P2P Crypto Trading in India: Income Tax, 1% TDS and GST Rules",
+      "context": "Even small peer-to-peer trades now trigger overlapping tax deductions and GST scrutiny for salaried thirty-somethings.",
+      "angle": "You still owe paperwork and tax deductions even when the trade barely paid for one dinner.",
+      "landing_options": [
+        {
+          "line": "Your profit is ours. Your loss is yours.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "You pay tax to prove you lost money.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Every click now comes with a chartered accountant.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The dinner is gone. The tax form stays.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "You sold ₹500 of crypto to pay for dinner.",
+        "1% TDS deducted. GST added. Notice queued.",
+        "The dinner is gone. The tax form stays."
+      ],
+      "caption": "Send this to the person still explaining blockchain at house parties while waiting for a tax refund.",
+      "trigger": "money",
+      "target": "bank",
+      "structure": "terms_and_conditions",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "crypto tds",
+        "gst crypto",
+        "tax notice"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEJvSzNtRUJaQmFPbUs1dkk0U2hVZXExcm1pOTFnN3J0NHdFZWNVeFRpbFd3Wld1TFptN2o3Uk9FazlaRXZmRlFESFVtZGZ0Mm1kd0NTOFZ1Vi12cGpUeFRza2hBNC1ENXM0TzhudUtSenJsLS1VU3ZTR3lnWnJlQWQwTVBhaHJ5aHVueWotcTY2VmdUaUE?oc=5",
+      "tweet": {
+        "setup": "Sold Rs 500 of crypto last month after TDS and GST rules.",
+        "punch": "Now I pay a chartered accountant to prove I made Rs 12."
+      },
+      "notify": {
+        "time": "10:15",
+        "date": "Tuesday, 12 May",
+        "items": [
+          {
+            "app": "upi",
+            "title": "Trade completed",
+            "text": "Rs 500 received from buyer.",
+            "time": "10:12 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Tax deduction alert",
+            "text": "1% TDS and service GST applied.",
+            "time": "10:13 AM"
+          },
+          {
+            "app": "mail",
+            "title": "Compliance reminder",
+            "text": "Please file your quarterly schedule by Friday.",
+            "time": "10:15 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Your profit is ours. Your loss is yours.",
+      "_score": 60,
+      "_judge": "Reads like a bitter tax-policy rant rather than a joke, and none of the landings deliver a real turn.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 3,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "Infosys salary hike: How much increment can employees expect in January?",
+      "context": "Waiting all year for a single-digit January increment only works if rent and groceries agree to wait with you.",
+      "angle": "By the time your delayed corporate hike arrives in January, your landlord has already claimed it twice over.",
+      "landing_options": [
+        {
+          "line": "Your landlord already spent your hike.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Hike: pending. Rent increase: live.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "January is just last April in a sweater.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Net raise: minus two grocery bills.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Your company promised a 6% hike in January.",
+        "Rent up 10%. Milk up ₹3. Groceries up 12%.",
+        "Your landlord already spent your hike."
+      ],
+      "caption": "Every salaried 30-year-old knows that appraisal math never survives the first rent renewal.",
+      "trigger": "money",
+      "target": "employer",
+      "structure": "receipt",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "rent inflation",
+        "salary increment",
+        "cost of living"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck93MVZza3loMmdwc01QX2ZlMlJadHdzNGZ1aWlmejNfY3p1cm00dFU4WnpsZ2hXNWpDUU81aVdYMGh3SlQyeXRjZ05ScGE1WmQ4cGFfblZhaGpwRnhaSDR5RUltRFpDRnYyTzI1bWJyaFdVSG1TX1FlYnBiMW1vQnJPTU9jVDR6VW44czExeWY2elRCODZtMy1INk1DZU92U1R2SVk2SWp6SElVekotWHVPZFl6REdianJ6ZXZ1akUzWDJSVG9xQXA4bEF0a3VOdWpTZmhVUk11Mm_SAdsBQVVfeXFMTnJPdzFWc2t5aDJncHNNUF9mZTJSWnR3czRmdWlpZnozX2N6dXJtNHRVOFp6bGdoVzVqQ1FPNWlXWDBod0pUMnl0Y2dOUnBhNVpkOHBhX25WYWhqcEZ4Wkg0eUVJbURaQ0Z2Mk8yNW1icmhXVUhtU19RZWJwYjFtb0JyT01PY1Q0elVuOHMxMXlmNnpUQjg2bTMtSDZNQ2VPdlNUdklZNklqekhJVXpKLVh1T2RZekRHYmpyemV2dWpFM1gyUlRvcUFwOGxBdGt1TnVqU2ZoVVJNdTJv?oc=5",
+      "tweet": {
+        "setup": "My company finally promised a 6% hike starting January.",
+        "punch": "My landlord raised the rent by 10% in October."
+      },
+      "notify": {
+        "time": "09:05",
+        "date": "Thursday, 1 January",
+        "items": [
+          {
+            "app": "work",
+            "title": "HR Portal",
+            "text": "Your 6% annual increment letter is ready.",
+            "time": "9:01 AM"
+          },
+          {
+            "app": "landlord",
+            "title": "Landlord Ji",
+            "text": "New year rent is Rs 35,000 from today.",
+            "time": "9:03 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Auto-debit alert",
+            "text": "Monthly rent paid. Salary hike absorbed.",
+            "time": "9:05 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 58,
+      "_judge": "A middle-slide math ledger leading to a bleak summary statement rather than a surprising punchline.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 2,
+        "plain": 4,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 2
+      },
+      "_penalty": 17
+    }
+  ],
+  "rejected": []
+}

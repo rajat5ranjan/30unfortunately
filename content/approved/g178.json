@@ -1,0 +1,62 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Sensex Today Trades Lower | Nifty Below 25,200 | HDFC Bank & TCS Top Losers",
+      "context": "A single trading session compresses an entire decade of financial ambition into six hours of silent regret.",
+      "angle": "By 3:30 PM on a red day, every speculative bet is suddenly reclassified as retirement money for 2040.",
+      "landing_options": [
+        {
+          "line": "3:30 PM: Yeh paisa 2040 ke liye tha.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "3:30 PM: Papa ke FD wale paper dhoondh raha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Raat 9 baje: Gold hi sahi tha, Mummy.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "3:30 PM: Main paisa dekhta hi nahi hoon.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "9:15 AM: Aaj ₹10,000 double karenge.",
+        "1:00 PM: Hold karna seekhna padega.",
+        "3:30 PM: Yeh paisa 2040 ke liye tha."
+      ],
+      "caption": "You know who paused their SIP this week and unpaused it twice before Friday.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "definition_drift",
+      "move": "compression",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "intraday trading",
+        "fixed deposit",
+        "stock market"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHhjWFp4c0V1SmdLbF9Nc3lUNWRJOGl5YU5BaG5yM2VQalc2UGU1alNKQTY4WThZcjdxY0wxQlU4MUloU3U1cDNuX3pJdXl0UkNUUHpkQjFOLTdBX2FUVThDUDNya2ZHYS1CUmJLWWljTHNsWEFQUVJTcTR3UnNCd1FHbnVBTTJwWXNkMF9wLWU1YXdhZVdJdGhBTUcxckVIclVWR2dSblUtczZPajdmMjBCdEpzNEpqbU9DOUFlZWlhVVc0NXlabWdHTDI?oc=5",
+      "tweet": {
+        "setup": "9:15 AM: Today I am going to double Rs 10,000.",
+        "punch": "3:30 PM: This money was always meant for 2040."
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g178",
+      "rank_score": 108,
+      "rank_verdict": "Much tighter than post 10 with real market-hour timestamps, though it still leans on a familiar finance trope.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3
+      },
+      "style": "card",
+      "style_why": "fit 4, 8 of last 30; over tweet 3.1"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Infosys salary hike: How much increment can employees expect in January?",
+      "context": "Every newspaper headline about an IT increment makes extended family assume you are suddenly rich enough to buy property and throw a party.",
+      "angle": "Your aunts read about a single-digit January increment and start planning your 3 BHK down payment and celebratory sweets.",
+      "landing_options": [
+        {
+          "line": "Hike 5% hai, par mithai sabko chahiye.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Mausi ko lagta hai ab flat khareed lunga.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Increment se zyada society maintenance badh gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Itne mein toh sirf ek Goa cancel hoga.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Bua: Paper mein aaya January mein hike milega.",
+        "Mausi: Ab toh 3 BHK le hi lo, beta.",
+        "Hike 5% hai, par mithai sabko chahiye."
+      ],
+      "caption": "Send this to the cousin whose aunts track their company's appraisal news closer than HR does.",
+      "trigger": "relatives",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "salary hike",
+        "january appraisal",
+        "indian relatives"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck93MVZza3loMmdwc01QX2ZlMlJadHdzNGZ1aWlmejNfY3p1cm00dFU4WnpsZ2hXNWpDUU81aVdYMGh3SlQyeXRjZ05ScGE1WmQ4cGFfblZhaGpwRnhaSDR5RUltRFpDRnYyTzI1bWJyaFdVSG1TX1FlYnBiMW1vQnJPTU9jVDR6VW44czExeWY2elRCODZtMy1INk1DZU92U1R2SVk2SWp6SElVekotWHVPZFl6REdianJ6ZXZ1akUzWDJSVG9xQXA4bEF0a3VOdWpTZmhVUk11Mm_SAdsBQVVfeXFMTnJPdzFWc2t5aDJncHNNUF9mZTJSWnR3czRmdWlpZnozX2N6dXJtNHRVOFp6bGdoVzVqQ1FPNWlXWDBod0pUMnl0Y2dOUnBhNVpkOHBhX25WYWhqcEZ4Wkg0eUVJbURaQ0Z2Mk8yNW1icmhXVUhtU19RZWJwYjFtb0JyT01PY1Q0elVuOHMxMXlmNnpUQjg2bTMtSDZNQ2VPdlNUdklZNklqekhJVXpKLVh1T2RZekRHYmpyemV2dWpFM1gyUlRvcUFwOGxBdGt1TnVqU2ZoVVJNdTJv?oc=5",
+      "tweet": {
+        "setup": "News articles predicted a January IT salary hike.",
+        "punch": "My aunt called asking when I am buying a 3 BHK with my 5% raise."
+      },
+      "chat": {
+        "title": "Sharma Parivaar",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "Beta news dekhi, January mein salary badh rahi hai!",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Mausi",
+            "text": "Party kab de rahe ho?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Mausi 5% hike hai, rent 10% badh chuka",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g179",
+      "rank_score": 94,
+      "rank_verdict": "Slide two's 3 BHK escalation is funnier than the ending, and the opening line is too flat to hook a swipe.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 3
+      },
+      "style": "tweet",
+      "style_why": "fit 3, 6 of last 30; over card 2.3, chat 2.8"
+    }
+  ]
+}

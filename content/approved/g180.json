@@ -1,0 +1,83 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "P2P Crypto Trading in India: Income Tax, 1% TDS and GST Rules",
+      "context": "Parents see one cryptic bank SMS about TDS on an online transfer and immediately assume their child is under federal investigation.",
+      "angle": "Explaining peer-to-peer tax deductions to your father turns every future UPI transfer into a household audit.",
+      "landing_options": [
+        {
+          "line": "Ab har UPI pe Papa audit karte hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Papa ko lagta hai main smuggling kar raha hoon.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Papa bole: Chup chaap FD kara le.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ghar pe sabko lagta hai raid padne wali hai.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "\"Beta, yeh 1% TDS kis cheez ka kata hai?\"",
+        "\"Papa woh P2P trade tha, online wala.\"",
+        "Ab har UPI pe Papa audit karte hain."
+      ],
+      "caption": "Somebody you know still hides their trading app folder whenever Papa asks to see the phone. 😅",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "upi audit",
+        "crypto tax",
+        "indian parents"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEJvSzNtRUJaQmFPbUs1dkk0U2hVZXExcm1pOTFnN3J0NHdFZWNVeFRpbFd3Wld1TFptN2o3Uk9FazlaRXZmRlFESFVtZGZ0Mm1kd0NTOFZ1Vi12cGpUeFRza2hBNC1ENXM0TzhudUtSenJsLS1VU3ZTR3lnWnJlQWQwTVBhaHJ5aHVueWotcTY2VmdUaUE?oc=5",
+      "tweet": {
+        "setup": "Tried explaining 1% P2P TDS to my father over dinner.",
+        "punch": "Now he inspects every Rs 40 tea payment like an auditor."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Yeh 1% TDS ka SMS kis cheez ka aaya hai?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa woh chhota P2P trade tha, rule hai",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Kal se sab paisa mummy ke account mein rakho",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-28",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g180",
+      "rank_score": 89,
+      "rank_verdict": "The card ending is merely pleasant while the chat rendition actually has the funnier dad punchline.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 7 of last 30; over card 2.3, tweet 3.0"
+    }
+  ]
+}
