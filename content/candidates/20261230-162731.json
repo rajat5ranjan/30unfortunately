@@ -1,0 +1,1896 @@
+{
+  "generated_at": "20261230-162731",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "context": "Silent layoffs arrive not with dramatic announcements, but with polite 15-minute calendar invites that have no agenda.",
+      "angle": "HR schedules a quarter-hour meeting and finishes a five-year job faster than a tea break.",
+      "landing_options": [
+        {
+          "line": "Itna chhota toh mera chai break bhi nahi hota.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Calendar invite pe kabhi goodbye nahi likha hota.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Laptop wapas lene ke liye bhi courier free hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Quick Sync mein kabhi good news nahi aati.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "HR ne invite bheja: \"Quick 15-Min Sync.\"",
+        "47-second call: \"We value your journey. Laptop kal jayega.\"",
+        "Itna chhota toh mera chai break bhi nahi hota."
+      ],
+      "caption": "Send this to whoever still panics whenever a random 15-minute invite pops up.",
+      "trigger": "work",
+      "target": "HR",
+      "structure": "voice_note",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "silent layoffs india",
+        "hr quick sync",
+        "it job market"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXBzWmQyWHBTcGRsdzRXMy1ackJvZVplTmVPR0c3dmtHMkdmRlJLbXB4N01xcTdSeGI5bGxhOEdQX0pMLW5KMWVXZ3FqRHJWUEFITXdwd1JweFA0WWx1eUZzVkFQM3ZXR2oxZEZtV3MtVTI2NXlNeU1LT2NJUVJyMEpkWDZDNG1hd0VLN245eS11OS10TEpOclUyaUVfT2dHTmY3WjlCRlZZekZLVG8xbWE0Ym9ZMmpGU0EtQlF0OUpGTXZXV2x0aDhMcm9PUdIB1gFBVV95cUxQekpQdFo1RHNyQ3YwTE5uUHJyU2NOSzBYdGZyRHo0WlRkbHJOT29WYW4zbGxtMUpqMzZxNFdDVzA4QlBCNzROZ09pQlBvc3oyN25SNGZFWkFxZ01ROG5JQlA4bzV3b1o5LTZvbl9EZXNzT3ZDbUl3WEZlSi1RU0Z2bEcyU3F2aFgxV1M3LXhNaFZ5TjI4UnVrcGpUa0RKa1IwWmx6NC1mSFQ5RS1wREduS0hjQ3cyLUZXQjBTczliMWp6SXRnc3docmF6c2RLSmJHN2tXUV93?oc=5",
+      "tweet": {
+        "setup": "Got a 15-minute calendar invite from HR called \"Quick Sync\".",
+        "punch": "They wrapped up 5 years in 47 seconds. Even my chai break is longer."
+      },
+      "notify": {
+        "time": "10:15",
+        "date": "Tuesday, 14 April",
+        "items": [
+          {
+            "app": "calendar",
+            "title": "Quick Sync",
+            "text": "HR - Priya invited you. Duration: 15 mins.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "work",
+            "title": "IT Helpdesk",
+            "text": "Your work email access has been paused.",
+            "time": "10:04 AM"
+          },
+          {
+            "app": "delivery",
+            "title": "Courier Pickup",
+            "text": "Laptop pickup scheduled for tomorrow 9 AM.",
+            "time": "10:15 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 121,
+      "_judge": "Brutally fast and universally understood by anyone who has survived a calendar invite.",
+      "_detail": {
+        "laugh": 5,
+        "share_trigger": 5,
+        "surprise": 5,
+        "specificity": 3,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Want a big fat wedding but short on guests? Delhi agencies are offering ‘rent-a-guest’ services, with men",
+      "context": "In your thirties, friends flake on simple dinners so often that hiring people to show up starts feeling strangely reliable.",
+      "angle": "Paying strangers to attend your wedding makes sense when your real friends cannot even commit to Friday coffee.",
+      "landing_options": [
+        {
+          "line": "Kam se kam rented guest cancel toh nahi karega.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Dost 8 baje flake karte hain, yeh 7 baje aayenge.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Paise deke bulao, toh bhabhi ko bhi pasand aayenge.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Asli dost sirf story pe react karte hain.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "30 ki umar mein 300 guest kahan se laayein?",
+        "Teen dost hain, woh bhi \"dekhte hain\" bolte hain.",
+        "Kam se kam rented guest cancel toh nahi karega."
+      ],
+      "caption": "Every friend who replies \"last minute batata hoon\" pushed Delhi to invent this service.",
+      "trigger": "friends",
+      "target": "relatives",
+      "structure": "wedding_invite",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "wedding guest delhi",
+        "flaky friends",
+        "thirty something"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVVBocXFVUFdfRlN1TnJJU001dElWcG1vekhKYk5HY0lkRUQ5Um9KNGpHbWVLNGNOczJHUmFuT0laWE5TNFEtRVZEcGg5YnJXRDFsdmswS3ZfMnNmeEp3NjF1M1EwaW12ajhtSEVudkNFcmdjc2VuakNDYTE3X2JIbzRGZXQxOXMxVWtIcVlMbjdYRURwdmlxdDBBSzZ5NVhrTU04cUNtVlI2WnZZNGV5WlkwZGFvRmFQUXhpQ1I1c3JVemtBc3ltbVQ2MWF1QjFqRWo1cHJ4VWhCa1dMQUFQQW52cTZoNWJ3RWlyQWtucFlUMXJWR1B1Vjd4OUFXNWR0RHNhUEQ2M1lHa3oteWd0TGdNTFdlU2l1RG9yWVk3ZzVuY21YV29KUmxXbmNNdC1MSUFGcUxiSdIBvAJBVV95cUxOZGdHby0wQVRDYTNvbXJkUGtwbFNVRFBJcXAzU2ZadDB4NHc1YUl3ZjJrRkc5dmR1T0gwOFZFNU51eS1FUXA4UHNlT25RYXh0TWFVYnM2cHJWeE5jaGFxcl96clNkallEQ1JwbHlpbEZWcTdFai1fUlVhVlVqRTVnVjVqb2hmdVFOSTFsZEg3VlVYMHIyQllweE9lVUVFRmp3cXRydmVOOG5xTUNVU3NrRUNKNTFQWlBvR2NWdEdmTlhJTU91bjF6V293V2lsMTdoaDBUVkhqekJKcTF6c0VnbjNSaGJQb0o3cmM0TFVUTnk1M1ZXNFBWQUExVTRSRzhORUh2aTVGVm9tMWhITVRFTk5XYjduTHlNV2lLdXNuRHpmcm5CaVpock5SdE9GUURTTk96amxydzhQdzBG?oc=5",
+      "tweet": {
+        "setup": "At 30, hiring fake wedding guests in Delhi actually makes sense.",
+        "punch": "My real friends can't even show up to dinner without cancelling."
+      },
+      "chat": {
+        "title": "School Friends (6 Missing 4 Ever!)",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Bhai meri shaadi mein sab aa rahe ho na?",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Yaar woh weekend thoda tight hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Riya",
+            "text": "Dekhte hain, last minute batati hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Theek hai, Delhi agency se 4 dost book kar raha.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 121,
+      "_judge": "Fantastic turn into wedding guest logistics that will get forwarded immediately.",
+      "_detail": {
+        "laugh": 5,
+        "share_trigger": 5,
+        "surprise": 5,
+        "specificity": 3,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation",
+      "context": "Older relatives hear crypto tax debates on news channels and imagine you are hiding lakhs in secret accounts.",
+      "angle": "Your aunts assume your ₹1,500 in dead coins is an offshore empire.",
+      "landing_options": [
+        {
+          "line": "Unke hisaab se aap Swiss bank chala rahe ho.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Woh coin ab aapki chai se bhi sasta hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ghar mein sabko lagta hai aap raid se bache ho.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Aapka digital gold ab chandi se kam hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Bua: \"TV pe 30% crypto tax bata rahe the.\"",
+        "Mausi: \"Haan, yeh bhi ₹1,500 daal ke chupa baitha hai.\"",
+        "Unke hisaab se aap Swiss bank chala rahe ho."
+      ],
+      "caption": "Whose family thinks buying two coins on an app makes you a wanted billionaire? 😅",
+      "trigger": "relatives",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "indian aunties gossip",
+        "crypto tax news",
+        "family whatsapp"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGZvWUlyY1hVUmVsdVRtQVVfWC1TVmVRZ3NlZklWYTY2SllEQUlHMVpZaHBILTVvSkxURm82Z1JNQ0dCOU54SUZLX0pFdnVDQjloR18zNlhsN3ZNZHNWNzQ0ejhxNDdVaEFrX0xCcEpaTWFBa05YcUlZbzhTeXd3VWVmdFFsQXVYdFdOVG5RMExoeVRCNjdnYy1neHl0WGNTQWg2SVI3blJiT0NEZi1neFlxUnZSSzRVRDFDbE8tNE9zWWJGS2FmUQ?oc=5",
+      "tweet": {
+        "setup": "My aunt saw \"30% crypto tax\" on TV and looked straight at me.",
+        "punch": "I have Rs 1,500 stuck in coins, she thinks I run a Swiss bank."
+      },
+      "chat": {
+        "title": "Parivaar Group",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "TV pe 30% crypto tax aa raha hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Yeh bhi coin kharidta tha na?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sirf Rs 1,500 lagaye the 2021 mein.",
+            "kind": "text"
+          },
+          {
+            "from": "Bua",
+            "text": "Beta ghar pe raid toh nahi padegi?",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 113,
+      "_judge": "This works because the rupee figure makes the aunt's panic absurd and instantly shareable.",
+      "_detail": {
+        "laugh": 5,
+        "share_trigger": 5,
+        "surprise": 5,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 4,
+        "lands": 5,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 5
+      },
+      "_penalty": 13
+    },
+    {
+      "trend": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027",
+      "context": "Every 30-year-old starts an SIP claiming a 15-year horizon until the first minor dip hits their phone screen.",
+      "angle": "You swore you wouldn't check your investments for a decade, then opened the app 14 times before lunch.",
+      "landing_options": [
+        {
+          "line": "Long-term investor ne aaj 14 baar app khola.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "15 saal ka plan ek Tuesday mein toot gaya.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "SIP pause karne ki ungli taiyaar hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Laal rang dekh ke bhookh bhi mar gayi.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "SIP karte waqt: \"15 saal tak dekhunga bhi nahi.\"",
+        "Market -1.5% gira. Har ghante refresh maara.",
+        "Long-term investor ne aaj 14 baar app khola."
+      ],
+      "caption": "Send this to the \"15-year horizon\" friend currently refreshing their app every twenty minutes.",
+      "trigger": "markets",
+      "target": "self",
+      "structure": "escalating_list",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "sip mutual fund",
+        "stock market red",
+        "long term investor"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamdQQWYwUXNvOU4tdlM2TnRvVXNmanNMeWhmUWFrMnlxVXJFZWU2bHpMSHBIbWZqZWoxN20xOE85UXcyYTFHX0FESG9kdGRrcVRHY3RlRk5XdDZnRFBIRjE5c2tBajhjRUZMNTdIUEh2UDluMHhfMm9CS210c3JnZlk4TjdUN2lfSk83SzhISE5nUGdFMC1PMm9fMnp0QVA2VDdPNzljelhaME5aX1RWdHVHdWlHVktFQ2s1cFdxNk1oQdIBygFBVV95cUxOYXItdWhzaEdKT1F3dDJudGJ4Rkl1MHJSbzZxUDNfWUZfRG1wZHVocjFhWmlqMGs0aU51STh5d0ZkZmNZbGdMM0hSeGFQcnRvTk4ydVlwOWxZamRoTkVWOU1YWjFkN25SWWUwbmxtblM2akJWc2R4cllfOW1vdGpDYk03QVBKemppY1dzWWotdnFCSlMyVkg2U3BYdzNRenNFMkRkaHM5VGR1RTIwUXZndWhaSHNpa1hsNFh5a0JMU2dPRkZueWRIWkJ3?oc=5",
+      "tweet": {
+        "setup": "Started an SIP promising not to check it for 15 years.",
+        "punch": "Market fell 1.5% today. I have opened the app 14 times since 9 AM."
+      },
+      "notify": {
+        "time": "15:35",
+        "date": "Thursday, 7 May",
+        "items": [
+          {
+            "app": "news",
+            "title": "Market Alert",
+            "text": "Crude hits $90, markets open in red.",
+            "time": "9:16 AM"
+          },
+          {
+            "app": "bank",
+            "title": "SIP Debited",
+            "text": "Rs 5,000 invested in your long-term fund.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "system",
+            "title": "Screen Time",
+            "text": "Trading app opened 14 times today.",
+            "time": "3:35 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 108,
+      "_judge": "Hits anyone with a mutual fund app right in their anxiety.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "New Year’s eve in Bengaluru: Traffic restrictions, extended metro timings, and security plan revealed",
+      "context": "At thirty in an Indian metro, New Year's Eve traffic advisories feel less like bad news and more like permission to stay in pyjamas.",
+      "angle": "You blame the road closures and cab surge, even though you wanted to be inside your blanket by 9 PM anyway.",
+      "landing_options": [
+        {
+          "line": "Bahar gaye toh New Year flyover pe shuru hoga.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Isse achha toh ghar pe garam chai pee lo.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Metro 2 baje tak hai, cab 4 baje aayegi.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Traffic advisory aapka best bahana hai.",
+          "mechanism": "reinterpretation"
+        }
+      ],
+      "slides": [
+        "31st December plan: 8 PM tak ghar pahunch jao.",
+        "Bengaluru roads band. Surge 4x. Rajai free hai.",
+        "Bahar gaye toh New Year flyover pe shuru hoga."
+      ],
+      "caption": "Every friend group has one person already using the traffic advisory to cancel NYE plans.",
+      "trigger": "commute",
+      "target": "self",
+      "structure": "juxtaposition",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "bengaluru traffic",
+        "new year eve",
+        "metro timings"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQS1Ua0ktUXlQX3dLeWFmM2J2NVNWTXRuNzB3cGgxV0U2YmpCNVFxdkpVUnNWejlsQmhGRktGdUxUdG1uSm5BOWx3LTFvNTc4SmdlNm9YQUROYXprSDlaVmlXQ2NxdGlCYnA0MEQyUEpzMXNkcTVkV3cxaHBWYmZ0UWVnN1ZIU0V2LVJqMndWWGJ2TUJRdUV4SExhSjJ1cGZfa0xhSExtSWRtM3NRMGdfcHJQaENHbFNTUjItaldydWtwYXhrMFQ5Ti1fSWtWYV9P0gHWAUFVX3lxTFByQzNRZ1BSQTFqSzlldXk0MEtoVjBrR3c3dlY4SzRMOEUtaXVPcVpiU1FLUDB4YWRpMDRVaHJBU2lpYzBrN2RXZDE4WGZoTF9FS1o4NUllVE1BX25sbVpSa2ZoVjdiaTdnVVNkT282N0liQjA2M1B6TU45Y1U2Rk1JaE5CMi1QYjZlV3BFaDA1U2U4Yk5FR05DazNWY1VWeHA0SXF0eHEtdmVndHJaVkJ6V25GRG1ld2NSdktHSUtONkZlbjExT1ZfeHlZcWUtSVpBQXlGNHc?oc=5",
+      "tweet": {
+        "setup": "New Year's Eve traffic advisory just dropped for the city.",
+        "punch": "Great excuse to cancel plans and celebrate inside my blanket."
+      },
+      "chat": {
+        "title": "Flat 302",
+        "messages": [
+          {
+            "from": "Kabir",
+            "text": "Bhai 31st ko main road chal rahe ho?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Traffic restrictions hain yaar, road band.",
+            "kind": "text"
+          },
+          {
+            "from": "Kabir",
+            "text": "Metro 2 AM tak chalegi aaj.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Rajai bhi 2 AM tak chalegi, main nahi aa raha.",
+            "kind": "text"
+          }
+        ]
+      },
+      "comments": {
+        "source": "City News Daily",
+        "post": "NYE advisory: Major roads closed from 8 PM. Metro extended.",
+        "items": [
+          {
+            "user": "vikram_b",
+            "text": "Thank you, great excuse to stay home"
+          },
+          {
+            "user": "meera.k",
+            "text": "Cab surge already cancelled my plan",
+            "reply": true
+          },
+          {
+            "user": "sid_31",
+            "text": "Still faster than regular Tuesday"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 103,
+      "_judge": "Instantly recognisable for anyone trapped in metro traffic, though slightly reliant on location.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4,
+        "comments": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "New Year’s eve in Bengaluru: Traffic restrictions, extended metro timings, and security plan revealed",
+      "context": "At thirty you pay thousands for a VIP New Year's pass only to discover the hardest part of the night is getting home.",
+      "angle": "Event companies sell luxury entry, while the exit at 1 AM turns into a footpath survival drill.",
+      "landing_options": [
+        {
+          "line": "Entry was VIP. Exit was a survival show.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "VIP means standing 45 minutes for an auto.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The real after-party is on the footpath.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Your shoes cost less than the cover charge.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "NYE pass: \"VIP Entry, Unlimited Starters, DJ Night.\"",
+        "12:30 AM: Cold paneer, 400 people, zero network.",
+        "Entry was VIP. Exit was a survival show."
+      ],
+      "caption": "Still recovering from that ₹5,000 \"VIP\" table from last year?",
+      "trigger": "commute",
+      "target": "marketing",
+      "structure": "whatsapp_forward",
+      "move": "the_question_with_one_answer",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "new year pass",
+        "vip club entry",
+        "cab surge"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQS1Ua0ktUXlQX3dLeWFmM2J2NVNWTXRuNzB3cGgxV0U2YmpCNVFxdkpVUnNWejlsQmhGRktGdUxUdG1uSm5BOWx3LTFvNTc4SmdlNm9YQUROYXprSDlaVmlXQ2NxdGlCYnA0MEQyUEpzMXNkcTVkV3cxaHBWYmZ0UWVnN1ZIU0V2LVJqMndWWGJ2TUJRdUV4SExhSjJ1cGZfa0xhSExtSWRtM3NRMGdfcHJQaENHbFNTUjItaldydWtwYXhrMFQ5Ti1fSWtWYV9P0gHWAUFVX3lxTFByQzNRZ1BSQTFqSzlldXk0MEtoVjBrR3c3dlY4SzRMOEUtaXVPcVpiU1FLUDB4YWRpMDRVaHJBU2lpYzBrN2RXZDE4WGZoTF9FS1o4NUllVE1BX25sbVpSa2ZoVjdiaTdnVVNkT282N0liQjA2M1B6TU45Y1U2Rk1JaE5CMi1QYjZlV3BFaDA1U2U4Yk5FR05DazNWY1VWeHA0SXF0eHEtdmVndHJaVkJ6V25GRG1ld2NSdktHSUtONkZlbjExT1ZfeHlZcWUtSVpBQXlGNHc?oc=5",
+      "tweet": {
+        "setup": "Paid Rs 5,000 for a \"VIP New Year's Eve pass\" at a club.",
+        "punch": "Entry was VIP. Exit at 1 AM was a footpath survival show."
+      },
+      "comments": {
+        "source": "City News Daily",
+        "post": "NYE passes selling out fast! VIP tables starting Rs 8,000.",
+        "items": [
+          {
+            "user": "rohan_blr",
+            "text": "Does the table come with a cab home?"
+          },
+          {
+            "user": "tanya.m",
+            "text": "Paying Rs 8,000 to stand in a queue",
+            "reply": true
+          },
+          {
+            "user": "aditya_30",
+            "text": "VIP entry, footpath exit at 1 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 102,
+      "_judge": "A sharp contrast between marketing promises and cold reality, but it borders on complaining.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "New Year’s eve in Bengaluru: Traffic restrictions, extended metro timings, and security plan revealed",
+      "context": "People living in big cities sit through 90-minute gridlocks while parents in smaller hometowns complain about waiting behind three cars.",
+      "angle": "Your 7 km commute is longer than your father's entire town, yet he still calls a four-minute stop heavy traffic.",
+      "landing_options": [
+        {
+          "line": "Papa ne 4 minute wait ko roadblock bol diya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Aapka 7 km unke pure shehar se bada hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar pe signal pe koi horn nahi bajata.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Yahan 4 km mein teen podcast khatam ho gaye.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "7 km jaane mein 90 minute. Papa ka phone aaya.",
+        "Papa: \"Yahan bhi bahut jam hai, 3 gaadi aage hain.\"",
+        "Papa ne 4 minute wait ko roadblock bol diya."
+      ],
+      "caption": "Send this to whoever calls you from a small town to complain about a 3-minute signal.",
+      "trigger": "home",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "flat_restatement",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "city traffic jam",
+        "hometown drive",
+        "commute time"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQS1Ua0ktUXlQX3dLeWFmM2J2NVNWTXRuNzB3cGgxV0U2YmpCNVFxdkpVUnNWejlsQmhGRktGdUxUdG1uSm5BOWx3LTFvNTc4SmdlNm9YQUROYXprSDlaVmlXQ2NxdGlCYnA0MEQyUEpzMXNkcTVkV3cxaHBWYmZ0UWVnN1ZIU0V2LVJqMndWWGJ2TUJRdUV4SExhSjJ1cGZfa0xhSExtSWRtM3NRMGdfcHJQaENHbFNTUjItaldydWtwYXhrMFQ5Ti1fSWtWYV9P0gHWAUFVX3lxTFByQzNRZ1BSQTFqSzlldXk0MEtoVjBrR3c3dlY4SzRMOEUtaXVPcVpiU1FLUDB4YWRpMDRVaHJBU2lpYzBrN2RXZDE4WGZoTF9FS1o4NUllVE1BX25sbVpSa2ZoVjdiaTdnVVNkT282N0liQjA2M1B6TU45Y1U2Rk1JaE5CMi1QYjZlV3BFaDA1U2U4Yk5FR05DazNWY1VWeHA0SXF0eHEtdmVndHJaVkJ6V25GRG1ld2NSdktHSUtONkZlbjExT1ZfeHlZcWUtSVpBQXlGNHc?oc=5",
+      "tweet": {
+        "setup": "I was stuck for 90 minutes in city traffic when my dad called.",
+        "punch": "He complained about a massive jam: 4 cars at his crossing."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Kahan ho beta, ghar pahunche?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Nahi Papa, 6 km mein 90 min lag gaye.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Yahan bhi heavy traffic hai aaj.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "4 gaadi aage thi, 3 minute wait karna pada.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 101,
+      "_judge": "The father perspective lands well, but the numbers in the setup feel a bit generic.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks",
+      "context": "Even when delivery apps automate internal teams to save money, midnight checkout bills still stack up four different fees.",
+      "angle": "Companies trim salaries using AI while keeping every handling, rain, and platform charge on your milk order.",
+      "landing_options": [
+        {
+          "line": "Agle mahine AI checking fee bhi aa jayegi.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Team AI chala raha hai, bill aap bhar rahe ho.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Delivery 10 minute, bill dekhne mein 12 minute.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Sirf dhaniya free tha, woh bhi hata diya.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Blinkit ne QA team hata ke AI laga diya.",
+        "Bill wahi hai: Handling, delivery, rain, platform, ₹120.",
+        "Agle mahine AI checking fee bhi aa jayegi."
+      ],
+      "caption": "Whose midnight ice cream order somehow still has four separate fees attached? 🍦",
+      "trigger": "money",
+      "target": "platform",
+      "structure": "receipt",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "platform fee india",
+        "quick commerce bill",
+        "midnight grocery order"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3dMY3Y2TlZnUlFzUW1BNDNZN3BtazA4VjR3V1NITjJ3SEZxWkE5cjBySThkaHVTc2FpeF9MWkYwSk1DVEdzWkl0NllkcXZwS3NhQ2dBMnNITzgwWnA2b3ZtN0E2ei1MQjN1cGtLb09ReHJCdnRrTk9VYW5oRGpxcUFpdTg5WllLOXZ1R3lTb0hSR0VqcFVSVjR6SE1yeFZxaThwZG9BbW1GV0E?oc=5",
+      "tweet": {
+        "setup": "Quick-commerce apps cut QA teams using AI to save costs.",
+        "punch": "Great, wait till they add an \"AI checking fee\" to my Rs 120 milk."
+      },
+      "notify": {
+        "time": "23:50",
+        "date": "Friday, 15 May",
+        "items": [
+          {
+            "app": "delivery",
+            "title": "Order Delivered",
+            "text": "2 items delivered in 9 minutes.",
+            "time": "11:42 PM"
+          },
+          {
+            "app": "upi",
+            "title": "Bill Paid",
+            "text": "Rs 198 paid (includes 4 platform fees).",
+            "time": "11:42 PM"
+          },
+          {
+            "app": "news",
+            "title": "Tech Update",
+            "text": "App cuts testing team, launches AI checker.",
+            "time": "11:50 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 99,
+      "_judge": "The delivery fee breakdown works, but the ending lacks a proper snap.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027",
+      "context": "High interest rates do not stop Indian relatives from pushing you to lock yourself into a 20-year home loan.",
+      "angle": "Your uncle pushes you into a massive mortgage harder than the bank's own sales team.",
+      "landing_options": [
+        {
+          "line": "Bank se zyada toh Chachu ko EMI ki jaldi hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "20 saal ki EMI se toh rent hi sasta hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Unke hisaab se 9% interest bhi shagun hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ghar mera hoga, neend bank ki hogi.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Rate hikes ke beech Chachu ne flat ka brochure bheja.",
+        "\"Rent mein paisa barbaad hai beta, loan le lo.\"",
+        "Bank se zyada toh Chachu ko EMI ki jaldi hai."
+      ],
+      "caption": "Whose uncle forwards flat brochures with more urgency than a bank agent?",
+      "trigger": "relatives",
+      "target": "relatives",
+      "structure": "whatsapp_forward",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "home loan emi",
+        "rent vs buy",
+        "rate hike india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamdQQWYwUXNvOU4tdlM2TnRvVXNmanNMeWhmUWFrMnlxVXJFZWU2bHpMSHBIbWZqZWoxN20xOE85UXcyYTFHX0FESG9kdGRrcVRHY3RlRk5XdDZnRFBIRjE5c2tBajhjRUZMNTdIUEh2UDluMHhfMm9CS210c3JnZlk4TjdUN2lfSk83SzhISE5nUGdFMC1PMm9fMnp0QVA2VDdPNzljelhaME5aX1RWdHVHdWlHVktFQ2s1cFdxNk1oQdIBygFBVV95cUxOYXItdWhzaEdKT1F3dDJudGJ4Rkl1MHJSbzZxUDNfWUZfRG1wZHVocjFhWmlqMGs0aU51STh5d0ZkZmNZbGdMM0hSeGFQcnRvTk4ydVlwOWxZamRoTkVWOU1YWjFkN25SWWUwbmxtblM2akJWc2R4cllfOW1vdGpDYk03QVBKemppY1dzWWotdnFCSlMyVkg2U3BYdzNRenNFMkRkaHM5VGR1RTIwUXZndWhaSHNpa1hsNFh5a0JMU2dPRkZueWRIWkJ3?oc=5",
+      "tweet": {
+        "setup": "Interest rates are high and my uncle sent a 2BHK brochure.",
+        "punch": "He wants me in a 20-year loan more badly than the bank does."
+      },
+      "chat": {
+        "title": "Sharma Parivaar",
+        "messages": [
+          {
+            "from": "Chachu",
+            "text": "Rate hike se pehle flat book kar lo beta.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Chachu 20 saal ki EMI bahut zyada hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Chachu",
+            "text": "Rent mein paisa barbaad hota hai.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Bank se zyada aapko mere loan ki jaldi hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 96,
+      "_judge": "Relatable family real estate pressure, though the landing is a bit expected.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation",
+      "context": "Salaried Indians already pay income tax and then face a 1% deduction on every crypto trade even at a loss.",
+      "angle": "The tax structure treats losses and profits the same when collecting its cut.",
+      "landing_options": [
+        {
+          "line": "Profit is optional. Deduction is mandatory.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Loss is yours. 1% is ours.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Thank you for supporting the system.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ticket closed. Have a compliant evening.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Crypto Support: \"We charge 30% on profit and 1% on every trade.\"",
+        "You: \"What if I only made a loss?\"",
+        "Profit is optional. Deduction is mandatory."
+      ],
+      "caption": "Send this to the friend who still calculates 1% TDS on his ₹800 trade.",
+      "trigger": "markets",
+      "target": "platform",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "crypto tds rule",
+        "trading tax india",
+        "loss deduction"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGZvWUlyY1hVUmVsdVRtQVVfWC1TVmVRZ3NlZklWYTY2SllEQUlHMVpZaHBILTVvSkxURm82Z1JNQ0dCOU54SUZLX0pFdnVDQjloR18zNlhsN3ZNZHNWNzQ0ejhxNDdVaEFrX0xCcEpaTWFBa05YcUlZbzhTeXd3VWVmdFFsQXVYdFdOVG5RMExoeVRCNjdnYy1neHl0WGNTQWg2SVI3blJiT0NEZi1neFlxUnZSSzRVRDFDbE8tNE9zWWJGS2FmUQ?oc=5",
+      "tweet": {
+        "setup": "Crypto rules in India: 30% tax on profit, 1% TDS on every sale.",
+        "punch": "Profit is optional. Deduction is mandatory."
+      },
+      "chat": {
+        "title": "Tax Helpdesk",
+        "messages": [
+          {
+            "from": "You",
+            "text": "I lost Rs 40,000 on crypto. Still 1% TDS?",
+            "kind": "text"
+          },
+          {
+            "from": "Helpdesk",
+            "text": "Yes sir, deduction is on transaction.",
+            "kind": "text"
+          },
+          {
+            "from": "Helpdesk",
+            "text": "Profit is optional. Deduction is mandatory.",
+            "kind": "text"
+          }
+        ]
+      },
+      "comments": {
+        "source": "Desi Finance Tips",
+        "post": "Crypto tax review soon: 30% on gains, 1% TDS on every trade.",
+        "items": [
+          {
+            "user": "arjun_94",
+            "text": "30% of zero profit is still zero"
+          },
+          {
+            "user": "neha.reads",
+            "text": "1% TDS on my Rs 800 loss though",
+            "reply": true
+          },
+          {
+            "user": "kabir_m",
+            "text": "Taxing the disappointment directly"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 93,
+      "_judge": "The landing hits cleanly, but the middle slide leans too close to corporate brochure speak.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 3,
+        "comments": 4
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027",
+      "context": "Business news lists massive global crises while most thirty-somethings are nervously watching one small mutual fund.",
+      "angle": "Oil prices and cyber wars sound huge until you realise they mostly just ate your weekend pizza money.",
+      "landing_options": [
+        {
+          "line": "Global macros just took my pizza money.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Brent crude is up, my lunch is Dal Khichdi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Geopolitics just ate my weekend budget.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "One month of rent is fighting world history.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Market risks for 2027: Crude at $90, rate hikes, cyber war.",
+        "My portfolio: one mutual fund started last Diwali.",
+        "Global macros just took my pizza money."
+      ],
+      "caption": "Somebody you know just blamed global crude prices for skipping Friday dinner.",
+      "trigger": "markets",
+      "target": "marketing",
+      "structure": "list_collapse",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "crude oil price",
+        "nifty sensex",
+        "mutual fund portfolio"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamdQQWYwUXNvOU4tdlM2TnRvVXNmanNMeWhmUWFrMnlxVXJFZWU2bHpMSHBIbWZqZWoxN20xOE85UXcyYTFHX0FESG9kdGRrcVRHY3RlRk5XdDZnRFBIRjE5c2tBajhjRUZMNTdIUEh2UDluMHhfMm9CS210c3JnZlk4TjdUN2lfSk83SzhISE5nUGdFMC1PMm9fMnp0QVA2VDdPNzljelhaME5aX1RWdHVHdWlHVktFQ2s1cFdxNk1oQdIBygFBVV95cUxOYXItdWhzaEdKT1F3dDJudGJ4Rkl1MHJSbzZxUDNfWUZfRG1wZHVocjFhWmlqMGs0aU51STh5d0ZkZmNZbGdMM0hSeGFQcnRvTk4ydVlwOWxZamRoTkVWOU1YWjFkN25SWWUwbmxtblM2akJWc2R4cllfOW1vdGpDYk03QVBKemppY1dzWWotdnFCSlMyVkg2U3BYdzNRenNFMkRkaHM5VGR1RTIwUXZndWhaSHNpa1hsNFh5a0JMU2dPRkZueWRIWkJ3?oc=5",
+      "tweet": {
+        "setup": "TV experts: \"Crude at $90 and rate hikes will rattle markets.\"",
+        "punch": "My entire portfolio is one SIP. Global macros just took my pizza."
+      },
+      "comments": {
+        "source": "Desi Finance Tips",
+        "post": "Crude at $90 and rate hikes could shake markets in 2027.",
+        "items": [
+          {
+            "user": "manish_91",
+            "text": "My portfolio of Rs 12,000 is trembling"
+          },
+          {
+            "user": "divya.r",
+            "text": "Oil prices hit my weekend paneer",
+            "reply": true
+          },
+          {
+            "user": "rohan_k",
+            "text": "Global crisis took my dinner budget"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 93,
+      "_judge": "Good contrast between global panic and personal portfolio scale.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Infosys Revises Salary Hike Policy, Links Increments To Performance Across Multiple Appraisal Cycles",
+      "context": "Indian parents call every April to ask how much the salary increased and do not buy corporate jargon.",
+      "angle": "Trying to explain multi-cycle appraisal rules to your father instantly gets translated into plain reality.",
+      "landing_options": [
+        {
+          "line": "Papa ne bola: Seedha bol paise nahi badhaye.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Papa samajh gaye. HR nahi samjha.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Unke hisaab se manager ne ullu bana diya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Matlab is saal bhi wahi purana phone chalega.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "\"Haan Papa, ab multi-cycle appraisal hoga.\"",
+        "\"Nahi, kaam toh achha hai. Bas teen review jodne hain.\"",
+        "Papa ne bola: Seedha bol paise nahi badhaye."
+      ],
+      "caption": "Send this to the friend currently translating corporate HR English for their parents.",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_banal_true_answer",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "indian parents call",
+        "appraisal season",
+        "salary hike"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQajNfOUNqcHFibkRkVVRMYTJWZ1pna1J0Y3JxbHB4OVEwTFVOem9MUDlCX1VwcV9pRkZialpFNmVmTW9NYlNsaXc1Wko4NVB1d2hhakM4SW81eVpmZTMyei1kakE5TXlvdEQ5cC1YZjJtdHFqa1BKUU13MzNUUElENEFPU2RFcHFHYjdSeVd5eWJQR1B0a2pEN29hUVBqNXZUNUVCUUw1N2xkcjVRNVNhOVM0bHJtd0ZqTzRadE0wck5vS1VSalJOSjJScU9sbjU3RWxybnk5MHZCckl1dmc?oc=5",
+      "tweet": {
+        "setup": "Spent 10 minutes explaining multi-cycle appraisals to my dad.",
+        "punch": "He said: \"Just say they didn't increase your salary.\""
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "Beta, April mein salary kitni badhi?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Ab multi-cycle performance dekhte hain.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "2 saal achha raha toh agle saal milega.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Seedha bol na paise nahi badhaye.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 92,
+      "_judge": "Strong family dynamic, though it relies on standard parental translation to carry the punch.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 13
+    },
+    {
+      "trend": "Want a big fat wedding but short on guests? Delhi agencies are offering ‘rent-a-guest’ services, with men",
+      "context": "No Indian wedding feels authentic unless at least one uncle quietly complains about the catering.",
+      "angle": "For full realism, the rented ₹2,000 wedding guest still complains that the paneer was cold.",
+      "landing_options": [
+        {
+          "line": "Rented uncle ne bhi paneer thanda bata diya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Fake Bua ne bhi puch liya: Tum kab karoge?",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Asli aur nakli rishtedar mein farak hi nahi raha.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Paise leke bhi shaadi ki date maang li.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Delhi mein ₹2,000 mein fake wedding guest milte hain.",
+        "Gate pe gale milna, stage pe smile karna.",
+        "Rented uncle ne bhi paneer thanda bata diya."
+      ],
+      "caption": "Send this to the relative who eats three plates and still grades the paneer.",
+      "trigger": "relatives",
+      "target": "aunty",
+      "structure": "two_aunties",
+      "move": "the_banal_true_answer",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "fake wedding guest",
+        "delhi wedding cost",
+        "indian uncle"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVVBocXFVUFdfRlN1TnJJU001dElWcG1vekhKYk5HY0lkRUQ5Um9KNGpHbWVLNGNOczJHUmFuT0laWE5TNFEtRVZEcGg5YnJXRDFsdmswS3ZfMnNmeEp3NjF1M1EwaW12ajhtSEVudkNFcmdjc2VuakNDYTE3X2JIbzRGZXQxOXMxVWtIcVlMbjdYRURwdmlxdDBBSzZ5NVhrTU04cUNtVlI2WnZZNGV5WlkwZGFvRmFQUXhpQ1I1c3JVemtBc3ltbVQ2MWF1QjFqRWo1cHJ4VWhCa1dMQUFQQW52cTZoNWJ3RWlyQWtucFlUMXJWR1B1Vjd4OUFXNWR0RHNhUEQ2M1lHa3oteWd0TGdNTFdlU2l1RG9yWVk3ZzVuY21YV29KUmxXbmNNdC1MSUFGcUxiSdIBvAJBVV95cUxOZGdHby0wQVRDYTNvbXJkUGtwbFNVRFBJcXAzU2ZadDB4NHc1YUl3ZjJrRkc5dmR1T0gwOFZFNU51eS1FUXA4UHNlT25RYXh0TWFVYnM2cHJWeE5jaGFxcl96clNkallEQ1JwbHlpbEZWcTdFai1fUlVhVlVqRTVnVjVqb2hmdVFOSTFsZEg3VlVYMHIyQllweE9lVUVFRmp3cXRydmVOOG5xTUNVU3NrRUNKNTFQWlBvR2NWdEdmTlhJTU91bjF6V293V2lsMTdoaDBUVkhqekJKcTF6c0VnbjNSaGJQb0o3cmM0TFVUTnk1M1ZXNFBWQUExVTRSRzhORUh2aTVGVm9tMWhITVRFTk5XYjduTHlNV2lLdXNuRHpmcm5CaVpock5SdE9GUURTTk96amxydzhQdzBG?oc=5",
+      "tweet": {
+        "setup": "Delhi agencies charge Rs 2,000 per head for fake wedding guests.",
+        "punch": "For full realism, the rented uncle still called the paneer cold."
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 92,
+      "_judge": "Solid continuation of the fake guest joke with great local texture.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 13
+    },
+    {
+      "trend": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation",
+      "context": "Thirty-somethings who bought coins in 2021 are still holding heavy losses while politicians debate taxing profits.",
+      "angle": "Friends who are down 80% celebrate a crypto tax review even though they have no profits left to tax.",
+      "landing_options": [
+        {
+          "line": "Rohan: \"Main ab technology mein vishwas rakhta hoon.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Rohan: \"Tax toh profit pe lagta hai na.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Aman: \"Pehle 1% TDS se toh bahar nikal.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Rohan left the group.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Rohan: \"Crypto tax 30% se kam ho sakta hai!\"",
+        "Aman: \"Bhai tera wallet toh 2021 se red hai.\"",
+        "Aman: \"Pehle 1% TDS se toh bahar nikal.\""
+      ],
+      "caption": "Every group chat has one friend who suddenly became a long-term believer in 2022.",
+      "trigger": "markets",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "crypto tax india",
+        "long term investor",
+        "portfolio loss"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGZvWUlyY1hVUmVsdVRtQVVfWC1TVmVRZ3NlZklWYTY2SllEQUlHMVpZaHBILTVvSkxURm82Z1JNQ0dCOU54SUZLX0pFdnVDQjloR18zNlhsN3ZNZHNWNzQ0ejhxNDdVaEFrX0xCcEpaTWFBa05YcUlZbzhTeXd3VWVmdFFsQXVYdFdOVG5RMExoeVRCNjdnYy1neHl0WGNTQWg2SVI3blJiT0NEZi1neFlxUnZSSzRVRDFDbE8tNE9zWWJGS2FmUQ?oc=5",
+      "tweet": {
+        "setup": "My friend just celebrated the 30% crypto tax review news.",
+        "punch": "His portfolio is down 84% since 2021, he now invests for the technology."
+      },
+      "chat": {
+        "title": "College Boys (No Tips Please!)",
+        "messages": [
+          {
+            "from": "Rohan",
+            "text": "Crypto tax 30% se kam ho sakta hai!",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Tera portfolio toh -84% pe hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Abhi review chal raha hai bhai.",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Main waise bhi technology ke liye hoon.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "landing_replaced": "Rohan: \"Main ab technology mein vishwas rakhta hoon.\"",
+      "_score": 91,
+      "_judge": "The joke relies on dialogue that sounds written by an algorithm rather than two friends arguing over a bad portfolio.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "context": "Watching peers rebrand themselves every two years on professional feeds is a core thirty-something spectator sport.",
+      "angle": "Colleagues who could barely format a spreadsheet last week are now selling themselves as AI visionaries.",
+      "landing_options": [
+        {
+          "line": "Kal tak Excel pe the, aaj AI ke guru hain.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Sirf bio badla hai, kaam wahi hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "2026 mein sabka surname AI hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Berozgari ka naya naam Thought Leadership hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "LinkedIn bio 2022: \"Passionate Operations Lead.\"",
+        "2024: \"Growth Strategist.\" 2026: \"AI Transformation Coach.\"",
+        "Kal tak Excel pe the, aaj AI ke guru hain."
+      ],
+      "caption": "You already know exactly which former colleague just changed their headline this morning. 👀",
+      "trigger": "corporate",
+      "target": "LinkedIn",
+      "structure": "definition_drift",
+      "move": "compression",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "linkedin bio trend",
+        "ai transformation coach",
+        "corporate india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXBzWmQyWHBTcGRsdzRXMy1ackJvZVplTmVPR0c3dmtHMkdmRlJLbXB4N01xcTdSeGI5bGxhOEdQX0pMLW5KMWVXZ3FqRHJWUEFITXdwd1JweFA0WWx1eUZzVkFQM3ZXR2oxZEZtV3MtVTI2NXlNeU1LT2NJUVJyMEpkWDZDNG1hd0VLN245eS11OS10TEpOclUyaUVfT2dHTmY3WjlCRlZZekZLVG8xbWE0Ym9ZMmpGU0EtQlF0OUpGTXZXV2x0aDhMcm9PUdIB1gFBVV95cUxQekpQdFo1RHNyQ3YwTE5uUHJyU2NOSzBYdGZyRHo0WlRkbHJOT29WYW4zbGxtMUpqMzZxNFdDVzA4QlBCNzROZ09pQlBvc3oyN25SNGZFWkFxZ01ROG5JQlA4bzV3b1o5LTZvbl9EZXNzT3ZDbUl3WEZlSi1RU0Z2bEcyU3F2aFgxV1M3LXhNaFZ5TjI4UnVrcGpUa0RKa1IwWmx6NC1mSFQ5RS1wREduS0hjQ3cyLUZXQjBTczliMWp6SXRnc3docmF6c2RLSmJHN2tXUV93?oc=5",
+      "tweet": {
+        "setup": "Watched a colleague update his bio from \"Operations\" to \"AI Coach\".",
+        "punch": "Last week he asked me how to convert a PDF to Word."
+      },
+      "comments": {
+        "source": "Work Feed",
+        "post": "Excited to announce I am now helping teams scale with AI.",
+        "items": [
+          {
+            "user": "kiran_92",
+            "text": "Bro you couldn't unmute on Zoom yesterday"
+          },
+          {
+            "user": "pooja.s",
+            "text": "Every VLOOKUP is now an AI pipeline",
+            "reply": true
+          },
+          {
+            "user": "rahul_30",
+            "text": "PDF to Word bhi AI se kar rahe ho?"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 87,
+      "_judge": "Funny target, but the punchline is essentially just a restatement of the setup.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Infosys Revises Salary Hike Policy, Links Increments To Performance Across Multiple Appraisal Cycles",
+      "context": "Managers ask thirty-year-olds for five-year loyalty plans while offering appraisal timelines that barely move.",
+      "angle": "Answering a three-year career question honestly is impossible when one raise takes three appraisal cycles.",
+      "landing_options": [
+        {
+          "line": "Tab tak toh pehla appraisal hi chal raha hoga.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Sir, teen cycle baad shayad bike le loon.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Aapka hike bhi 5-year plan mein aata hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Swiggy coupon ke liye 2029 tak ruk jaunga.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "Manager: \"Agle 3 saal ka kya plan hai?\"",
+        "Dil mein: Switch. Zubaan pe: \"Sir, full dedication.\"",
+        "Tab tak toh pehla appraisal hi chal raha hoga."
+      ],
+      "caption": "You know who just smiled through this exact 1-on-1 yesterday.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "interview",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "appraisal meeting",
+        "corporate manager",
+        "salary increment"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQajNfOUNqcHFibkRkVVRMYTJWZ1pna1J0Y3JxbHB4OVEwTFVOem9MUDlCX1VwcV9pRkZialpFNmVmTW9NYlNsaXc1Wko4NVB1d2hhakM4SW81eVpmZTMyei1kakE5TXlvdEQ5cC1YZjJtdHFqa1BKUU13MzNUUElENEFPU2RFcHFHYjdSeVd5eWJQR1B0a2pEN29hUVBqNXZUNUVCUUw1N2xkcjVRNVNhOVM0bHJtd0ZqTzRadE0wck5vS1VSalJOSjJScU9sbjU3RWxybnk5MHZCckl1dmc?oc=5",
+      "tweet": {
+        "setup": "HR asked where I see myself in 3 years.",
+        "punch": "Under the new policy, still waiting for this year's appraisal."
+      },
+      "chat": {
+        "title": "Manager - Vikas",
+        "messages": [
+          {
+            "from": "Manager - Vikas",
+            "text": "Great year! Keep this up for 2 more cycles.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sir, is saal kitna hike hoga?",
+            "kind": "text"
+          },
+          {
+            "from": "Manager - Vikas",
+            "text": "Process chal raha hai, stay hungry.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Hungry hi toh hoon sir, isliye pooch raha hoon.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 79,
+      "_judge": "Too predictable from slide one, ending on a timeline everyone already complains about.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 2,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks",
+      "context": "Urban Indians rely on delivery apps every week while fighting automated chatbots whenever an item goes missing.",
+      "angle": "Delivery apps now use AI to test the app, leaving human customers to argue with bots over missing food.",
+      "landing_options": [
+        {
+          "line": "Testing AI karega, refund ke liye aap ladoge.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Insaan galti karta tha, AI confidence se karta hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ab AI khud hi AI ko sorry bol raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "AI ne dhaniya hata ke adrak bhej diya.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Zomato, Blinkit ab AI se apna app test karwayenge.",
+        "QA team gayi. Bug aaya toh chatbot sorry bolega.",
+        "Testing AI karega, refund ke liye aap ladoge."
+      ],
+      "caption": "You know who spent twenty minutes last night proving a missing samosa to a bot.",
+      "trigger": "tech",
+      "target": "app",
+      "structure": "customer_support",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "delivery app chatbot",
+        "ai testing agent",
+        "food order refund"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3dMY3Y2TlZnUlFzUW1BNDNZN3BtazA4VjR3V1NITjJ3SEZxWkE5cjBySThkaHVTc2FpeF9MWkYwSk1DVEdzWkl0NllkcXZwS3NhQ2dBMnNITzgwWnA2b3ZtN0E2ei1MQjN1cGtLb09ReHJCdnRrTk9VYW5oRGpxcUFpdTg5WllLOXZ1R3lTb0hSR0VqcFVSVjR6SE1yeFZxaThwZG9BbW1GV0E?oc=5",
+      "tweet": {
+        "setup": "Food delivery apps replaced their human QA testers with AI agents.",
+        "punch": "The AI checks the app, and you still fight a chatbot for your refund."
+      },
+      "chat": {
+        "title": "Delivery Support",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Paneer roll missing hai, sirf chutney aayi.",
+            "kind": "text"
+          },
+          {
+            "from": "Bot",
+            "text": "Sorry! Our AI checks show order was fine.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Main khaali chutney dekh raha hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "Bot",
+            "text": "Here is a Rs 15 coupon for next order.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 72,
+      "_judge": "A bit too much of a standard tech-criticism trope rather than a sharp observation.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 2,
+        "voice": 3,
+        "travels": 3,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "chat": 3
+      },
+      "_penalty": 7
+    },
+    {
+      "trend": "Infosys Revises Salary Hike Policy, Links Increments To Performance Across Multiple Appraisal Cycles",
+      "context": "Indian IT professionals in their thirties already wait all year for modest single-digit raises while living costs climb annually.",
+      "angle": "Employers now stretch one raise across multiple appraisal cycles while landlords and bills still upgrade every twelve months.",
+      "landing_options": [
+        {
+          "line": "Your rent hike still runs on one cycle.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Inflation did not wait for cycle three.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The appraisal is now a web series.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Your 4% raise is pending season two.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Policy: One hike now needs multiple appraisal cycles.",
+        "Year 1: Work hard. Year 2: Prove it. Year 3: 4%.",
+        "Your rent hike still runs on one cycle."
+      ],
+      "caption": "Somebody you know is currently on Season 2 of waiting for their 4% raise.",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "terms_and_conditions",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "salary hike policy",
+        "appraisal cycle india",
+        "rent hike"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQajNfOUNqcHFibkRkVVRMYTJWZ1pna1J0Y3JxbHB4OVEwTFVOem9MUDlCX1VwcV9pRkZialpFNmVmTW9NYlNsaXc1Wko4NVB1d2hhakM4SW81eVpmZTMyei1kakE5TXlvdEQ5cC1YZjJtdHFqa1BKUU13MzNUUElENEFPU2RFcHFHYjdSeVd5eWJQR1B0a2pEN29hUVBqNXZUNUVCUUw1N2xkcjVRNVNhOVM0bHJtd0ZqTzRadE0wck5vS1VSalJOSjJScU9sbjU3RWxybnk5MHZCckl1dmc?oc=5",
+      "tweet": {
+        "setup": "My company now wants multiple good appraisal cycles for one hike.",
+        "punch": "My landlord still sends the 10% increase on one calendar."
+      },
+      "notify": {
+        "time": "9:41",
+        "date": "Wednesday, 1 April",
+        "items": [
+          {
+            "app": "work",
+            "title": "HR Policy Update",
+            "text": "Hikes now linked to multi-cycle performance.",
+            "time": "1 Apr"
+          },
+          {
+            "app": "landlord",
+            "title": "Landlord Ji",
+            "text": "Beta, April se rent 10% badh raha hai.",
+            "time": "2 Apr"
+          },
+          {
+            "app": "bank",
+            "title": "Salary Credited",
+            "text": "Rs 0 increment added. Next review: 2028.",
+            "time": "30 Apr"
+          }
+        ]
+      },
+      "comments": {
+        "source": "Office Updates",
+        "post": "Salary hikes will now depend on performance across multiple cycles.",
+        "items": [
+          {
+            "user": "rohit.dev",
+            "text": "My EMI only checks one cycle though"
+          },
+          {
+            "user": "ananya_p",
+            "text": "Appraisal or IPL qualifier?",
+            "reply": true
+          },
+          {
+            "user": "varun_93",
+            "text": "Landlord does not do multi-year review"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 70,
+      "_judge": "It reads like a grumpy LinkedIn post disguised as a text card.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 2,
+        "voice": 3,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "notify": 3,
+        "comments": 3
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "context": "Mid-career workers see regular openings vanish while the exact same tasks reappear under shiny new AI job titles.",
+      "angle": "Companies slapped two letters onto the old job description and kept the 2022 paycheck intact.",
+      "landing_options": [
+        {
+          "line": "The salary did not get an AI upgrade.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Same job. Two new letters in the title.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "They fired three people and hired one prompt.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Notice period is still ninety days though.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "2026 hiring rule: Freeze normal jobs, post \"AI\" roles.",
+        "Same Excel sheets. Same 9 PM calls. New title.",
+        "The salary did not get an AI upgrade."
+      ],
+      "caption": "Somebody on your team just got renamed from Analyst to AI Lead with zero hike.",
+      "trigger": "work",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "literalisation",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "ai job roles",
+        "it hiring india",
+        "salary freeze"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXBzWmQyWHBTcGRsdzRXMy1ackJvZVplTmVPR0c3dmtHMkdmRlJLbXB4N01xcTdSeGI5bGxhOEdQX0pMLW5KMWVXZ3FqRHJWUEFITXdwd1JweFA0WWx1eUZzVkFQM3ZXR2oxZEZtV3MtVTI2NXlNeU1LT2NJUVJyMEpkWDZDNG1hd0VLN245eS11OS10TEpOclUyaUVfT2dHTmY3WjlCRlZZekZLVG8xbWE0Ym9ZMmpGU0EtQlF0OUpGTXZXV2x0aDhMcm9PUdIB1gFBVV95cUxQekpQdFo1RHNyQ3YwTE5uUHJyU2NOSzBYdGZyRHo0WlRkbHJOT29WYW4zbGxtMUpqMzZxNFdDVzA4QlBCNzROZ09pQlBvc3oyN25SNGZFWkFxZ01ROG5JQlA4bzV3b1o5LTZvbl9EZXNzT3ZDbUl3WEZlSi1RU0Z2bEcyU3F2aFgxV1M3LXhNaFZ5TjI4UnVrcGpUa0RKa1IwWmx6NC1mSFQ5RS1wREduS0hjQ3cyLUZXQjBTczliMWp6SXRnc3docmF6c2RLSmJHN2tXUV93?oc=5",
+      "tweet": {
+        "setup": "Companies paused normal hiring and launched 500 \"AI\" roles.",
+        "punch": "Same Excel sheet, same 9 PM call, same 2022 salary."
+      },
+      "comments": {
+        "source": "Office Updates",
+        "post": "IT hiring flat, but AI roles are booming across India in 2026.",
+        "items": [
+          {
+            "user": "sneha_30",
+            "text": "Just added AI to our old Excel job"
+          },
+          {
+            "user": "aravind_k",
+            "text": "Did the salary also boom or stay flat?",
+            "reply": true
+          },
+          {
+            "user": "deepak.dev",
+            "text": "3 jobs merged into 1 AI role"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 70,
+      "_judge": "Too much of an obvious observation about corporate hiring trends rather than a joke.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 2,
+        "voice": 3,
+        "travels": 3,
+        "lands": 2,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 2,
+        "comments": 3
+      },
+      "_penalty": 3
+    }
+  ],
+  "rejected": [
+    {
+      "trend": "Want a big fat wedding but short on guests? Delhi agencies are offering ‘rent-a-guest’ services, with men",
+      "context": "Every Indian in their thirties spends winter weekends dressing up and dancing for distant relatives they barely recognise.",
+      "angle": "Delhi agencies now pay strangers to do the exact wedding labour we have been doing unpaid for cousins.",
+      "landing_options": [
+        {
+          "line": "Same job you do for cousins, now with pay.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Requirements: smile, clap, and eat paneer.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Free food plus salary. Better than IT.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Must say the bride looks happy.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "Delhi agencies are hiring people to attend weddings.",
+        "Role: Wear kurta, dance in baraat, praise the food.",
+        "Same job you do for cousins, now with pay."
+      ],
+      "caption": "Send this to the friend who already attends four weddings every November for the snacks.",
+      "trigger": "marriage",
+      "target": "the wedding industry",
+      "structure": "job_description",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "rent a guest",
+        "delhi wedding",
+        "indian baraat"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVVBocXFVUFdfRlN1TnJJU001dElWcG1vekhKYk5HY0lkRUQ5Um9KNGpHbWVLNGNOczJHUmFuT0laWE5TNFEtRVZEcGg5YnJXRDFsdmswS3ZfMnNmeEp3NjF1M1EwaW12ajhtSEVudkNFcmdjc2VuakNDYTE3X2JIbzRGZXQxOXMxVWtIcVlMbjdYRURwdmlxdDBBSzZ5NVhrTU04cUNtVlI2WnZZNGV5WlkwZGFvRmFQUXhpQ1I1c3JVemtBc3ltbVQ2MWF1QjFqRWo1cHJ4VWhCa1dMQUFQQW52cTZoNWJ3RWlyQWtucFlUMXJWR1B1Vjd4OUFXNWR0RHNhUEQ2M1lHa3oteWd0TGdNTFdlU2l1RG9yWVk3ZzVuY21YV29KUmxXbmNNdC1MSUFGcUxiSdIBvAJBVV95cUxOZGdHby0wQVRDYTNvbXJkUGtwbFNVRFBJcXAzU2ZadDB4NHc1YUl3ZjJrRkc5dmR1T0gwOFZFNU51eS1FUXA4UHNlT25RYXh0TWFVYnM2cHJWeE5jaGFxcl96clNkallEQ1JwbHlpbEZWcTdFai1fUlVhVlVqRTVnVjVqb2hmdVFOSTFsZEg3VlVYMHIyQllweE9lVUVFRmp3cXRydmVOOG5xTUNVU3NrRUNKNTFQWlBvR2NWdEdmTlhJTU91bjF6V293V2lsMTdoaDBUVkhqekJKcTF6c0VnbjNSaGJQb0o3cmM0TFVUTnk1M1ZXNFBWQUExVTRSRzhORUh2aTVGVm9tMWhITVRFTk5XYjduTHlNV2lLdXNuRHpmcm5CaVpock5SdE9GUURTTk96amxydzhQdzBG?oc=5",
+      "tweet": {
+        "setup": "Delhi agencies now pay people to attend weddings as fake guests.",
+        "punch": "Same job we do for second cousins every winter, just salaried."
+      },
+      "comments": {
+        "source": "City News Daily",
+        "post": "Delhi agencies now offer rent-a-guest services for weddings.",
+        "items": [
+          {
+            "user": "ankit_94",
+            "text": "Where do I send my kurta size?"
+          },
+          {
+            "user": "priya.m",
+            "text": "Free gulab jamun plus salary",
+            "reply": true
+          },
+          {
+            "user": "samir_k",
+            "text": "Already doing this unpaid for cousins"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic"
+      ]
+    },
+    {
+      "trend": "Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks",
+      "context": "Tech workers watch companies automate quality teams and wonder who actually checks the checker.",
+      "angle": "Replacing human QA with an AI agent is just the corporate version of grading your own exam paper.",
+      "landing_options": [
+        {
+          "line": "One bot builds the bug, another bot approves it.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Even the app doesn't trust its own button.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "You still pay the platform fee for the experiment.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The AI tested it and said: Looks fine to me.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Eternal built an AI agent to replace its QA team.",
+        "AI writes code. AI tests the cart. Nobody looks.",
+        "One bot builds the bug, another bot approves it."
+      ],
+      "caption": "Send this to the QA friend whose job title is somehow still safe this quarter.",
+      "trigger": "companies",
+      "target": "employer",
+      "structure": "group_chat",
+      "move": "flat_restatement",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "qa team layoff",
+        "ai testing bot",
+        "tech company india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3dMY3Y2TlZnUlFzUW1BNDNZN3BtazA4VjR3V1NITjJ3SEZxWkE5cjBySThkaHVTc2FpeF9MWkYwSk1DVEdzWkl0NllkcXZwS3NhQ2dBMnNITzgwWnA2b3ZtN0E2ei1MQjN1cGtLb09ReHJCdnRrTk9VYW5oRGpxcUFpdTg5WllLOXZ1R3lTb0hSR0VqcFVSVjR6SE1yeFZxaThwZG9BbW1GV0E?oc=5",
+      "tweet": {
+        "setup": "A major delivery company replaced its QA team with an AI agent.",
+        "punch": "Now one bot writes the bug and another bot approves it."
+      },
+      "comments": {
+        "source": "Tech Career India",
+        "post": "Delivery giant replaces app QA team with an AI testing agent.",
+        "items": [
+          {
+            "user": "rohit.qa",
+            "text": "My manager basically did the same to me"
+          },
+          {
+            "user": "megha_dev",
+            "text": "AI testing AI is just a mirror",
+            "reply": true
+          },
+          {
+            "user": "sid_tech",
+            "text": "Wait till the AI orders 400kg onions"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "_gate_failures": [
+        "no concrete detail (no number, rupee figure or quoted speech) — too generic"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "context": "Silent layoffs arrive not with dramatic announcements, but with polite 15-minute calendar invites that have no agenda.",
+      "angle": "HR schedules a quarter-hour meeting and finishes a five-year job faster than a tea break.",
+      "landing_options": [
+        {
+          "line": "Itna chhota toh mera chai break bhi nahi hota.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Calendar invite pe kabhi goodbye nahi likha hota.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Laptop wapas lene ke liye bhi courier free hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Quick Sync mein kabhi good news nahi aati.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "HR ne invite bheja: \"Quick 15-Min Sync.\"",
+        "47-second call: \"We value your journey. Laptop kal jayega.\"",
+        "Itna chhota toh mera chai break bhi nahi hota."
+      ],
+      "caption": "Send this to whoever still panics whenever a random 15-minute invite pops up.",
+      "trigger": "work",
+      "target": "HR",
+      "structure": "voice_note",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 4,
+      "hinglish": true,
+      "keywords": [
+        "silent layoffs india",
+        "hr quick sync",
+        "it job market"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXBzWmQyWHBTcGRsdzRXMy1ackJvZVplTmVPR0c3dmtHMkdmRlJLbXB4N01xcTdSeGI5bGxhOEdQX0pMLW5KMWVXZ3FqRHJWUEFITXdwd1JweFA0WWx1eUZzVkFQM3ZXR2oxZEZtV3MtVTI2NXlNeU1LT2NJUVJyMEpkWDZDNG1hd0VLN245eS11OS10TEpOclUyaUVfT2dHTmY3WjlCRlZZekZLVG8xbWE0Ym9ZMmpGU0EtQlF0OUpGTXZXV2x0aDhMcm9PUdIB1gFBVV95cUxQekpQdFo1RHNyQ3YwTE5uUHJyU2NOSzBYdGZyRHo0WlRkbHJOT29WYW4zbGxtMUpqMzZxNFdDVzA4QlBCNzROZ09pQlBvc3oyN25SNGZFWkFxZ01ROG5JQlA4bzV3b1o5LTZvbl9EZXNzT3ZDbUl3WEZlSi1RU0Z2bEcyU3F2aFgxV1M3LXhNaFZ5TjI4UnVrcGpUa0RKa1IwWmx6NC1mSFQ5RS1wREduS0hjQ3cyLUZXQjBTczliMWp6SXRnc3docmF6c2RLSmJHN2tXUV93?oc=5",
+      "tweet": {
+        "setup": "Got a 15-minute calendar invite from HR called \"Quick Sync\".",
+        "punch": "They wrapped up 5 years in 47 seconds. Even my chai break is longer."
+      },
+      "notify": {
+        "time": "10:15",
+        "date": "Tuesday, 14 April",
+        "items": [
+          {
+            "app": "calendar",
+            "title": "Quick Sync",
+            "text": "HR - Priya invited you. Duration: 15 mins.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "work",
+            "title": "IT Helpdesk",
+            "text": "Your work email access has been paused.",
+            "time": "10:04 AM"
+          },
+          {
+            "app": "delivery",
+            "title": "Courier Pickup",
+            "text": "Laptop pickup scheduled for tomorrow 9 AM.",
+            "time": "10:15 AM"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g182",
+      "rank_score": 121,
+      "rank_verdict": "Brutally fast and universally understood by anyone who has survived a calendar invite.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "style": "notify",
+      "style_why": "fit 4, 2 of last 30; over card 2.3, tweet 3.0"
+    }
+  ]
+}

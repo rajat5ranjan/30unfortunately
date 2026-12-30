@@ -1,0 +1,87 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027",
+      "context": "Every 30-year-old starts an SIP claiming a 15-year horizon until the first minor dip hits their phone screen.",
+      "angle": "You swore you wouldn't check your investments for a decade, then opened the app 14 times before lunch.",
+      "landing_options": [
+        {
+          "line": "Long-term investor ne aaj 14 baar app khola.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "15 saal ka plan ek Tuesday mein toot gaya.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "SIP pause karne ki ungli taiyaar hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Laal rang dekh ke bhookh bhi mar gayi.",
+          "mechanism": "deadpan_response"
+        }
+      ],
+      "slides": [
+        "SIP karte waqt: \"15 saal tak dekhunga bhi nahi.\"",
+        "Market -1.5% gira. Har ghante refresh maara.",
+        "Long-term investor ne aaj 14 baar app khola."
+      ],
+      "caption": "Send this to the \"15-year horizon\" friend currently refreshing their app every twenty minutes.",
+      "trigger": "markets",
+      "target": "self",
+      "structure": "escalating_list",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "sip mutual fund",
+        "stock market red",
+        "long term investor"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamdQQWYwUXNvOU4tdlM2TnRvVXNmanNMeWhmUWFrMnlxVXJFZWU2bHpMSHBIbWZqZWoxN20xOE85UXcyYTFHX0FESG9kdGRrcVRHY3RlRk5XdDZnRFBIRjE5c2tBajhjRUZMNTdIUEh2UDluMHhfMm9CS210c3JnZlk4TjdUN2lfSk83SzhISE5nUGdFMC1PMm9fMnp0QVA2VDdPNzljelhaME5aX1RWdHVHdWlHVktFQ2s1cFdxNk1oQdIBygFBVV95cUxOYXItdWhzaEdKT1F3dDJudGJ4Rkl1MHJSbzZxUDNfWUZfRG1wZHVocjFhWmlqMGs0aU51STh5d0ZkZmNZbGdMM0hSeGFQcnRvTk4ydVlwOWxZamRoTkVWOU1YWjFkN25SWWUwbmxtblM2akJWc2R4cllfOW1vdGpDYk03QVBKemppY1dzWWotdnFCSlMyVkg2U3BYdzNRenNFMkRkaHM5VGR1RTIwUXZndWhaSHNpa1hsNFh5a0JMU2dPRkZueWRIWkJ3?oc=5",
+      "tweet": {
+        "setup": "Started an SIP promising not to check it for 15 years.",
+        "punch": "Market fell 1.5% today. I have opened the app 14 times since 9 AM."
+      },
+      "notify": {
+        "time": "15:35",
+        "date": "Thursday, 7 May",
+        "items": [
+          {
+            "app": "news",
+            "title": "Market Alert",
+            "text": "Crude hits $90, markets open in red.",
+            "time": "9:16 AM"
+          },
+          {
+            "app": "bank",
+            "title": "SIP Debited",
+            "text": "Rs 5,000 invested in your long-term fund.",
+            "time": "10:00 AM"
+          },
+          {
+            "app": "system",
+            "title": "Screen Time",
+            "text": "Trading app opened 14 times today.",
+            "time": "3:35 PM"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g185",
+      "rank_score": 108,
+      "rank_verdict": "Hits anyone with a mutual fund app right in their anxiety.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "style": "notify",
+      "style_why": "fit 4, 3 of last 30; over card 2.3, tweet 3.2"
+    }
+  ]
+}

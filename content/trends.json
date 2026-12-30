@@ -1,12 +1,24 @@
 {
   "_note": "written by trend_agent.py — do not hand-edit",
-  "pulled_at": "2026-12-28",
+  "pulled_at": "2026-12-30",
   "trends": [
     {
-      "trend": "P2P Crypto Trading in India: Income Tax, 1% TDS and GST Rules",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEJvSzNtRUJaQmFPbUs1dkk0U2hVZXExcm1pOTFnN3J0NHdFZWNVeFRpbFd3Wld1TFptN2o3Uk9FazlaRXZmRlFESFVtZGZ0Mm1kd0NTOFZ1Vi12cGpUeFRza2hBNC1ENXM0TzhudUtSenJsLS1VU3ZTR3lnWnJlQWQwTVBhaHJ5aHVueWotcTY2VmdUaUE?oc=5",
+      "trend": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation",
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGZvWUlyY1hVUmVsdVRtQVVfWC1TVmVRZ3NlZklWYTY2SllEQUlHMVpZaHBILTVvSkxURm82Z1JNQ0dCOU54SUZLX0pFdnVDQjloR18zNlhsN3ZNZHNWNzQ0ejhxNDdVaEFrX0xCcEpaTWFBa05YcUlZbzhTeXd3VWVmdFFsQXVYdFdOVG5RMExoeVRCNjdnYy1neHl0WGNTQWg2SVI3blJiT0NEZi1neFlxUnZSSzRVRDFDbE8tNE9zWWJGS2FmUQ?oc=5",
       "note": "money, markets (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
-      "_published": "2026-12-28T10:12:12+00:00"
+      "_published": "2026-12-30T13:39:21+00:00"
+    },
+    {
+      "trend": "Infosys Revises Salary Hike Policy, Links Increments To Performance Across Multiple Appraisal Cycles",
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQajNfOUNqcHFibkRkVVRMYTJWZ1pna1J0Y3JxbHB4OVEwTFVOem9MUDlCX1VwcV9pRkZialpFNmVmTW9NYlNsaXc1Wko4NVB1d2hhakM4SW81eVpmZTMyei1kakE5TXlvdEQ5cC1YZjJtdHFqa1BKUU13MzNUUElENEFPU2RFcHFHYjdSeVd5eWJQR1B0a2pEN29hUVBqNXZUNUVCUUw1N2xkcjVRNVNhOVM0bHJtd0ZqTzRadE0wck5vS1VSalJOSjJScU9sbjU3RWxybnk5MHZCckl1dmc?oc=5",
+      "note": "money, work, companies (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
+      "_published": "2026-12-30T10:22:11+00:00"
+    },
+    {
+      "trend": "New Year’s eve in Bengaluru: Traffic restrictions, extended metro timings, and security plan revealed",
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQS1Ua0ktUXlQX3dLeWFmM2J2NVNWTXRuNzB3cGgxV0U2YmpCNVFxdkpVUnNWejlsQmhGRktGdUxUdG1uSm5BOWx3LTFvNTc4SmdlNm9YQUROYXprSDlaVmlXQ2NxdGlCYnA0MEQyUEpzMXNkcTVkV3cxaHBWYmZ0UWVnN1ZIU0V2LVJqMndWWGJ2TUJRdUV4SExhSjJ1cGZfa0xhSExtSWRtM3NRMGdfcHJQaENHbFNTUjItaldydWtwYXhrMFQ5Ti1fSWtWYV9P0gHWAUFVX3lxTFByQzNRZ1BSQTFqSzlldXk0MEtoVjBrR3c3dlY4SzRMOEUtaXVPcVpiU1FLUDB4YWRpMDRVaHJBU2lpYzBrN2RXZDE4WGZoTF9FS1o4NUllVE1BX25sbVpSa2ZoVjdiaTdnVVNkT282N0liQjA2M1B6TU45Y1U2Rk1JaE5CMi1QYjZlV3BFaDA1U2U4Yk5FR05DazNWY1VWeHA0SXF0eHEtdmVndHJaVkJ6V25GRG1ld2NSdktHSUtONkZlbjExT1ZfeHlZcWUtSVpBQXlGNHc?oc=5",
+      "note": "traffic, city (angle: City traffic is a lifestyle: you plan the weekend around one flyover. Back home everything is 10 minutes away and Papa calls three cars a jam.)",
+      "_published": "2026-12-30T07:02:30+00:00"
     },
     {
       "trend": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
@@ -15,28 +27,16 @@
       "_published": "2026-12-28T16:55:36+00:00"
     },
     {
-      "trend": "Two women die, seven injured as car ploughs into pedestrians at Bengaluru's Silk Board",
-      "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMWEyRlhZek9paE5qS0R6aUZrQnZyQXBZd1VxNTI1WDQwQ0podnZmUHpYX2VSMElIU1lSQ0s1V0h1MXJ4UE43bFd5a2ZwTnJzd19IZ3lxTkdHdjFHYkZJVFJVazZ3RW9VSTlLc1R5eXRrN1Z3UkFJdXppUE9ucG5NLUg3eFNKUFZqVjZsWTk3NGp5YjJrUmxzbC10RGo0bF9wZmFfSUVFdDRsSE8xNlFERFlaU1ZOSGc0ZmFZdk5VbWplUkZhZ1E3dDB4cHlpZ2EzSmlucEhZUXpMSDdaVnRvTg?oc=5",
-      "note": "traffic (angle: City traffic is a lifestyle: you plan the weekend around one flyover. Back home everything is 10 minutes away and Papa calls three cars a jam.)",
-      "_published": "2026-12-27T19:26:31+00:00"
-    },
-    {
-      "trend": "Central Bank of India, Dun & Bradstreet Partner on AI Appraisal",
-      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rZDJqQzZ4UjZTQkVJSUx0WEs5UjNNRlpXM1pXc202eTMtNXVDUzhxOFNwQjBBUk1wSlJOaVA0Y3dXVHNISEo4QlBTZFRFUm9Vcjl6cUQ4QmdsdUlEbk5pUnJYV1Z2cE1SSG1LUF9R?oc=5",
-      "note": "money, work, companies (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
-      "_published": "2026-12-26T08:00:00+00:00"
-    },
-    {
-      "trend": "Infosys salary hike: How much increment can employees expect in January?",
-      "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck93MVZza3loMmdwc01QX2ZlMlJadHdzNGZ1aWlmejNfY3p1cm00dFU4WnpsZ2hXNWpDUU81aVdYMGh3SlQyeXRjZ05ScGE1WmQ4cGFfblZhaGpwRnhaSDR5RUltRFpDRnYyTzI1bWJyaFdVSG1TX1FlYnBiMW1vQnJPTU9jVDR6VW44czExeWY2elRCODZtMy1INk1DZU92U1R2SVk2SWp6SElVekotWHVPZFl6REdianJ6ZXZ1akUzWDJSVG9xQXA4bEF0a3VOdWpTZmhVUk11Mm_SAdsBQVVfeXFMTnJPdzFWc2t5aDJncHNNUF9mZTJSWnR3czRmdWlpZnozX2N6dXJtNHRVOFp6bGdoVzVqQ1FPNWlXWDBod0pUMnl0Y2dOUnBhNVpkOHBhX25WYWhqcEZ4Wkg0eUVJbURaQ0Z2Mk8yNW1icmhXVUhtU19RZWJwYjFtb0JyT01PY1Q0elVuOHMxMXlmNnpUQjg2bTMtSDZNQ2VPdlNUdklZNklqekhJVXpKLVh1T2RZekRHYmpyemV2dWpFM1gyUlRvcUFwOGxBdGt1TnVqU2ZoVVJNdTJv?oc=5",
+      "trend": "AI to reach Indias small businesses in 2027 the way UPI did: Microsoft India President",
+      "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVGRkZkhTTllGZEVhcHZuZHNIRm1PQWdzNWxTNXM5LVZMNEhNZDktS3l2UzlhTkJaVlpWckZKRWt2cEVkRjZpdzI5aFlLUkl2RWtRSVlNdlVCUUhzb0lBRlNNa2w4ZEoxTWpjOGxLczBDdlkzcjFrdDByekJPZGozbUNHMjdfUDRYVEQ5NWpCYnJZd011SnRxbWUySHVhcTJnT2ttamZnTWZzck5JcHJHMWVYS0Q2ak5YeXN5ellwMVRZTTRfMjVHRmVTRFl5NEtCYWNMNHl5Z1rSAd4BQVVfeXFMTjlxdkdUQ09adXZuNUJ0X3R5ZzZXQjV6QVRuZE5mNHA3SHZETndsNzF2Nk9LY3lXV2xnVHB2UjM3aTRxeFFGdzVXOVc0Yk5lOFNQLS1tTGRqaFdaY2Y0c1FCU0kweGZaZEs2Y2hIYkgwMnpOQXBjNmlVY0lnTnpIY09OQ2VtUHlhdlZPX2pYamN1aHpsMXN4blhaV1c2X1hpcEQ5UnJPaFN6RkxaS1djUGFQZ1lIQ2FhNGdBTVVTWjVDUzdQb1BDQ3FfYklGTmo3NjB1NG5CWTRmQzg1NXJR?oc=5",
       "note": "money, companies (angle: Everything that was free acquires a business model. Every raise is absorbed before it arrives.)",
-      "_published": "2026-12-28T09:11:58+00:00"
+      "_published": "2026-12-29T11:30:09+00:00"
     },
     {
-      "trend": "India's IT fresher hiring faces squeeze as AI reshapes campus recruitment",
-      "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWJzMG5PaTItREkzU1pwQ21nSEgwQ2VmcGxLLU5oeE9Nb0dqMGhOVEZBVVBfZm44d0tYMTZ6OHQwV0x2SEtNa3JPMHlBSVJyZ3FxVDJsSUNzbVhTTmNvZnFrb25VM2pSZHVwbmFtclk5eHYtN0x1OF9RLXE2TnJTM19EcUNwd2xIN1ozRzdIWXJlLS1jMUp5VzR5SVVtcVkxaElZM2dsc3VTa0VrbnRHWUYzZlU2d19QbmZrNXlZRDU3NGFMVFJHSW9jZG02VEhwV3ZSSExHSXQ0QzTSAeABQVVfeXFMT3NLcFRvaHFneV8xbDNCZ0w0a0tUU19zdzdveWk4eVFPQ3FRejVVM21ObklGb0JLdWhlM0dmNXlqd25OY1Ffd2VfbHd6dFZlQmZ5ZkpqY1RCOGNBZklpanBEVnRKRDJxMTdaaTJxdUtoZ1FIWnluSXAzamN4RDY4V3hSRU1yVlZPelVOYjhzUG5la3NKVmpxWVBtMngyMjE5MWtxVWpjYXFXVzJoSXoyd0p3WVdYN3paVHlLSWZiNDV1c1hkWTE0cXR6WWVJVFQ2akRMNjNwdWNkU0VUaVVhUjU?oc=5",
+      "trend": "AI-driven automation cuts hiring mandates in India's IT sector",
+      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQzJQaVYyOVRoNGxUdkdZTDdRSEFuSGpQNGFHMGN2VXBady1kWmdiRmtDVkpnUXZoblRmVXJpREY5QmJUdUhJVm5mazFHYW40Mk9aTE50VTZqNWxmRTMxaVBzcTBHWHprd3JKU1ZTMlQ0b3J1bWRtb3VaWEVKMVlabVI2N3N6NzlKUndFMmVtOHM1RkN3emdKdXRQTlpPeEtzQ2lwQTZpb00tcGNhMmc?oc=5",
       "note": "work, companies (angle: The promises made in 2021 are being quietly withdrawn, and the old posts are still up.)",
-      "_published": "2026-12-27T07:12:38+00:00"
+      "_published": "2026-12-29T00:45:11+00:00"
     },
     {
       "trend": "Intel, NVIDIA expand India hiring at top engineering colleges",
@@ -45,34 +45,34 @@
       "_published": "2026-12-28T07:43:59+00:00"
     },
     {
-      "trend": "Sensex Today Trades Lower | Nifty Below 25,200 | HDFC Bank & TCS Top Losers",
-      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHhjWFp4c0V1SmdLbF9Nc3lUNWRJOGl5YU5BaG5yM2VQalc2UGU1alNKQTY4WThZcjdxY0wxQlU4MUloU3U1cDNuX3pJdXl0UkNUUHpkQjFOLTdBX2FUVThDUDNya2ZHYS1CUmJLWWljTHNsWEFQUVJTcTR3UnNCd1FHbnVBTTJwWXNkMF9wLWU1YXdhZVdJdGhBTUcxckVIclVWR2dSblUtczZPajdmMjBCdEpzNEpqbU9DOUFlZWlhVVc0NXlabWdHTDI?oc=5",
-      "note": "markets, companies (angle: Everyone is a long-term investor until the first red day. Laugh at our own investor behaviour — the app opened 14 times, the SIP paused and unpaused — never at anyone's real loss, never a tip.)",
-      "_published": "2026-12-28T04:23:45+00:00"
+      "trend": "Oracle is borrowing nearly $16 billion from Broadcom just to rent OpenAI its own chips",
+      "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMUtMcmZnUnJOQ01FOVdyWE1iY2dwS09oOFZzR0xSLW5kclpoTUUxUkFZUkJaTmR6RE9FTXZfVnA2M1A2TmkzNzE1VTFFcWlRVGpFcGtJdHVCWGFEbnpSR0J5dUxDU3F0OWY0blhhVVg2MHUwNTBpWko2amNPbFBsdkVPd2RhTVZPT043SXF0anZ4bTVFeDZnXzFORUhoRndEWjZCdnFORDlyUG55STd5ZlF3NGlqNGhXd0VjckRZYVRsU1lUaUx1S29qUjdPSTI5NE1RV0p3bC1fT01ZQXNJcEkyNGhlZkXSAewBQVVfeXFMTmxhb3Q5Qjl5YW1yM2owb2x1UkVxNFRQUDkwMDRlTlU2UjZtYmUxWkJwNHFmb1p1VDdwVXUwZlJPSHhfMTd5UEJ0Slg4emdHcXEtYUNzRnNMWEY0SzMtUnVMWWFJcXBTVjdENFE0S3FPZ3lvQ2tYRGFxNHlCQ0hlNzNJdEZyaEc5TmFaTzNCZ3NaZDBRVDVNUFdPQnUxV1lMdFR3MUsyNjBlTnZOOTZEZHJSOFd1NHFQR3RPbk5iNldOazdxZVFDakktVm5RbHZtTjJjUUNPVGsxdFBheVpzWmV4MWFpU1dGbmpudVg?oc=5",
+      "note": "home, companies (angle: Renting stopped being temporary. The landlord runs a faster compensation cycle than the employer.)",
+      "_published": "2026-12-30T10:49:47+00:00"
     },
     {
-      "trend": "2026 MCTech Scoop Rewind | Flipkart shake-up, Meta’s CRED bet, IPO delays, and AI’s challenge to Indian IT",
-      "source": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbDJYNmYxOUdZSktnbkhUWW56UFNSeXFuTXhkVnZPQVZsbVpOTTNEUEp5SDRmamxqdGZXczJLR3c3elJFWTlwNFBYVUY5d1hhNWI2dTRMelk4b2dWZWlGcTJZcXFwWncyX2Z3MDhtSS1HQVJoMzdmb1FKcjJJdGV1bmc0Q3lKNHNXbzVYenVqb1V2M1FqM0xqSkpYV29qbjgtdmZEMTUxeGMxOHR2bGk4QUZrWDBabVVZcEc5clRjUVIzMnZ2cmtjUmdoUlNWdFdpcUQyM0RBeEsxcC1veVdQVDFhdmVJbk45LUNicDd5NDNQYTd5dERwMGtwa1Q2ZnIzdjgwZ1B3?oc=5",
-      "note": "markets, companies (angle: Everyone is a long-term investor until the first red day. Laugh at our own investor behaviour — the app opened 14 times, the SIP paused and unpaused — never at anyone's real loss, never a tip.)",
-      "_published": "2026-12-28T15:31:48+00:00"
+      "trend": "From Fitness Bands to Smart Homes: The Data and AI Careers Behind India's Gadget Boom",
+      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVhFSjlwUjk4c1JTTlExaXhEN3k3UmhPdDZBZmZxWXdyRm5LYy13MnBtNnNORVh5dVd6UjEtM0pxV0JtSmZmUFJlX3U3THE3Q2hqUGcwNkdOV3R2LXd6VUs0M1A3T1B6QWtENUNVSWdGR29yZ0N6X3JJNjhqZElET3JuQlJleE16QnJ4enU1M2k4QlNTMEloeGFJdW5TVU5OLUhOR2ppc1Nqbllq?oc=5",
+      "note": "body, companies (angle: The body at 30 is an invoice for the twenties. The gym is not aspiration, it is a repayment plan. Nothing here is motivational.)",
+      "_published": "2026-12-29T16:07:18+00:00"
     },
     {
-      "trend": "Indian Stock Market's 10-Year Winning Streak at Risk: AI Safe-Haven Appeal Fades, Needs Over 3% Gain Before Year-End",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xN1lmZi1TU2lCTkxRN0JmTTFERnBwcXdLYjBHNy1vWEVpNXg1MnFDOHJDdDlNY1hLclQxdkNnOV9zaWd1N21lNVUtR0dwcUJXeEtjeXI1SF94ZXJMbExxOGFIZFZtRHh1a1VMRGhzZGlUbTRIT3c?oc=5",
+      "trend": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamdQQWYwUXNvOU4tdlM2TnRvVXNmanNMeWhmUWFrMnlxVXJFZWU2bHpMSHBIbWZqZWoxN20xOE85UXcyYTFHX0FESG9kdGRrcVRHY3RlRk5XdDZnRFBIRjE5c2tBajhjRUZMNTdIUEh2UDluMHhfMm9CS210c3JnZlk4TjdUN2lfSk83SzhISE5nUGdFMC1PMm9fMnp0QVA2VDdPNzljelhaME5aX1RWdHVHdWlHVktFQ2s1cFdxNk1oQdIBygFBVV95cUxOYXItdWhzaEdKT1F3dDJudGJ4Rkl1MHJSbzZxUDNfWUZfRG1wZHVocjFhWmlqMGs0aU51STh5d0ZkZmNZbGdMM0hSeGFQcnRvTk4ydVlwOWxZamRoTkVWOU1YWjFkN25SWWUwbmxtblM2akJWc2R4cllfOW1vdGpDYk03QVBKemppY1dzWWotdnFCSlMyVkg2U3BYdzNRenNFMkRkaHM5VGR1RTIwUXZndWhaSHNpa1hsNFh5a0JMU2dPRkZueWRIWkJ3?oc=5",
       "note": "markets, companies (angle: Everyone is a long-term investor until the first red day. Laugh at our own investor behaviour — the app opened 14 times, the SIP paused and unpaused — never at anyone's real loss, never a tip.)",
-      "_published": "2026-12-28T03:35:00+00:00"
+      "_published": "2026-12-30T11:27:28+00:00"
     },
     {
-      "trend": "Swiggy Expands AI-Powered ‘Guru’ Platform for Restaurant Partners",
-      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fbmJwSWRiUXdRZnFFcVV0dWpSMkZfemJCZkVqOUEyVUFIb0xlSE5Db1ItcWhPVk5KRzlmV0owb05OcWo2UGdDamZLNXFnSUhrUjZOYlBlWHMtTl9wcElnd1l5SVlPUlNtVFhQWnhfNU94QQ?oc=5",
+      "trend": "Want a big fat wedding but short on guests? Delhi agencies are offering ‘rent-a-guest’ services, with men",
+      "source": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVVBocXFVUFdfRlN1TnJJU001dElWcG1vekhKYk5HY0lkRUQ5Um9KNGpHbWVLNGNOczJHUmFuT0laWE5TNFEtRVZEcGg5YnJXRDFsdmswS3ZfMnNmeEp3NjF1M1EwaW12ajhtSEVudkNFcmdjc2VuakNDYTE3X2JIbzRGZXQxOXMxVWtIcVlMbjdYRURwdmlxdDBBSzZ5NVhrTU04cUNtVlI2WnZZNGV5WlkwZGFvRmFQUXhpQ1I1c3JVemtBc3ltbVQ2MWF1QjFqRWo1cHJ4VWhCa1dMQUFQQW52cTZoNWJ3RWlyQWtucFlUMXJWR1B1Vjd4OUFXNWR0RHNhUEQ2M1lHa3oteWd0TGdNTFdlU2l1RG9yWVk3ZzVuY21YV29KUmxXbmNNdC1MSUFGcUxiSdIBvAJBVV95cUxOZGdHby0wQVRDYTNvbXJkUGtwbFNVRFBJcXAzU2ZadDB4NHc1YUl3ZjJrRkc5dmR1T0gwOFZFNU51eS1FUXA4UHNlT25RYXh0TWFVYnM2cHJWeE5jaGFxcl96clNkallEQ1JwbHlpbEZWcTdFai1fUlVhVlVqRTVnVjVqb2hmdVFOSTFsZEg3VlVYMHIyQllweE9lVUVFRmp3cXRydmVOOG5xTUNVU3NrRUNKNTFQWlBvR2NWdEdmTlhJTU91bjF6V293V2lsMTdoaDBUVkhqekJKcTF6c0VnbjNSaGJQb0o3cmM0TFVUTnk1M1ZXNFBWQUExVTRSRzhORUh2aTVGVm9tMWhITVRFTk5XYjduTHlNV2lLdXNuRHpmcm5CaVpock5SdE9GUURTTk96amxydzhQdzBG?oc=5",
+      "note": "home, relations (angle: Renting stopped being temporary. The landlord runs a faster compensation cycle than the employer.)",
+      "_published": "2026-12-29T22:29:00+00:00"
+    },
+    {
+      "trend": "Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks",
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3dMY3Y2TlZnUlFzUW1BNDNZN3BtazA4VjR3V1NITjJ3SEZxWkE5cjBySThkaHVTc2FpeF9MWkYwSk1DVEdzWkl0NllkcXZwS3NhQ2dBMnNITzgwWnA2b3ZtN0E2ei1MQjN1cGtLb09ReHJCdnRrTk9VYW5oRGpxcUFpdTg5WllLOXZ1R3lTb0hSR0VqcFVSVjR6SE1yeFZxaThwZG9BbW1GV0E?oc=5",
       "note": "companies, consume (angle: Big companies and famous bosses behave exactly like our office, our family group and our friend circle — just with more zeroes. A CEO out and back in a week; your leave approval takes longer.)",
-      "_published": "2026-12-26T10:30:59+00:00"
-    },
-    {
-      "trend": "Zepto sees 70 per cent year-on-year growth in Christmas product sales, says CEO Aadit Palicha",
-      "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySdIBhwJBVV95cUxORUdBZ3N0RUtxNjhyQ0JQdnZmckx5UkZGN1lUSXA0clR0RWpodC1oUVZUR2NlalItSnRGNWljeFUycjZLMHpZRnhCcVJjbUlhQk1rMVdwUXU1LWZQcVFjWnYtMm9yQTRDM1NJRTFQU1I0aktDSWwyanlULUZFUzlTZ2ppOUN4WVJ5VU1fM2tFU180TGlPaldxSGlZVlkxWWxCZ1g0VmIwOGpXQS1uamxYbU1wRy04VVdIQVZNLTJUX3lOSFpqNldSR2lNY0h2TF9JaFVnV21GblE0WTVsZFd6WXFXRFR4V2hPekNYeFJhVi15SmxDS2YxRFlRQ0U4eHE1OTRjc29ySQ?oc=5",
-      "note": "companies, consume (angle: Big companies and famous bosses behave exactly like our office, our family group and our friend circle — just with more zeroes. A CEO out and back in a week; your leave approval takes longer.)",
-      "_published": "2026-12-28T08:37:25+00:00"
+      "_published": "2026-12-30T10:35:19+00:00"
     }
   ]
 }

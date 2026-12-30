@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation",
+      "context": "Older relatives hear crypto tax debates on news channels and imagine you are hiding lakhs in secret accounts.",
+      "angle": "Your aunts assume your ₹1,500 in dead coins is an offshore empire.",
+      "landing_options": [
+        {
+          "line": "Unke hisaab se aap Swiss bank chala rahe ho.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Woh coin ab aapki chai se bhi sasta hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ghar mein sabko lagta hai aap raid se bache ho.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Aapka digital gold ab chandi se kam hai.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Bua: \"TV pe 30% crypto tax bata rahe the.\"",
+        "Mausi: \"Haan, yeh bhi ₹1,500 daal ke chupa baitha hai.\"",
+        "Unke hisaab se aap Swiss bank chala rahe ho."
+      ],
+      "caption": "Whose family thinks buying two coins on an app makes you a wanted billionaire? 😅",
+      "trigger": "relatives",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "indian aunties gossip",
+        "crypto tax news",
+        "family whatsapp"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGZvWUlyY1hVUmVsdVRtQVVfWC1TVmVRZ3NlZklWYTY2SllEQUlHMVpZaHBILTVvSkxURm82Z1JNQ0dCOU54SUZLX0pFdnVDQjloR18zNlhsN3ZNZHNWNzQ0ejhxNDdVaEFrX0xCcEpaTWFBa05YcUlZbzhTeXd3VWVmdFFsQXVYdFdOVG5RMExoeVRCNjdnYy1neHl0WGNTQWg2SVI3blJiT0NEZi1neFlxUnZSSzRVRDFDbE8tNE9zWWJGS2FmUQ?oc=5",
+      "tweet": {
+        "setup": "My aunt saw \"30% crypto tax\" on TV and looked straight at me.",
+        "punch": "I have Rs 1,500 stuck in coins, she thinks I run a Swiss bank."
+      },
+      "chat": {
+        "title": "Parivaar Group",
+        "messages": [
+          {
+            "from": "Bua",
+            "text": "TV pe 30% crypto tax aa raha hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Mausi",
+            "text": "Yeh bhi coin kharidta tha na?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Sirf Rs 1,500 lagaye the 2021 mein.",
+            "kind": "text"
+          },
+          {
+            "from": "Bua",
+            "text": "Beta ghar pe raid toh nahi padegi?",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g184",
+      "rank_score": 113,
+      "rank_verdict": "This works because the rupee figure makes the aunt's panic absurd and instantly shareable.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 5
+      },
+      "style": "chat",
+      "style_why": "fit 5, 9 of last 30; over card 3.3, tweet 3.1"
+    }
+  ]
+}

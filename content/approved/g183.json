@@ -1,0 +1,88 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Want a big fat wedding but short on guests? Delhi agencies are offering ‘rent-a-guest’ services, with men",
+      "context": "In your thirties, friends flake on simple dinners so often that hiring people to show up starts feeling strangely reliable.",
+      "angle": "Paying strangers to attend your wedding makes sense when your real friends cannot even commit to Friday coffee.",
+      "landing_options": [
+        {
+          "line": "Kam se kam rented guest cancel toh nahi karega.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Dost 8 baje flake karte hain, yeh 7 baje aayenge.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Paise deke bulao, toh bhabhi ko bhi pasand aayenge.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Asli dost sirf story pe react karte hain.",
+          "mechanism": "escalation"
+        }
+      ],
+      "slides": [
+        "30 ki umar mein 300 guest kahan se laayein?",
+        "Teen dost hain, woh bhi \"dekhte hain\" bolte hain.",
+        "Kam se kam rented guest cancel toh nahi karega."
+      ],
+      "caption": "Every friend who replies \"last minute batata hoon\" pushed Delhi to invent this service.",
+      "trigger": "friends",
+      "target": "relatives",
+      "structure": "wedding_invite",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "wedding guest delhi",
+        "flaky friends",
+        "thirty something"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVVBocXFVUFdfRlN1TnJJU001dElWcG1vekhKYk5HY0lkRUQ5Um9KNGpHbWVLNGNOczJHUmFuT0laWE5TNFEtRVZEcGg5YnJXRDFsdmswS3ZfMnNmeEp3NjF1M1EwaW12ajhtSEVudkNFcmdjc2VuakNDYTE3X2JIbzRGZXQxOXMxVWtIcVlMbjdYRURwdmlxdDBBSzZ5NVhrTU04cUNtVlI2WnZZNGV5WlkwZGFvRmFQUXhpQ1I1c3JVemtBc3ltbVQ2MWF1QjFqRWo1cHJ4VWhCa1dMQUFQQW52cTZoNWJ3RWlyQWtucFlUMXJWR1B1Vjd4OUFXNWR0RHNhUEQ2M1lHa3oteWd0TGdNTFdlU2l1RG9yWVk3ZzVuY21YV29KUmxXbmNNdC1MSUFGcUxiSdIBvAJBVV95cUxOZGdHby0wQVRDYTNvbXJkUGtwbFNVRFBJcXAzU2ZadDB4NHc1YUl3ZjJrRkc5dmR1T0gwOFZFNU51eS1FUXA4UHNlT25RYXh0TWFVYnM2cHJWeE5jaGFxcl96clNkallEQ1JwbHlpbEZWcTdFai1fUlVhVlVqRTVnVjVqb2hmdVFOSTFsZEg3VlVYMHIyQllweE9lVUVFRmp3cXRydmVOOG5xTUNVU3NrRUNKNTFQWlBvR2NWdEdmTlhJTU91bjF6V293V2lsMTdoaDBUVkhqekJKcTF6c0VnbjNSaGJQb0o3cmM0TFVUTnk1M1ZXNFBWQUExVTRSRzhORUh2aTVGVm9tMWhITVRFTk5XYjduTHlNV2lLdXNuRHpmcm5CaVpock5SdE9GUURTTk96amxydzhQdzBG?oc=5",
+      "tweet": {
+        "setup": "At 30, hiring fake wedding guests in Delhi actually makes sense.",
+        "punch": "My real friends can't even show up to dinner without cancelling."
+      },
+      "chat": {
+        "title": "School Friends (6 Missing 4 Ever!)",
+        "messages": [
+          {
+            "from": "You",
+            "text": "Bhai meri shaadi mein sab aa rahe ho na?",
+            "kind": "text"
+          },
+          {
+            "from": "Karan",
+            "text": "Yaar woh weekend thoda tight hai.",
+            "kind": "text"
+          },
+          {
+            "from": "Riya",
+            "text": "Dekhte hain, last minute batati hoon.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Theek hai, Delhi agency se 4 dost book kar raha.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2026-12-30",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g183",
+      "rank_score": 121,
+      "rank_verdict": "Fantastic turn into wedding guest logistics that will get forwarded immediately.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 8 of last 30; over card 2.3, tweet 3.1"
+    }
+  ]
+}
