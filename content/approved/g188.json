@@ -1,0 +1,97 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "Infosys wraps up appraisal cycle; 4-7% hikes expected in Jan",
+      "context": "Mentioning even a tiny annual increment to Indian parents triggers immediate real estate planning.",
+      "angle": "A ₹2,400 monthly raise is treated by parents as the green light to buy a 2BHK.",
+      "landing_options": [
+        {
+          "line": "Papa ne sham tak 2BHK bhi shortlist kar liya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Itne mein toh sirf balcony ki EMI aayegi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Increment ek mahine ki chai jitna hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mummy ne poore khandaan mein mithai bol di.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar walon ke liye 5% matlab lottery.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Galti se Mummy ko ₹2,400 ki hike bata di.",
+        "4-min voice note: \"Ab toh flat dekhna shuru kar.\"",
+        "Papa ne sham tak 2BHK bhi shortlist kar liya."
+      ],
+      "caption": "Send this to the friend whose parents already picked out a flat after a 5% increment. 🏠",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "voice_note",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "appraisal hike parents",
+        "indian home buying",
+        "salary increment jokes"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWYzWEtIem1iUVJhSE5TTGVHTWVaNEtRT1hJSndxSGVaMjZoU2w2RW92dml6U3hiRWR0VXVhYlB6RkU1U0M5OXhCYmtqa2FyNHQ3Z0ZuWU05UVBMa2w4bFlqQzNyaXU5U0NTcHBjWHROVjJ3Q3A4WGlxODA1bkg1bjc1Q0tmTlJ1REdPWUZDeGlnclI3Vms3dXZlQVNwa0ktU0I0d3JsYVBKWlp3Q1dISDdBNHQwUFhESHV0YTg1empDZGNhVk1tTmxQVmNpUVFpei00dk8tTm9aODFw0gHiAUFVX3lxTE9ZTlFHeTZYSkROVnZabXhCSE1xNUgxODRMMGdWWjlyQXFVNGdYMFpseEtpcy1UTFdKTGl3Q1NMMzNubEVOUjlFV3FnVWxGNGlEanJlQjF5cDItV1ptQnJWRTFYZnoyS0liLWhWWjB5OW80LWZlNVk4QlF2bVA5NEw3STJZV2dsSGZRUmdVT3VTdlFHWHc5MmxYVkZCWUZORWJMV0lZS3VYNVB3NXFtZURKa19hMmFMamZOdGFybk9qT3VndVBWLURoMjNLeTdsZDZOcldNa0Q1QnNDQzNzeUZNcFE?oc=5",
+      "tweet": {
+        "setup": "I told my mom I got a 5% raise of 2,400 rupees.",
+        "punch": "My dad already shortlisted a two-bedroom apartment by evening."
+      },
+      "chat": {
+        "title": "Mummy",
+        "messages": [
+          {
+            "from": "You",
+            "text": "5% hike mila. Bas 2,400 extra.",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "4:18",
+            "kind": "voice"
+          },
+          {
+            "from": "Mummy",
+            "text": "Ab flat dekhna shuru kar de beta",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa kya kar rahe hain?",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Broker ko phone mila rahe hain.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g188",
+      "rank_score": 109,
+      "rank_verdict": "Without knowing that ₹2,400 is pocket change, the escalation collapses outside India.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "style": "chat",
+      "style_why": "fit 4, 10 of last 30; over card 3.2, tweet 3.2"
+    }
+  ]
+}

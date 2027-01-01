@@ -1,0 +1,92 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "India Inc eyes 2027: Boost hiring and drive more value with AI",
+      "context": "When companies add AI for employee efficiency, the first human function replaced is approving your sick leave.",
+      "angle": "Adding AI to HR just means a bot politely closes your sick leave ticket.",
+      "landing_options": [
+        {
+          "line": "Bot: \"Please rate your sick day out of 5.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "A human will reply in 4 business days.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ticket closed. Hope you feel productive.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Your manager is also talking to the bot.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "The bot asked you to attach a blood report.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Your company replaced the HR inbox with an AI bot.",
+        "You typed: \"102 fever, taking sick leave today.\"",
+        "Bot: \"Please rate your sick day out of 5.\""
+      ],
+      "caption": "Somebody at work has definitely argued with an HR chatbot this week. 🤖",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "hr chatbot fail",
+        "sick leave email",
+        "corporate ai tools"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2ZKVGtfbFBDc1J2cEJCWTI4bnowcHZmQ1lIcU5UU0NneUc4WGZGQWY2dmswdTRNMGZxbmJrNkNmdks3MHBOdmlHV2FIM2NReE1ZTTYzTWN0RTdrUDlwLUdlc0kzY2JqajlDR0hQMWNRbFVBUlAtenJ3SndCZ3hNOExyclQxUmx0LVRIeUFWdkVLZw?oc=5",
+      "tweet": {
+        "setup": "I messaged the new HR bot that I have a 102 fever.",
+        "punch": "It closed the ticket and asked me to rate my sick day out of 5."
+      },
+      "chat": {
+        "title": "HR Support Bot",
+        "messages": [
+          {
+            "from": "You",
+            "text": "102 fever. Need sick leave today.",
+            "kind": "text"
+          },
+          {
+            "from": "HR Bot",
+            "text": "I understand! Have you tried rebooting?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "I am a human.",
+            "kind": "text"
+          },
+          {
+            "from": "HR Bot",
+            "text": "Ticket closed. Rate your experience 1-5.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g187",
+      "rank_score": 112,
+      "rank_verdict": "Strong premise and absurd landing on the card, though the chat rendition dilutes it with a cliché reboot joke.",
+      "style_fit": {
+        "card": 4,
+        "tweet": 4,
+        "chat": 3
+      },
+      "style": "tweet",
+      "style_why": "fit 4, 4 of last 30; over card 3.2, chat 2.6"
+    }
+  ]
+}

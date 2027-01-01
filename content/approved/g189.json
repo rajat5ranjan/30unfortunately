@@ -1,0 +1,91 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "‘Now We Can Sleep’: Indian Man Shares Emotional Moment After Clearing Family’s Home Loan After Years Of ‘Ad",
+      "context": "Banks cannot stand a thirty-year-old customer having zero debt and respond to a closed loan with instant credit offers.",
+      "angle": "Closing a 96-month home loan triggers an automated bank alert trying to put you right back into debt three minutes later.",
+      "landing_options": [
+        {
+          "line": "At 9:04 AM: \"Pre-approved top-up loan ready.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Being debt-free lasted eleven minutes.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "They congratulated you with 14% interest.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Your phone immediately offered a car upgrade.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "A zero-EMI customer makes them nervous.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "After 96 EMIs, your final home loan payment cleared.",
+        "At 9:01 AM: \"Loan closed.\"",
+        "At 9:04 AM: \"Pre-approved top-up loan ready.\""
+      ],
+      "caption": "The bank calls within three minutes of your last EMI clearing.",
+      "trigger": "home",
+      "target": "bank",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "loan closure letter",
+        "personal loan spam",
+        "bank top up"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOVBCNEhJWDlEZDRJdFhldXY4X1p6SjBTdTNvWWpzYlhQSkFnS3h6VFBHRTVnZlhrdlE4OGRwSEg2MmkwTnhtZ0hLM19MeDNFd0dlMlRjdDN0dkVvLTk1VWtjLVpUMy1lSTJhd05SZjBEQkNmZHl6bWJTVE1NaV9rUXAyS3lxLWNybTh3bzlkUjNtd3BIZTlqNFl0WllYN0FkV1FJZWRaZkF3YV9mZ1BLeXVRZjBVVFhUM2RnTG9RRmg0MGFiMXBpOXdWYWVPQzcwTENHMDZNVGFXUmR1dHlhbHFqU3hEVlZfYjBJ0gHwAUFVX3lxTE9sZjV4V0FwTVN0aUphcXAxd1JRVVhKbndQalp5Q1hGbV85N1BHOXliY19DclNBNURqOUhyMmpGTUNsSVFzbzllVFJnb05IV1ZTbTItRHIyaWlkVVNQNDQyR2lMQlQ2NUU5TDkzWEhEam02aHB4NTlaaDRkRXd4RlNBWVJ6U3ROLUwyREU3LTRTa1F5VTZEakJSbXZkN3lTWjE1dVlwd1JNOUU5MTM4THdpY0dUbGtOckkzUVd3U3BiM3NKYWJVaXEySDNkdWZEcUtFQ2p3Ym9rNHV6YjRzc2hLMmRDcW1VZk9XSnZlcXdsZg?oc=5",
+      "tweet": {
+        "setup": "At 9:01 AM my final home loan EMI cleared and my balance hit zero.",
+        "punch": "At 9:04 AM the bank texted me a pre-approved personal loan."
+      },
+      "notify": {
+        "time": "9:05 AM",
+        "date": "Monday, 4 January",
+        "items": [
+          {
+            "app": "bank",
+            "title": "Home Loan",
+            "text": "Final EMI paid. Loan balance: Rs 0.",
+            "time": "9:01 AM"
+          },
+          {
+            "app": "messages",
+            "title": "Mummy",
+            "text": "Aaj aaram se sona beta.",
+            "time": "9:02 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Personal Loan Offer",
+            "text": "Congrats! Your pre-approved top-up loan is ready.",
+            "time": "9:04 AM"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g189",
+      "rank_score": 106,
+      "rank_verdict": "Predictable as a text card, though it lands cleanly as a sequence of lock-screen notifications.",
+      "style_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 5
+      },
+      "style": "notify",
+      "style_why": "fit 5, 3 of last 30; over card 2.3, tweet 3.2"
+    }
+  ]
+}

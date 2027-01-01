@@ -1,0 +1,1336 @@
+{
+  "generated_at": "20270101-125155",
+  "model": "gemini-4-hydrogen",
+  "accepted": [
+    {
+      "trend": "HDFC Bank, Reliance, Infosys and Airtel: How 4 stocks ended Nifty's 10-year winning streak",
+      "context": "Parents watch market crash headlines on TV and call to check on your modest monthly SIP as if you control a conglomerate.",
+      "angle": "Your father panics over a ten-year market record breaking, while your entire portfolio costs as much as a scooter.",
+      "landing_options": [
+        {
+          "line": "Tumhara poora portfolio ek scooter jitna hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Papa ko lagta hai tum market chalate ho.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Aaj bhi ₹500 ka loss sirf ek pizza hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Unke hisaab se Nifty tumhare bharose tha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "TV band karke chai pee li.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Papa ne news bheji: \"10 saal ka market record toota.\"",
+        "Phone karke poocha: \"Tera SIP toh theek hai na?\"",
+        "Tumhara poora portfolio ek scooter jitna hai."
+      ],
+      "caption": "Send this to the friend whose father watches Sensex news for their ₹5,000 SIP.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "whatsapp_forward",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "sip mutual fund",
+        "indian parents money",
+        "stock market news"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSE5zZGNJMTdFRmI1ek5sMTE1ZDdVUy1mRERUTmdnc0txOXBFZVdrMVFOeDdwV0J5OHBtY2NQcEZmWnF5SXQydmRYX01oTnBYeUh0MUxoTEhNVGZfUGptQmo0T1hBMEJxbE1yWFZkV2p3TG1FZHM0ajlyXzVqM1llQzJLU0J4bmh4alAwRjZzZDFldGtHc2hIWHlSUlhnRnA4VG9KcTRaV2RZdTluYXFLYkxkMHRlejU4R2NONUNOZnJOeEVhMjJvMDBMVkJRVXIzaHdLSEZBVFNIUDR4LThGUEIzM2tKRDNYaVhFcENrTURrQdIB9wFBVV95cUxOSHJ1ZzU2OGdPcnMyd1JQRG5DV0pPT0JxSEFmVG93RW15VjJKWGhRc0dybDVpYmhkMEMtYnAtMFgtamlLN25fMExYWVNyOW9QLXlQVm5KMzNUVjVVR2xpV2RtdElqRjVQdmVBSlllRVFHZ2xialljR0VSTFdsRmFmU1lhMk9LOE4wYk9raXp0LTdaR3BFaEo0ZVE3UzhOcXZWSFdYMDdLS2F2TUhYT0V4UnF2cFBDbVI3QnE1cGwzbWFyTUJpLWcxOWlnUXpsN3l3YkVFWUVjb0IwQU9UeGhnWllPNEdxNndQbmVTNGdtWl9nb0hOWGhB?oc=5",
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "10 saal ka market record toot gaya hai.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Tera SIP toh safe hai na?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa mera portfolio ek scooter jitna hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "tweet dropped: setup 72 chars (max 70)"
+      ],
+      "_score": 114,
+      "_judge": "Lands well on the card, whereas having the character type the comparison directly to his dad weakens the reveal.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "chat": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "India Inc eyes 2027: Boost hiring and drive more value with AI",
+      "context": "When companies add AI for employee efficiency, the first human function replaced is approving your sick leave.",
+      "angle": "Adding AI to HR just means a bot politely closes your sick leave ticket.",
+      "landing_options": [
+        {
+          "line": "Bot: \"Please rate your sick day out of 5.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "A human will reply in 4 business days.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ticket closed. Hope you feel productive.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Your manager is also talking to the bot.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "The bot asked you to attach a blood report.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "Your company replaced the HR inbox with an AI bot.",
+        "You typed: \"102 fever, taking sick leave today.\"",
+        "Bot: \"Please rate your sick day out of 5.\""
+      ],
+      "caption": "Somebody at work has definitely argued with an HR chatbot this week. 🤖",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "customer_support",
+      "move": "the_institutional_frame",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "hr chatbot fail",
+        "sick leave email",
+        "corporate ai tools"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2ZKVGtfbFBDc1J2cEJCWTI4bnowcHZmQ1lIcU5UU0NneUc4WGZGQWY2dmswdTRNMGZxbmJrNkNmdks3MHBOdmlHV2FIM2NReE1ZTTYzTWN0RTdrUDlwLUdlc0kzY2JqajlDR0hQMWNRbFVBUlAtenJ3SndCZ3hNOExyclQxUmx0LVRIeUFWdkVLZw?oc=5",
+      "tweet": {
+        "setup": "I messaged the new HR bot that I have a 102 fever.",
+        "punch": "It closed the ticket and asked me to rate my sick day out of 5."
+      },
+      "chat": {
+        "title": "HR Support Bot",
+        "messages": [
+          {
+            "from": "You",
+            "text": "102 fever. Need sick leave today.",
+            "kind": "text"
+          },
+          {
+            "from": "HR Bot",
+            "text": "I understand! Have you tried rebooting?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "I am a human.",
+            "kind": "text"
+          },
+          {
+            "from": "HR Bot",
+            "text": "Ticket closed. Rate your experience 1-5.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 112,
+      "_judge": "Strong premise and absurd landing on the card, though the chat rendition dilutes it with a cliché reboot joke.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 4,
+        "chat": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "Infosys wraps up appraisal cycle; 4-7% hikes expected in Jan",
+      "context": "Mentioning even a tiny annual increment to Indian parents triggers immediate real estate planning.",
+      "angle": "A ₹2,400 monthly raise is treated by parents as the green light to buy a 2BHK.",
+      "landing_options": [
+        {
+          "line": "Papa ne sham tak 2BHK bhi shortlist kar liya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Itne mein toh sirf balcony ki EMI aayegi.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Increment ek mahine ki chai jitna hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Mummy ne poore khandaan mein mithai bol di.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Ghar walon ke liye 5% matlab lottery.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Galti se Mummy ko ₹2,400 ki hike bata di.",
+        "4-min voice note: \"Ab toh flat dekhna shuru kar.\"",
+        "Papa ne sham tak 2BHK bhi shortlist kar liya."
+      ],
+      "caption": "Send this to the friend whose parents already picked out a flat after a 5% increment. 🏠",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "voice_note",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "appraisal hike parents",
+        "indian home buying",
+        "salary increment jokes"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWYzWEtIem1iUVJhSE5TTGVHTWVaNEtRT1hJSndxSGVaMjZoU2w2RW92dml6U3hiRWR0VXVhYlB6RkU1U0M5OXhCYmtqa2FyNHQ3Z0ZuWU05UVBMa2w4bFlqQzNyaXU5U0NTcHBjWHROVjJ3Q3A4WGlxODA1bkg1bjc1Q0tmTlJ1REdPWUZDeGlnclI3Vms3dXZlQVNwa0ktU0I0d3JsYVBKWlp3Q1dISDdBNHQwUFhESHV0YTg1empDZGNhVk1tTmxQVmNpUVFpei00dk8tTm9aODFw0gHiAUFVX3lxTE9ZTlFHeTZYSkROVnZabXhCSE1xNUgxODRMMGdWWjlyQXFVNGdYMFpseEtpcy1UTFdKTGl3Q1NMMzNubEVOUjlFV3FnVWxGNGlEanJlQjF5cDItV1ptQnJWRTFYZnoyS0liLWhWWjB5OW80LWZlNVk4QlF2bVA5NEw3STJZV2dsSGZRUmdVT3VTdlFHWHc5MmxYVkZCWUZORWJMV0lZS3VYNVB3NXFtZURKa19hMmFMamZOdGFybk9qT3VndVBWLURoMjNLeTdsZDZOcldNa0Q1QnNDQzNzeUZNcFE?oc=5",
+      "tweet": {
+        "setup": "I told my mom I got a 5% raise of 2,400 rupees.",
+        "punch": "My dad already shortlisted a two-bedroom apartment by evening."
+      },
+      "chat": {
+        "title": "Mummy",
+        "messages": [
+          {
+            "from": "You",
+            "text": "5% hike mila. Bas 2,400 extra.",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "4:18",
+            "kind": "voice"
+          },
+          {
+            "from": "Mummy",
+            "text": "Ab flat dekhna shuru kar de beta",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa kya kar rahe hain?",
+            "kind": "text"
+          },
+          {
+            "from": "Mummy",
+            "text": "Broker ko phone mila rahe hain.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 109,
+      "_judge": "Without knowing that ₹2,400 is pocket change, the escalation collapses outside India.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 5,
+        "surprise": 4,
+        "specificity": 5,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 4
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "‘Now We Can Sleep’: Indian Man Shares Emotional Moment After Clearing Family’s Home Loan After Years Of ‘Ad",
+      "context": "Banks cannot stand a thirty-year-old customer having zero debt and respond to a closed loan with instant credit offers.",
+      "angle": "Closing a 96-month home loan triggers an automated bank alert trying to put you right back into debt three minutes later.",
+      "landing_options": [
+        {
+          "line": "At 9:04 AM: \"Pre-approved top-up loan ready.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Being debt-free lasted eleven minutes.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "They congratulated you with 14% interest.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Your phone immediately offered a car upgrade.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "A zero-EMI customer makes them nervous.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "After 96 EMIs, your final home loan payment cleared.",
+        "At 9:01 AM: \"Loan closed.\"",
+        "At 9:04 AM: \"Pre-approved top-up loan ready.\""
+      ],
+      "caption": "The bank calls within three minutes of your last EMI clearing.",
+      "trigger": "home",
+      "target": "bank",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "loan closure letter",
+        "personal loan spam",
+        "bank top up"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOVBCNEhJWDlEZDRJdFhldXY4X1p6SjBTdTNvWWpzYlhQSkFnS3h6VFBHRTVnZlhrdlE4OGRwSEg2MmkwTnhtZ0hLM19MeDNFd0dlMlRjdDN0dkVvLTk1VWtjLVpUMy1lSTJhd05SZjBEQkNmZHl6bWJTVE1NaV9rUXAyS3lxLWNybTh3bzlkUjNtd3BIZTlqNFl0WllYN0FkV1FJZWRaZkF3YV9mZ1BLeXVRZjBVVFhUM2RnTG9RRmg0MGFiMXBpOXdWYWVPQzcwTENHMDZNVGFXUmR1dHlhbHFqU3hEVlZfYjBJ0gHwAUFVX3lxTE9sZjV4V0FwTVN0aUphcXAxd1JRVVhKbndQalp5Q1hGbV85N1BHOXliY19DclNBNURqOUhyMmpGTUNsSVFzbzllVFJnb05IV1ZTbTItRHIyaWlkVVNQNDQyR2lMQlQ2NUU5TDkzWEhEam02aHB4NTlaaDRkRXd4RlNBWVJ6U3ROLUwyREU3LTRTa1F5VTZEakJSbXZkN3lTWjE1dVlwd1JNOUU5MTM4THdpY0dUbGtOckkzUVd3U3BiM3NKYWJVaXEySDNkdWZEcUtFQ2p3Ym9rNHV6YjRzc2hLMmRDcW1VZk9XSnZlcXdsZg?oc=5",
+      "tweet": {
+        "setup": "At 9:01 AM my final home loan EMI cleared and my balance hit zero.",
+        "punch": "At 9:04 AM the bank texted me a pre-approved personal loan."
+      },
+      "notify": {
+        "time": "9:05 AM",
+        "date": "Monday, 4 January",
+        "items": [
+          {
+            "app": "bank",
+            "title": "Home Loan",
+            "text": "Final EMI paid. Loan balance: Rs 0.",
+            "time": "9:01 AM"
+          },
+          {
+            "app": "messages",
+            "title": "Mummy",
+            "text": "Aaj aaram se sona beta.",
+            "time": "9:02 AM"
+          },
+          {
+            "app": "bank",
+            "title": "Personal Loan Offer",
+            "text": "Congrats! Your pre-approved top-up loan is ready.",
+            "time": "9:04 AM"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 106,
+      "_judge": "Predictable as a text card, though it lands cleanly as a sequence of lock-screen notifications.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 5,
+        "voice": 5,
+        "travels": 5,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 5
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "‘Now We Can Sleep’: Indian Man Shares Emotional Moment After Clearing Family’s Home Loan After Years Of ‘Ad",
+      "context": "Indian parents celebrate the end of a seven-year home loan by immediately pitching the next major loan.",
+      "angle": "You clear the family home loan to finally sleep peacefully, and Papa starts looking for the next EMI by 8 AM.",
+      "landing_options": [
+        {
+          "line": "\"Papa, ek din toh bina EMI ke rehne do.\"",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "\"Haan, kal se car showroom jaate hain.\"",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "\"Abhi toh bank ka NOC bhi nahi aaya hai.\"",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "\"Bina kisht ke neend bhi ajeeb lag rahi hai.\"",
+          "mechanism": "callback"
+        },
+        {
+          "line": "\"Theek hai, shaadi ke liye bachat kal se.\"",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "\"Haan Papa, 7 saal baad home loan khatam ho gaya.\"",
+        "\"Nahi, aaj aaram se soya hoon. Koi tension nahi.\"",
+        "\"Papa, ek din toh bina EMI ke rehne do.\""
+      ],
+      "caption": "Whose father starts pitching the next EMI the morning the first one ends? 😂",
+      "trigger": "parents",
+      "target": "parents",
+      "structure": "phone_call",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "home loan emi",
+        "indian parents expectations",
+        "debt free india"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOVBCNEhJWDlEZDRJdFhldXY4X1p6SjBTdTNvWWpzYlhQSkFnS3h6VFBHRTVnZlhrdlE4OGRwSEg2MmkwTnhtZ0hLM19MeDNFd0dlMlRjdDN0dkVvLTk1VWtjLVpUMy1lSTJhd05SZjBEQkNmZHl6bWJTVE1NaV9rUXAyS3lxLWNybTh3bzlkUjNtd3BIZTlqNFl0WllYN0FkV1FJZWRaZkF3YV9mZ1BLeXVRZjBVVFhUM2RnTG9RRmg0MGFiMXBpOXdWYWVPQzcwTENHMDZNVGFXUmR1dHlhbHFqU3hEVlZfYjBJ0gHwAUFVX3lxTE9sZjV4V0FwTVN0aUphcXAxd1JRVVhKbndQalp5Q1hGbV85N1BHOXliY19DclNBNURqOUhyMmpGTUNsSVFzbzllVFJnb05IV1ZTbTItRHIyaWlkVVNQNDQyR2lMQlQ2NUU5TDkzWEhEam02aHB4NTlaaDRkRXd4RlNBWVJ6U3ROLUwyREU3LTRTa1F5VTZEakJSbXZkN3lTWjE1dVlwd1JNOUU5MTM4THdpY0dUbGtOckkzUVd3U3BiM3NKYWJVaXEySDNkdWZEcUtFQ2p3Ym9rNHV6YjRzc2hLMmRDcW1VZk9XSnZlcXdsZg?oc=5",
+      "tweet": {
+        "setup": "After 7 years, I finally cleared my family's home loan.",
+        "punch": "My dad called the next morning to pitch a new highway project."
+      },
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "You",
+            "text": "7 saal baad home loan khatam ho gaya.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Bahut badhiya beta. Aaj sukoon se so.",
+            "kind": "text"
+          },
+          {
+            "from": "Papa",
+            "text": "Waise ek naya project aaya hai highway pe.",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa ek din toh bina EMI ke rehne do.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 98,
+      "_judge": "The one-sided phone call works well on the card, while the tweet and chat renditions spoil it by spelling out the pitch.",
+      "_detail": {
+        "laugh": 4,
+        "share_trigger": 4,
+        "surprise": 4,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 3,
+        "lands": 4,
+        "plain": 5,
+        "playful": 5
+      },
+      "_fit": {
+        "card": 4,
+        "tweet": 3,
+        "chat": 3
+      },
+      "_penalty": 10
+    },
+    {
+      "trend": "From predicting snarls to simulating solutions and detecting violations, AI key to Pune’s traffic management",
+      "context": "Urban commuters watch cities spend crores on AI to predict bottlenecks everyone on the road already knows by heart.",
+      "angle": "An expensive AI traffic simulation is just confirming what an auto driver already knew twelve years ago.",
+      "landing_options": [
+        {
+          "line": "Auto wale bhaiya ne 2014 mein bata diya tha.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Traffic predict ho gaya. Gaadi wahin khadi hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Signal abhi bhi 120 second laal hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "AI ko bhi wahan 45 minute lag gaye.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Crores kharch hue, flyover wahi hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "AI ab batayega ki Pune mein jam kahan lagega.",
+        "Smart cameras. Live maps. Crores ka software.",
+        "Auto wale bhaiya ne 2014 mein bata diya tha."
+      ],
+      "caption": "Every city has one flyover that does not need an AI simulation to explain. 🚦",
+      "trigger": "commute",
+      "target": "marketing",
+      "structure": "escalating_list",
+      "move": "absurd_comparative",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "pune traffic jam",
+        "smart traffic ai",
+        "daily office commute"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU3FQMVF1NW1Fb3IzS2xCOTV6NnowajNndGpjNFY3bEJ4QzR3NjNrbFA3UUNKaDFpeDhTTldjNWpmRVFIZ3NVNDE3SzJxUGtudlE3MFZ5YkNsRERsQWs3dnRSV1ctc3JvMGozVUpsYXVtM2VwLW1RcVF0dzdpTGpPLTRYMGRxQ2tqVDFLUnI4cjRMR1Bmd3pvMjNvV2FIdl81d011djdKY2JnbHZSNHhJZmdVNld1TjFyV3RtMUVrNGNYQVlBUFJsOW5yaXNXYjDSAdYBQVVfeXFMTmRGOFJpbVkyNFgyYl9neDRJVFRCaE1jbWtXV200TDNtRjA4Sk9OMW8ybGpvNHJSeXVwYVllS2hGdW03MUo2RzQtenFBY0FvbHBUamctRXBSVzBMaHhIa3dzaFAwTm1iNEpKOEJrUGpxN1Y1cWxtbmh2NXpSenNpNUN2MGxyY254cUlqZEFscWdtWW96bVY2eDBqNHpxRHRTejZZVG1mREZ2YUFmMWJXRmRkTlJ4Qlp1VEJtRC1CWWk5RnRwSEJkUXlrWHBmUHhwQjlnaGRlZw?oc=5",
+      "tweet": {
+        "setup": "The city spent crores on AI to predict where traffic jams happen.",
+        "punch": "An auto driver could have told them in 2014 for free."
+      },
+      "comments": {
+        "source": "City Traffic Updates",
+        "post": "AI will now predict city traffic jams in advance.",
+        "items": [
+          {
+            "user": "rohan_31",
+            "text": "6 PM, every flyover. Done."
+          },
+          {
+            "user": "neha.k_93",
+            "text": "AI ko bhi wahan 45 min lagenge"
+          },
+          {
+            "user": "vikram_ops",
+            "text": "Auto wale bhaiya knew in 2014."
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 96,
+      "_judge": "Reads more like a clever civic observation than a surprise joke.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 4,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 3
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "Infosys wraps up appraisal cycle; 4-7% hikes expected in Jan",
+      "context": "Indian salaried thirty-somethings wait twelve months for a 5% appraisal while rent agreements renew automatically at 10%.",
+      "angle": "HR takes forty minutes to justify a 5% increment, while your landlord takes two seconds on WhatsApp to take 10%.",
+      "landing_options": [
+        {
+          "line": "Landlord ne bina PPT ke 10% badha diya.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Appraisal 5% hua aur rent 10% badh gaya.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Makaan malik ki rating HR se behtar hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "2027 mein salary se zyada rent grow kar raha hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Ek hi sham mein poori hike kharch ho gayi.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "HR ne 40 minute ki PPT dikha ke 5% hike di.",
+        "Usi sham rent agreement renew hone aaya.",
+        "Landlord ne bina PPT ke 10% badha diya."
+      ],
+      "caption": "Every landlord already knows your hike percentage before you do.",
+      "trigger": "salary",
+      "target": "employer",
+      "structure": "juxtaposition",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "salary appraisal hike",
+        "rent increase india",
+        "landlord deposit rules"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWYzWEtIem1iUVJhSE5TTGVHTWVaNEtRT1hJSndxSGVaMjZoU2w2RW92dml6U3hiRWR0VXVhYlB6RkU1U0M5OXhCYmtqa2FyNHQ3Z0ZuWU05UVBMa2w4bFlqQzNyaXU5U0NTcHBjWHROVjJ3Q3A4WGlxODA1bkg1bjc1Q0tmTlJ1REdPWUZDeGlnclI3Vms3dXZlQVNwa0ktU0I0d3JsYVBKWlp3Q1dISDdBNHQwUFhESHV0YTg1empDZGNhVk1tTmxQVmNpUVFpei00dk8tTm9aODFw0gHiAUFVX3lxTE9ZTlFHeTZYSkROVnZabXhCSE1xNUgxODRMMGdWWjlyQXFVNGdYMFpseEtpcy1UTFdKTGl3Q1NMMzNubEVOUjlFV3FnVWxGNGlEanJlQjF5cDItV1ptQnJWRTFYZnoyS0liLWhWWjB5OW80LWZlNVk4QlF2bVA5NEw3STJZV2dsSGZRUmdVT3VTdlFHWHc5MmxYVkZCWUZORWJMV0lZS3VYNVB3NXFtZURKa19hMmFMamZOdGFybk9qT3VndVBWLURoMjNLeTdsZDZOcldNa0Q1QnNDQzNzeUZNcFE?oc=5",
+      "tweet": {
+        "setup": "HR took 40 minutes to explain my 5% annual hike.",
+        "punch": "My landlord took one WhatsApp text to raise rent by 10%."
+      },
+      "notify": {
+        "time": "6:15 PM",
+        "date": "Thursday, 2 January",
+        "items": [
+          {
+            "app": "mail",
+            "title": "HR Team",
+            "text": "40-min call done. Your hike is 5%.",
+            "time": "10:30 AM"
+          },
+          {
+            "app": "delivery",
+            "title": "Tiffin Service",
+            "text": "Monthly pack up 12% from tomorrow.",
+            "time": "1:15 PM"
+          },
+          {
+            "app": "landlord",
+            "title": "Flat Owner",
+            "text": "10% rent hike auto-applied. Pay by 5th.",
+            "time": "6:14 PM"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 93,
+      "_judge": "Slide 2 gives away the punchline before slide 3 arrives.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "India Inc eyes 2027: Boost hiring and drive more value with AI",
+      "context": "Office communication in 2027 is mostly two AI bots inflating and compressing the same one-word status update.",
+      "angle": "Driving value with AI at work just means generating 300-word emails that get summarized back down to 'ok'.",
+      "landing_options": [
+        {
+          "line": "Reply bhi AI ne likha: \"Noted, thanks.\"",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Donon ke bots aapas mein kaam kar rahe hain.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Poore mail ka matlab sirf ek comma tha.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Aaj bhi Excel file hi bhejni thi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Kal se meetings bhi bots hi kar lenge.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Manager ne AI se 300-word ka mail bheja.",
+        "Tumne AI se usko 1 line mein padha.",
+        "Reply bhi AI ne likha: \"Noted, thanks.\""
+      ],
+      "caption": "Forward this to the manager who writes three paragraphs to ask \"done?\"",
+      "trigger": "corporate",
+      "target": "employer",
+      "structure": "dialogue",
+      "move": "compression",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "corporate email jokes",
+        "ai at work",
+        "indian office culture"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2ZKVGtfbFBDc1J2cEJCWTI4bnowcHZmQ1lIcU5UU0NneUc4WGZGQWY2dmswdTRNMGZxbmJrNkNmdks3MHBOdmlHV2FIM2NReE1ZTTYzTWN0RTdrUDlwLUdlc0kzY2JqajlDR0hQMWNRbFVBUlAtenJ3SndCZ3hNOExyclQxUmx0LVRIeUFWdkVLZw?oc=5",
+      "comments": {
+        "source": "Corporate Townhall",
+        "post": "In 2027, we will use AI for 10x better emails.",
+        "items": [
+          {
+            "user": "amit_pm",
+            "text": "300-word AI email to ask \"update?\""
+          },
+          {
+            "user": "priya.dev",
+            "text": "I use AI to summarize his AI email."
+          },
+          {
+            "user": "rohit_94",
+            "text": "My bot replies to his bot. Peace.",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_rendition_notes": [
+        "tweet dropped: setup 72 chars (max 70)"
+      ],
+      "_score": 89,
+      "_judge": "An overused AI-email joke with zero surprise left by the third line.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "comments": 3
+      },
+      "_penalty": 4
+    },
+    {
+      "trend": "HDFC Bank, Reliance, Infosys and Airtel: How 4 stocks ended Nifty's 10-year winning streak",
+      "context": "Thirty-somethings talk like aggressive traders on green mornings and turn into patient value philosophers by noon on a red day.",
+      "angle": "Four safe blue-chip stocks turning red turns every morning's day-trader into a 2040 long-term investor.",
+      "landing_options": [
+        {
+          "line": "Kal tak jo trader tha, aaj philosopher hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Sab ab \"long-term investor\" ban gaye hain.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "App 14 baar khola, par becha kuch nahi.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Group ka naam ab \"Patience\" ho gaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Aaj sabka phone silent pe hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Subah 9:30 pe dost ne likha: \"Aaj market phatega.\"",
+        "Dopahar 12 baje chaar bade stocks laal ho gaye.",
+        "Kal tak jo trader tha, aaj philosopher hai."
+      ],
+      "caption": "Your group chat has at least two \"long-term investors\" since Tuesday morning. 📉",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "group_chat",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "stock market crash",
+        "long term investor",
+        "nifty red day"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSE5zZGNJMTdFRmI1ek5sMTE1ZDdVUy1mRERUTmdnc0txOXBFZVdrMVFOeDdwV0J5OHBtY2NQcEZmWnF5SXQydmRYX01oTnBYeUh0MUxoTEhNVGZfUGptQmo0T1hBMEJxbE1yWFZkV2p3TG1FZHM0ajlyXzVqM1llQzJLU0J4bmh4alAwRjZzZDFldGtHc2hIWHlSUlhnRnA4VG9KcTRaV2RZdTluYXFLYkxkMHRlejU4R2NONUNOZnJOeEVhMjJvMDBMVkJRVXIzaHdLSEZBVFNIUDR4LThGUEIzM2tKRDNYaVhFcENrTURrQdIB9wFBVV95cUxOSHJ1ZzU2OGdPcnMyd1JQRG5DV0pPT0JxSEFmVG93RW15VjJKWGhRc0dybDVpYmhkMEMtYnAtMFgtamlLN25fMExYWVNyOW9QLXlQVm5KMzNUVjVVR2xpV2RtdElqRjVQdmVBSlllRVFHZ2xialljR0VSTFdsRmFmU1lhMk9LOE4wYk9raXp0LTdaR3BFaEo0ZVE3UzhOcXZWSFdYMDdLS2F2TUhYT0V4UnF2cFBDbVI3QnE1cGwzbWFyTUJpLWcxOWlnUXpsN3l3YkVFWUVjb0IwQU9UeGhnWllPNEdxNndQbmVTNGdtWl9nb0hOWGhB?oc=5",
+      "tweet": {
+        "setup": "At 9:30 AM my friend texted that today the market will fly.",
+        "punch": "By noon he was a long-term investor holding until 2040."
+      },
+      "chat": {
+        "title": "Market Wizards",
+        "messages": [
+          {
+            "from": "Vikram",
+            "text": "Aaj safe blue-chip stocks le lo",
+            "kind": "text"
+          },
+          {
+            "from": "Rohan",
+            "text": "Market 10 saal baad laal hai bhai",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Portfolio kitna down hai?",
+            "kind": "text"
+          },
+          {
+            "from": "Vikram",
+            "text": "Main toh 2040 ke liye invest kar raha hoon.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 89,
+      "_judge": "The card landing is flatter than the 2040 holding joke in the tweet and chat renditions.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 4,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 4,
+        "chat": 4
+      },
+      "_penalty": 9
+    },
+    {
+      "trend": "Infosys wraps up appraisal cycle; 4-7% hikes expected in Jan",
+      "context": "Corporate employees pretend they are motivated by learning and growth during reviews, and HR uses that exact quote to cap pay at 4%.",
+      "angle": "Giving the polite corporate answer in a review gets taken literally when the increment band is decided.",
+      "landing_options": [
+        {
+          "line": "HR heard that and gave you a 4% hike.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "They took your word and kept the bonus.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Your landlord asked if he accepts learning.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Next year you are saying money.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "They saved 10% and sent a certificate.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Review question: \"What motivates you?\"",
+        "You said: \"Learning and big challenges.\"",
+        "HR heard that and gave you a 4% hike."
+      ],
+      "caption": "Somebody in your team is currently nodding on an appraisal call.",
+      "trigger": "corporate",
+      "target": "HR",
+      "structure": "interview",
+      "move": "literalisation",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "annual appraisal review",
+        "corporate hr india",
+        "salary hike reality"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWYzWEtIem1iUVJhSE5TTGVHTWVaNEtRT1hJSndxSGVaMjZoU2w2RW92dml6U3hiRWR0VXVhYlB6RkU1U0M5OXhCYmtqa2FyNHQ3Z0ZuWU05UVBMa2w4bFlqQzNyaXU5U0NTcHBjWHROVjJ3Q3A4WGlxODA1bkg1bjc1Q0tmTlJ1REdPWUZDeGlnclI3Vms3dXZlQVNwa0ktU0I0d3JsYVBKWlp3Q1dISDdBNHQwUFhESHV0YTg1empDZGNhVk1tTmxQVmNpUVFpei00dk8tTm9aODFw0gHiAUFVX3lxTE9ZTlFHeTZYSkROVnZabXhCSE1xNUgxODRMMGdWWjlyQXFVNGdYMFpseEtpcy1UTFdKTGl3Q1NMMzNubEVOUjlFV3FnVWxGNGlEanJlQjF5cDItV1ptQnJWRTFYZnoyS0liLWhWWjB5OW80LWZlNVk4QlF2bVA5NEw3STJZV2dsSGZRUmdVT3VTdlFHWHc5MmxYVkZCWUZORWJMV0lZS3VYNVB3NXFtZURKa19hMmFMamZOdGFybk9qT3VndVBWLURoMjNLeTdsZDZOcldNa0Q1QnNDQzNzeUZNcFE?oc=5",
+      "tweet": {
+        "setup": "In my review I said I am motivated by learning and challenges.",
+        "punch": "HR listened closely and gave me a 4% hike."
+      },
+      "comments": {
+        "source": "Corporate Updates",
+        "post": "Appraisal season is about recognizing passion beyond money.",
+        "items": [
+          {
+            "user": "neha_ops",
+            "text": "I said I love learning. Got 4%."
+          },
+          {
+            "user": "rohan.k_92",
+            "text": "Does my landlord accept learning?"
+          },
+          {
+            "user": "deepak_dev",
+            "text": "Next year I am saying rent.",
+            "reply": true
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 88,
+      "_judge": "The setup is a tired corporate trope you can see coming from line 1.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 4
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 3
+    },
+    {
+      "trend": "From predicting snarls to simulating solutions and detecting violations, AI key to Pune’s traffic management",
+      "context": "Automated AI violation cameras issue instant fines even when gridlock prevents anyone from actually moving.",
+      "angle": "Your challan reaches your home faster than your car leaves the signal.",
+      "landing_options": [
+        {
+          "line": "Challan ghar pahunch gaya. Gaadi wahin khadi hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Traffic move nahi hua par camera active tha.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "90 minute mein sirf fine ka message aaya.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Line pe rukne ke liye bhi speed limit hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Camera fast hai. Road abhi bhi slow hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Group pe alert: \"Naya AI traffic camera lag gaya.\"",
+        "90 min se ek hi signal pe khade ho.",
+        "Challan ghar pahunch gaya. Gaadi wahin khadi hai."
+      ],
+      "caption": "You know the friend who got a challan while standing completely still.",
+      "trigger": "commute",
+      "target": "app",
+      "structure": "group_chat",
+      "move": "flat_restatement",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "traffic camera challan",
+        "indian city commute",
+        "peak hour traffic"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU3FQMVF1NW1Fb3IzS2xCOTV6NnowajNndGpjNFY3bEJ4QzR3NjNrbFA3UUNKaDFpeDhTTldjNWpmRVFIZ3NVNDE3SzJxUGtudlE3MFZ5YkNsRERsQWs3dnRSV1ctc3JvMGozVUpsYXVtM2VwLW1RcVF0dzdpTGpPLTRYMGRxQ2tqVDFLUnI4cjRMR1Bmd3pvMjNvV2FIdl81d011djdKY2JnbHZSNHhJZmdVNld1TjFyV3RtMUVrNGNYQVlBUFJsOW5yaXNXYjDSAdYBQVVfeXFMTmRGOFJpbVkyNFgyYl9neDRJVFRCaE1jbWtXV200TDNtRjA4Sk9OMW8ybGpvNHJSeXVwYVllS2hGdW03MUo2RzQtenFBY0FvbHBUamctRXBSVzBMaHhIa3dzaFAwTm1iNEpKOEJrUGpxN1Y1cWxtbmh2NXpSenNpNUN2MGxyY254cUlqZEFscWdtWW96bVY2eDBqNHpxRHRTejZZVG1mREZ2YUFmMWJXRmRkTlJ4Qlp1VEJtRC1CWWk5RnRwSEJkUXlrWHBmUHhwQjlnaGRlZw?oc=5",
+      "tweet": {
+        "setup": "I have been stuck at the same signal for 90 minutes.",
+        "punch": "The AI camera already sent the fine home before I moved."
+      },
+      "notify": {
+        "time": "6:45 PM",
+        "date": "Tuesday, 5 January",
+        "items": [
+          {
+            "app": "news",
+            "title": "Traffic Alert",
+            "text": "AI violation cameras now active.",
+            "time": "5:10 PM"
+          },
+          {
+            "app": "calendar",
+            "title": "Office Standup",
+            "text": "Meeting ended. Still at signal 2.",
+            "time": "6:05 PM"
+          },
+          {
+            "app": "system",
+            "title": "E-Challan",
+            "text": "Rs 500 fine. Speed: 2 km/h.",
+            "time": "6:44 PM"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 87,
+      "_judge": "Getting a traffic fine while stationary for 90 minutes makes no sense until the notify rendition adds the 2 km/h detail.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 3,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 4,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "notify": 4
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "HDFC Bank, Reliance, Infosys and Airtel: How 4 stocks ended Nifty's 10-year winning streak",
+      "context": "Thirty-somethings finally listened to ten years of finance reels telling them to buy the four safest stocks—just in time for year eleven.",
+      "angle": "You waited out a ten-year winning streak before trusting the safest stocks, and joined the exact week it stopped.",
+      "landing_options": [
+        {
+          "line": "You joined in year eleven.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "The streak ended on Tuesday.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "The guy in the reel sold a course instead.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Safe stocks still lose money slowly.",
+          "mechanism": "rule_of_three_break"
+        },
+        {
+          "line": "Your timing broke a ten-year record.",
+          "mechanism": "callback"
+        }
+      ],
+      "slides": [
+        "From 2016 to 2025, the market went up ten years straight.",
+        "Every reel said: \"Just buy the top four stocks and relax.\"",
+        "You joined in year eleven."
+      ],
+      "caption": "Somebody you know started investing the exact week the ten-year streak stopped.",
+      "trigger": "stock_market",
+      "target": "marketing",
+      "structure": "then_now",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": false,
+      "keywords": [
+        "blue chip stocks",
+        "finfluencer advice india",
+        "nifty winning streak"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSE5zZGNJMTdFRmI1ek5sMTE1ZDdVUy1mRERUTmdnc0txOXBFZVdrMVFOeDdwV0J5OHBtY2NQcEZmWnF5SXQydmRYX01oTnBYeUh0MUxoTEhNVGZfUGptQmo0T1hBMEJxbE1yWFZkV2p3TG1FZHM0ajlyXzVqM1llQzJLU0J4bmh4alAwRjZzZDFldGtHc2hIWHlSUlhnRnA4VG9KcTRaV2RZdTluYXFLYkxkMHRlejU4R2NONUNOZnJOeEVhMjJvMDBMVkJRVXIzaHdLSEZBVFNIUDR4LThGUEIzM2tKRDNYaVhFcENrTURrQdIB9wFBVV95cUxOSHJ1ZzU2OGdPcnMyd1JQRG5DV0pPT0JxSEFmVG93RW15VjJKWGhRc0dybDVpYmhkMEMtYnAtMFgtamlLN25fMExYWVNyOW9QLXlQVm5KMzNUVjVVR2xpV2RtdElqRjVQdmVBSlllRVFHZ2xialljR0VSTFdsRmFmU1lhMk9LOE4wYk9raXp0LTdaR3BFaEo0ZVE3UzhOcXZWSFdYMDdLS2F2TUhYT0V4UnF2cFBDbVI3QnE1cGwzbWFyTUJpLWcxOWlnUXpsN3l3YkVFWUVjb0IwQU9UeGhnWllPNEdxNndQbmVTNGdtWl9nb0hOWGhB?oc=5",
+      "tweet": {
+        "setup": "The stock market had a 10-year winning streak.",
+        "punch": "It ended the exact week I finally opened an account."
+      },
+      "comments": {
+        "source": "Desi Finance Reels",
+        "post": "Buy the 4 safest stocks and forget it for 10 years.",
+        "items": [
+          {
+            "user": "karan_93",
+            "text": "I bought them in year 11."
+          },
+          {
+            "user": "meera.s",
+            "text": "Streak ended the week I started."
+          },
+          {
+            "user": "sid_31",
+            "text": "Course seller is still green."
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 86,
+      "_judge": "The punchline is completely predictable the moment line 1 mentions a ten-year winning streak.",
+      "_detail": {
+        "laugh": 3,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 5,
+        "travels": 5,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3,
+        "comments": 4
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "From predicting snarls to simulating solutions and detecting violations, AI key to Pune’s traffic management",
+      "context": "Companies mandate five days in office for culture while city infrastructure requires artificial intelligence just to untangle the morning drive.",
+      "angle": "Five-day office mandates turn a 7 km road into an unpaid part-time shift.",
+      "landing_options": [
+        {
+          "line": "Work hours: 8. Road hours: 3. Dinner: cold.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "The city needs AI to move your desk.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Hybrid means hybrid inside traffic.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Your laptop travels more than you do.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Sunday is just recovery from Friday's drive.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Job post: \"Exciting 5-day office collaboration.\"",
+        "Required skill: surviving a 7 km road in 90 mins.",
+        "Work hours: 8. Road hours: 3. Dinner: cold."
+      ],
+      "caption": "Send this to the colleague who leaves home at 7:30 AM for a 10 AM standup.",
+      "trigger": "commute",
+      "target": "employer",
+      "structure": "job_description",
+      "move": "the_institutional_frame",
+      "satire_level": 4,
+      "hinglish": false,
+      "keywords": [
+        "five day office",
+        "indian office commute",
+        "work life balance"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU3FQMVF1NW1Fb3IzS2xCOTV6NnowajNndGpjNFY3bEJ4QzR3NjNrbFA3UUNKaDFpeDhTTldjNWpmRVFIZ3NVNDE3SzJxUGtudlE3MFZ5YkNsRERsQWs3dnRSV1ctc3JvMGozVUpsYXVtM2VwLW1RcVF0dzdpTGpPLTRYMGRxQ2tqVDFLUnI4cjRMR1Bmd3pvMjNvV2FIdl81d011djdKY2JnbHZSNHhJZmdVNld1TjFyV3RtMUVrNGNYQVlBUFJsOW5yaXNXYjDSAdYBQVVfeXFMTmRGOFJpbVkyNFgyYl9neDRJVFRCaE1jbWtXV200TDNtRjA4Sk9OMW8ybGpvNHJSeXVwYVllS2hGdW03MUo2RzQtenFBY0FvbHBUamctRXBSVzBMaHhIa3dzaFAwTm1iNEpKOEJrUGpxN1Y1cWxtbmh2NXpSenNpNUN2MGxyY254cUlqZEFscWdtWW96bVY2eDBqNHpxRHRTejZZVG1mREZ2YUFmMWJXRmRkTlJ4Qlp1VEJtRC1CWWk5RnRwSEJkUXlrWHBmUHhwQjlnaGRlZw?oc=5",
+      "tweet": {
+        "setup": "My company wants five days in office for team collaboration.",
+        "punch": "Work hours: 8. Road hours: 3. Dinner: cold."
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 78,
+      "_judge": "Accurate and exhausting, with no comic turn—just a bleak summary of commute math.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 5,
+        "lands": 2,
+        "plain": 5,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 0
+    },
+    {
+      "trend": "‘Now We Can Sleep’: Indian Man Shares Emotional Moment After Clearing Family’s Home Loan After Years Of ‘Ad",
+      "context": "Paying off a flat in an Indian apartment society only transfers your monthly billing from the bank to the RWA.",
+      "angle": "The day your bank loan finishes, the building society sends a fresh repair fund bill to take its place.",
+      "landing_options": [
+        {
+          "line": "Bank ki EMI gayi. Society ki EMI shuru.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Ghar apna hua. Chhat abhi bhi tapakti hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Ab har mahine RWA ki meeting chalti hai.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Bank gaya toh RWA wale ghar aa gaye.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Parking ke liye alag ladai abhi baki hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Home loan khatam. Ghar finally apna ho gaya.",
+        "Lift repair: ₹8,000. Tanki cleaning. Watchman bonus.",
+        "Bank ki EMI gayi. Society ki EMI shuru."
+      ],
+      "caption": "Send this to the homeowner whose RWA uncle works harder than the bank. 🏢",
+      "trigger": "home",
+      "target": "society uncle",
+      "structure": "receipt",
+      "move": "the_turn_in_the_last_words",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "society maintenance charges",
+        "apartment rwa india",
+        "home loan closed"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOVBCNEhJWDlEZDRJdFhldXY4X1p6SjBTdTNvWWpzYlhQSkFnS3h6VFBHRTVnZlhrdlE4OGRwSEg2MmkwTnhtZ0hLM19MeDNFd0dlMlRjdDN0dkVvLTk1VWtjLVpUMy1lSTJhd05SZjBEQkNmZHl6bWJTVE1NaV9rUXAyS3lxLWNybTh3bzlkUjNtd3BIZTlqNFl0WllYN0FkV1FJZWRaZkF3YV9mZ1BLeXVRZjBVVFhUM2RnTG9RRmg0MGFiMXBpOXdWYWVPQzcwTENHMDZNVGFXUmR1dHlhbHFqU3hEVlZfYjBJ0gHwAUFVX3lxTE9sZjV4V0FwTVN0aUphcXAxd1JRVVhKbndQalp5Q1hGbV85N1BHOXliY19DclNBNURqOUhyMmpGTUNsSVFzbzllVFJnb05IV1ZTbTItRHIyaWlkVVNQNDQyR2lMQlQ2NUU5TDkzWEhEam02aHB4NTlaaDRkRXd4RlNBWVJ6U3ROLUwyREU3LTRTa1F5VTZEakJSbXZkN3lTWjE1dVlwd1JNOUU5MTM4THdpY0dUbGtOckkzUVd3U3BiM3NKYWJVaXEySDNkdWZEcUtFQ2p3Ym9rNHV6YjRzc2hLMmRDcW1VZk9XSnZlcXdsZg?oc=5",
+      "tweet": {
+        "setup": "Cleared my home loan and got a lift repair, tank, and paint bill.",
+        "punch": "The bank EMI ended. The building society EMI started."
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 77,
+      "_judge": "Slide 3 merely labels the list from slide 2 instead of delivering a turn.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 3,
+        "surprise": 2,
+        "specificity": 4,
+        "voice": 4,
+        "travels": 4,
+        "lands": 3,
+        "plain": 5,
+        "playful": 3
+      },
+      "_fit": {
+        "card": 3,
+        "tweet": 3
+      },
+      "_penalty": 6
+    },
+    {
+      "trend": "India Inc eyes 2027: Boost hiring and drive more value with AI",
+      "context": "Relatives read headlines about AI hiring booms and assume you now manage a giant team instead of doing three people's jobs with a chatbot.",
+      "angle": "Aunties think AI doubled your team, while AI actually shrunk your department down to you and a bot.",
+      "landing_options": [
+        {
+          "line": "Team mein ab sirf tum aur ek bot ho.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Tum chup-chaap raita pee rahe ho.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Bua ke hisaab se double salary mil rahi hai.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "Unke hisaab se tum khud AI ban chuke ho.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Kal se unka beta bhi AI seekh raha hai.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Mausi: \"AI se tech mein badi hiring ho rahi hai.\"",
+        "Bua: \"Iska toh ab team bada ho gaya hoga.\"",
+        "Team mein ab sirf tum aur ek bot ho."
+      ],
+      "caption": "Every family lunch has an auntie who thinks your salary doubled last quarter.",
+      "trigger": "corporate",
+      "target": "relatives",
+      "structure": "two_aunties",
+      "move": "the_banal_true_answer",
+      "satire_level": 3,
+      "hinglish": true,
+      "keywords": [
+        "indian family relatives",
+        "tech hiring india",
+        "auntie salary talk"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2ZKVGtfbFBDc1J2cEJCWTI4bnowcHZmQ1lIcU5UU0NneUc4WGZGQWY2dmswdTRNMGZxbmJrNkNmdks3MHBOdmlHV2FIM2NReE1ZTTYzTWN0RTdrUDlwLUdlc0kzY2JqajlDR0hQMWNRbFVBUlAtenJ3SndCZ3hNOExyclQxUmx0LVRIeUFWdkVLZw?oc=5",
+      "tweet": {
+        "setup": "My aunts read that AI is creating massive tech hiring.",
+        "punch": "They think my team grew. My team is now me and one bot."
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "draft",
+      "_score": 58,
+      "_judge": "A bleak observation about layoffs with no comedic turn or punchline.",
+      "_detail": {
+        "laugh": 2,
+        "share_trigger": 2,
+        "surprise": 2,
+        "specificity": 3,
+        "voice": 4,
+        "travels": 4,
+        "lands": 2,
+        "plain": 5,
+        "playful": 2
+      },
+      "_fit": {
+        "card": 2,
+        "tweet": 2
+      },
+      "_penalty": 13
+    }
+  ],
+  "rejected": []
+}

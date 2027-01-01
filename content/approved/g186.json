@@ -1,0 +1,82 @@
+{
+  "handle": "@30unfortunately",
+  "posts": [
+    {
+      "trend": "HDFC Bank, Reliance, Infosys and Airtel: How 4 stocks ended Nifty's 10-year winning streak",
+      "context": "Parents watch market crash headlines on TV and call to check on your modest monthly SIP as if you control a conglomerate.",
+      "angle": "Your father panics over a ten-year market record breaking, while your entire portfolio costs as much as a scooter.",
+      "landing_options": [
+        {
+          "line": "Tumhara poora portfolio ek scooter jitna hai.",
+          "mechanism": "reinterpretation"
+        },
+        {
+          "line": "Papa ko lagta hai tum market chalate ho.",
+          "mechanism": "escalation"
+        },
+        {
+          "line": "Aaj bhi ₹500 ka loss sirf ek pizza hai.",
+          "mechanism": "deadpan_response"
+        },
+        {
+          "line": "Unke hisaab se Nifty tumhare bharose tha.",
+          "mechanism": "callback"
+        },
+        {
+          "line": "TV band karke chai pee li.",
+          "mechanism": "rule_of_three_break"
+        }
+      ],
+      "slides": [
+        "Papa ne news bheji: \"10 saal ka market record toota.\"",
+        "Phone karke poocha: \"Tera SIP toh theek hai na?\"",
+        "Tumhara poora portfolio ek scooter jitna hai."
+      ],
+      "caption": "Send this to the friend whose father watches Sensex news for their ₹5,000 SIP.",
+      "trigger": "stock_market",
+      "target": "self",
+      "structure": "whatsapp_forward",
+      "move": "absurd_comparative",
+      "satire_level": 2,
+      "hinglish": true,
+      "keywords": [
+        "sip mutual fund",
+        "indian parents money",
+        "stock market news"
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSE5zZGNJMTdFRmI1ek5sMTE1ZDdVUy1mRERUTmdnc0txOXBFZVdrMVFOeDdwV0J5OHBtY2NQcEZmWnF5SXQydmRYX01oTnBYeUh0MUxoTEhNVGZfUGptQmo0T1hBMEJxbE1yWFZkV2p3TG1FZHM0ajlyXzVqM1llQzJLU0J4bmh4alAwRjZzZDFldGtHc2hIWHlSUlhnRnA4VG9KcTRaV2RZdTluYXFLYkxkMHRlejU4R2NONUNOZnJOeEVhMjJvMDBMVkJRVXIzaHdLSEZBVFNIUDR4LThGUEIzM2tKRDNYaVhFcENrTURrQdIB9wFBVV95cUxOSHJ1ZzU2OGdPcnMyd1JQRG5DV0pPT0JxSEFmVG93RW15VjJKWGhRc0dybDVpYmhkMEMtYnAtMFgtamlLN25fMExYWVNyOW9QLXlQVm5KMzNUVjVVR2xpV2RtdElqRjVQdmVBSlllRVFHZ2xialljR0VSTFdsRmFmU1lhMk9LOE4wYk9raXp0LTdaR3BFaEo0ZVE3UzhOcXZWSFdYMDdLS2F2TUhYT0V4UnF2cFBDbVI3QnE1cGwzbWFyTUJpLWcxOWlnUXpsN3l3YkVFWUVjb0IwQU9UeGhnWllPNEdxNndQbmVTNGdtWl9nb0hOWGhB?oc=5",
+      "chat": {
+        "title": "Papa",
+        "messages": [
+          {
+            "from": "Papa",
+            "text": "10 saal ka market record toot gaya hai.",
+            "kind": "forwarded"
+          },
+          {
+            "from": "Papa",
+            "text": "Tera SIP toh safe hai na?",
+            "kind": "text"
+          },
+          {
+            "from": "You",
+            "text": "Papa mera portfolio ek scooter jitna hai.",
+            "kind": "text"
+          }
+        ]
+      },
+      "created_at": "2027-01-01",
+      "model": "gemini-4-hydrogen",
+      "status": "approved",
+      "id": "g186",
+      "rank_score": 114,
+      "rank_verdict": "Lands well on the card, whereas having the character type the comparison directly to his dad weakens the reveal.",
+      "style_fit": {
+        "card": 4,
+        "chat": 3
+      },
+      "style": "card",
+      "style_why": "fit 4, 9 of last 30; over chat 2.6"
+    }
+  ]
+}
